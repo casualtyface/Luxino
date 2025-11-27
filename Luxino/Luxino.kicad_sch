@@ -739,6 +739,189 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "VCC_1"
 			(power)
 			(pin_numbers
@@ -847,6 +1030,128 @@
 					(at 0 0 90)
 					(length 0)
 					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+5V"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2375,6 +2680,270 @@
 		)
 		(uuid "fcd83014-270b-45bb-aae8-a1d5f4657f63")
 	)
+	(global_label "5V_VIK"
+		(shape input)
+		(at 233.68 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "02a0295b-9f1b-462a-ad72-7b2451bbbbbb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.8149 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_1"
+		(shape input)
+		(at 132.08 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "037c5894-062b-4c56-87c9-7f0b1b9e7854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.8658 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_3"
+		(shape input)
+		(at 132.08 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "037c5894-062b-4c56-87c9-7f0b1b9e7854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.8658 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_2"
+		(shape input)
+		(at 132.08 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "037c5894-062b-4c56-87c9-7f0b1b9e7854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.8658 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SW_ENCA"
+		(shape input)
+		(at 132.08 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "037c5894-062b-4c56-87c9-7f0b1b9e7854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.6282 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_0"
+		(shape input)
+		(at 132.08 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "037c5894-062b-4c56-87c9-7f0b1b9e7854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.8658 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_4"
+		(shape input)
+		(at 132.08 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "037c5894-062b-4c56-87c9-7f0b1b9e7854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.8658 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_3-R"
+		(shape input)
+		(at 166.37 81.28 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "04dbbac8-46d0-4756-a128-d44856c2cd22")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.5842 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED-R"
+		(shape input)
+		(at 255.27 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "04e9c5d7-d302-4cf3-851f-31182710d46d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 249.4098 95.1706 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO2-R"
+		(shape input)
+		(at 86.36 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "063b5d7c-088b-4b18-bdce-2922e4279e19")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.03 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_4-R"
+		(shape input)
+		(at 166.37 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0644d25e-13e8-409c-ac43-d7a7fb68d8dd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.5842 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO1"
+		(shape input)
+		(at 55.88 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "067e114e-e54f-4f22-a433-276ee51599a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.21 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "RX-R"
 		(shape input)
 		(at 116.84 100.33 0)
@@ -2388,6 +2957,138 @@
 		(uuid "06de61eb-45df-4874-9925-1ef52f8e09e0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 124.0585 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL_2-R"
+		(shape input)
+		(at 165.1 58.42 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ce26574-ffd8-4262-9f49-94dbb91ea2e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1 46.7867 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL_0-R"
+		(shape input)
+		(at 160.02 58.42 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ce26574-ffd8-4262-9f49-94dbb91ea2e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.02 46.7867 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL_1-R"
+		(shape input)
+		(at 162.56 58.42 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ce26574-ffd8-4262-9f49-94dbb91ea2e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 46.7867 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL_2"
+		(shape input)
+		(at 138.43 58.42 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ce26574-ffd8-4262-9f49-94dbb91ea2e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 49.6291 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL_0"
+		(shape input)
+		(at 133.35 58.42 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ce26574-ffd8-4262-9f49-94dbb91ea2e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.35 49.6291 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL_1"
+		(shape input)
+		(at 135.89 58.42 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ce26574-ffd8-4262-9f49-94dbb91ea2e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 135.89 49.6291 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2441,6 +3142,28 @@
 			)
 		)
 	)
+	(global_label "I2C_3V3"
+		(shape input)
+		(at 226.06 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "196fc493-c721-4ef1-9ec7-45cccdd170f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.5947 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "COL_1"
 		(shape input)
 		(at 86.36 96.52 0)
@@ -2459,6 +3182,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "5V_VIK"
+		(shape input)
+		(at 55.88 68.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "230faf62-8d05-420f-8f11-a8be9bd80074")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.6657 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -2485,6 +3230,28 @@
 			)
 		)
 	)
+	(global_label "GPIO2"
+		(shape input)
+		(at 55.88 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2af6784d-077a-4287-bc9e-9f894bac8f4f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.21 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SW_ENCA"
 		(shape input)
 		(at 86.36 101.6 0)
@@ -2507,6 +3274,50 @@
 			)
 		)
 	)
+	(global_label "GPIO1-R"
+		(shape input)
+		(at 86.36 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "32092bad-a356-46c2-889c-5d90118c8743")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.03 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "5V_VIK-R"
+		(shape input)
+		(at 86.36 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33f0700f-5b92-4fc2-ab61-b1f957f0a554")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.5743 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "GPIO2"
 		(shape input)
 		(at 144.78 130.556 270)
@@ -2520,6 +3331,28 @@
 		(uuid "42ee9eaa-19a7-4205-96ff-92acc3cf90de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 144.78 139.226 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED"
+		(shape input)
+		(at 226.06 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46119c12-3543-40dc-88a4-2c8ae7a6253b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.1998 95.1706 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2573,6 +3406,28 @@
 			)
 		)
 	)
+	(global_label "LED_OUT-R"
+		(shape input)
+		(at 86.36 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "507b06bc-44db-4fb5-b85a-1e56b7d70183")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.3885 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "CS-R"
 		(shape input)
 		(at 209.55 130.556 270)
@@ -2586,6 +3441,28 @@
 		(uuid "554ec2c6-a935-4e6c-a762-8e64a235e1a8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 209.55 138.8631 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED_OUT"
+		(shape input)
+		(at 55.88 66.04 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "57ab0172-e062-435b-897c-d4f27ded0b10")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.8515 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2683,6 +3560,116 @@
 			)
 		)
 	)
+	(global_label "I2C_3V3-R"
+		(shape input)
+		(at 255.27 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "817ba320-b866-4ca9-81c0-089a8ec738c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 244.8047 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED_OUT"
+		(shape input)
+		(at 233.68 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "863cc145-9a71-4e7b-aeee-46b76f008f23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 244.6291 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_2-R"
+		(shape input)
+		(at 166.37 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b5ea42a-312a-45e7-a291-d77d05c02bbd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.5842 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_1-R"
+		(shape input)
+		(at 166.37 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8c941990-07b3-459e-b887-9c9f12c07a8b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.5842 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "MISO-R"
+		(shape input)
+		(at 86.36 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8cf29bf5-607d-4e7c-9232-70bdd267cb99")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.9414 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SCLK/SDA"
 		(shape input)
 		(at 152.4 130.556 270)
@@ -2696,6 +3683,28 @@
 		(uuid "8d2c3940-c223-4af9-a273-555f0f22f762")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 152.4 143.2174 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CS"
+		(shape input)
+		(at 55.88 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "916cec8e-4c52-4b1d-b282-88295ecf0b41")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.4153 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2727,6 +3736,28 @@
 			)
 		)
 	)
+	(global_label "MOSI/SCL"
+		(shape input)
+		(at 55.88 63.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "96b93375-b6a8-4999-ab8e-82a3033408eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.4605 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "ENCA"
 		(shape input)
 		(at 71.12 101.6 180)
@@ -2745,6 +3776,72 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SW_ENCA-R"
+		(shape input)
+		(at 166.37 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9f36f1f5-de2d-45ea-a2d3-b1fc6b7ed38f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8218 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_3V3-R"
+		(shape input)
+		(at 86.36 81.28 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aa542f82-9b3a-4b7c-b137-cd6a946a4b2d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 96.9047 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "5V_VIK-R"
+		(shape input)
+		(at 262.89 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ba612307-1029-4228-b7c9-6a3e04b52aa7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 272.0249 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -2771,6 +3868,28 @@
 			)
 		)
 	)
+	(global_label "MISO"
+		(shape input)
+		(at 55.88 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d367bc5b-05e7-4b37-812e-4c3f6eea6707")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 48.2986 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "COL_1-R"
 		(shape input)
 		(at 82.55 118.11 0)
@@ -2784,6 +3903,94 @@
 		(uuid "d4c70ec1-6c92-4fec-bfcb-19dce5fe4293")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 89.0755 118.0306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CS-R"
+		(shape input)
+		(at 86.36 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d7d28363-db5c-441a-9eda-0cf8a369b6fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 91.8247 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "MOSI/SCL-R"
+		(shape input)
+		(at 86.36 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ddfd6ec3-46c5-4ef2-a169-5556dc52ae8a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.7795 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SCLK/SDA-R"
+		(shape input)
+		(at 86.36 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dfb2f7ba-58f1-441f-9fbf-cdfd0ff4aae1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.0214 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED_OUT-R"
+		(shape input)
+		(at 262.89 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e2c4cfd2-6568-4e84-82b1-3b0f4ded7a07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 273.8391 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2855,6 +4062,160 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_3V3"
+		(shape input)
+		(at 55.88 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ed2bf2bc-7ecc-4a81-bad6-a84b0fca1025")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.3353 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SCLK/SDA"
+		(shape input)
+		(at 55.88 60.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f177af48-d8fd-4826-912b-7d2939668fe4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.2186 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW_0-R"
+		(shape input)
+		(at 166.37 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f498863a-b33e-4e89-a7e6-aa7c62c21695")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.5842 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED_OUT"
+		(shape input)
+		(at 201.93 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f56470c6-f6ef-4964-933a-5707805be2c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 212.9585 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED-R"
+		(shape input)
+		(at 201.93 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f56470c6-f6ef-4964-933a-5707805be2c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 211.2047 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED"
+		(shape input)
+		(at 201.93 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f56470c6-f6ef-4964-933a-5707805be2c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.3623 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED_OUT-R"
+		(shape input)
+		(at 201.93 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f56470c6-f6ef-4964-933a-5707805be2c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.8009 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -3186,6 +4547,142 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 259.08 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1fba2f8d-b14e-494f-8bbf-aa54e8d0927c")
+		(property "Reference" "JP3"
+			(at 259.08 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 259.08 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 259.08 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 259.08 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "55bac425-6eda-4924-9acb-47b76be3113b")
+		)
+		(pin "2"
+			(uuid "79873a88-facf-4057-99a7-4851eb3fd74b")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 259.08 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39af1d92-097a-4e4c-9f86-5e87166342cb")
+		(property "Reference" "JP5"
+			(at 259.08 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 259.08 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 259.08 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 259.08 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0cbc1666-53f4-474d-b7ed-e67c5d1da8c0")
+		)
+		(pin "2"
+			(uuid "bdb9d033-d3b6-40d8-b551-574559ca2538")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
 		(at 74.93 120.65 0)
 		(unit 1)
@@ -3458,6 +4955,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 262.89 85.09 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "630b178e-5a58-4a29-ae11-65558ab5467b")
+		(property "Reference" "#PWR010"
+			(at 259.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VDD"
+			(at 266.7 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0670af6c-e8b5-4b4c-ac97-f7af0a89a338")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 116.84 124.46 0)
 		(unit 1)
@@ -3518,6 +5080,136 @@
 			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 226.06 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ab8e988-3938-4266-8587-8e2c7b7fff63")
+		(property "Reference" "#PWR033"
+			(at 229.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 222.25 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "54e1de64-436b-48ef-8286-1d6c99e6127b")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 233.68 85.09 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6c614b4b-6ff3-4528-af5e-f5c960f222dd")
+		(property "Reference" "#PWR025"
+			(at 229.87 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 237.49 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e6cde214-bf1c-4974-afaa-70535c8024db")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -3741,6 +5433,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 229.87 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "99581303-538c-4ee7-a62f-ceaa5a00214c")
+		(property "Reference" "JP4"
+			(at 229.87 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 229.87 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 229.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 229.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 229.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6b663b78-fe6c-4468-90e0-9eb5a98372a3")
+		)
+		(pin "2"
+			(uuid "1c40f6cf-3b74-4bd6-9e5e-4dd52ba64e49")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 185.42 107.061 0)
 		(unit 1)
@@ -3881,6 +5641,139 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 229.87 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b575f0b3-79e5-4b5d-88d5-41244944e920")
+		(property "Reference" "JP6"
+			(at 229.87 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 229.87 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 229.87 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 229.87 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 229.87 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8334d84e-1a5d-47c1-844d-71131af07231")
+		)
+		(pin "2"
+			(uuid "6da8c58a-1757-405d-b95c-4f607decf6e8")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "JP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 255.27 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c442d958-864b-44db-8467-b30fb0af3254")
+		(property "Reference" "#PWR09"
+			(at 259.08 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5VD"
+			(at 251.46 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 255.27 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4b62f9ac-599f-4fd0-becb-659688b67f64")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "+5V_1")
 		(lib_id "power:+5V")
 		(at 187.325 102.616 0)
@@ -3942,6 +5835,74 @@
 			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 229.87 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ce6b0cc3-cc8d-4115-8989-1b4234337bde")
+		(property "Reference" "JP2"
+			(at 229.87 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 229.87 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 229.87 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 229.87 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 229.87 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3223eb98-2a70-427b-9565-949f8483a920")
+		)
+		(pin "2"
+			(uuid "4d565c45-d3ef-49b5-9dc0-34fed56e9a95")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -4081,6 +6042,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 259.08 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e375ca07-10a5-4dcb-a53a-28c9ba81ba6d")
+		(property "Reference" "JP1"
+			(at 259.08 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 259.08 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 259.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 259.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4a8eb168-692c-4d31-8f15-81de9e84af3d")
+		)
+		(pin "2"
+			(uuid "6419b64b-db47-4c04-aa58-7589a5fb8b9f")
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "zzkeeb:MCU_rp2040-zero")
 		(at 149.86 114.046 0)
 		(unit 1)
@@ -4205,6 +6234,534 @@
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
 					(reference "MCU1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.08 58.42)
+		(size 34.29 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 62 126 184 1)
+		)
+		(fill
+			(color 82 186 201 1.0000)
+		)
+		(uuid "4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2")
+		(property "Sheetname" "Matrix"
+			(at 131.572 64.516 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Matrix.kicad_sch"
+			(at 132.08 85.4206 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "COL_0" input
+			(at 133.35 58.42 90)
+			(uuid "44365945-aba2-4088-8944-7ba0d577e279")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COL_0-R" input
+			(at 160.02 58.42 90)
+			(uuid "8d4ea6e7-fe9f-4110-b239-8803d38bf6db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COL_1" input
+			(at 135.89 58.42 90)
+			(uuid "75cfaf8c-55cd-472a-9c9e-4156117e23c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COL_1-R" input
+			(at 162.56 58.42 90)
+			(uuid "52136893-e39a-42c9-b2dd-5a988aed362c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COL_2" input
+			(at 138.43 58.42 90)
+			(uuid "914aba61-5703-413c-a0a4-11fe9e70b9fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COL_2-R" input
+			(at 165.1 58.42 90)
+			(uuid "5d926a45-7c2f-4832-9756-aecd34ac5267")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ROW_0" input
+			(at 132.08 73.66 180)
+			(uuid "7091eefc-d834-413a-8149-ac25ae65944c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ROW_0-R" input
+			(at 166.37 73.66 0)
+			(uuid "adfec898-2847-44ce-95e6-d8c4f4568f55")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ROW_1" input
+			(at 132.08 76.2 180)
+			(uuid "6d068742-633f-416c-8a8f-80823e07de6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ROW_1-R" input
+			(at 166.37 76.2 0)
+			(uuid "4cd31a86-5dd4-42c5-84f8-78d316113880")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ROW_2" input
+			(at 132.08 78.74 180)
+			(uuid "e20cfdba-8237-4606-81be-39cbb140c959")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ROW_2-R" input
+			(at 166.37 78.74 0)
+			(uuid "7361817b-2157-4802-82d5-48e7fd7d1d03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ROW_3" input
+			(at 132.08 81.28 180)
+			(uuid "e2f33125-61ac-4372-b53a-55a4f9d56109")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ROW_3-R" input
+			(at 166.37 81.28 0)
+			(uuid "9a3cd94c-314b-4cf6-9d81-8365a88ad917")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ROW_4" input
+			(at 132.08 83.82 180)
+			(uuid "463ecdfb-9c26-4740-af09-05b9e0bbc260")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ROW_4-R" input
+			(at 166.37 83.82 0)
+			(uuid "faebb4e2-e075-44de-90fe-009869878393")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW_ENCA" input
+			(at 132.08 71.12 180)
+			(uuid "f4ecb5b9-bf74-46cc-b57d-22d8a563592d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW_ENCA-R" input
+			(at 166.37 71.12 0)
+			(uuid "d92be76a-57d4-4624-bdfe-c626787ed2a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 189.23 67.31)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 62 126 184 1)
+		)
+		(fill
+			(color 82 186 201 1.0000)
+		)
+		(uuid "c2413030-f85b-4ab5-af2e-7e4cbe195d51")
+		(property "Sheetname" "LED"
+			(at 189.23 66.5984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LED.kicad_sch"
+			(at 189.23 79.3246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED" input
+			(at 201.93 68.58 0)
+			(uuid "9ad94cf9-65bc-43b0-a8c9-d3e5e03839b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED-R" input
+			(at 201.93 74.93 0)
+			(uuid "7202bfc3-93a2-4d3c-a677-13f44fb7012b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_OUT" input
+			(at 201.93 71.12 0)
+			(uuid "7ceeefa2-1121-42ed-bd63-11a35f0c9993")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_OUT-R" input
+			(at 201.93 77.47 0)
+			(uuid "518ebd3f-fb53-4d4e-9a5f-b77f43d1c5e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 59.69)
+		(size 30.48 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 62 126 184 1)
+		)
+		(fill
+			(color 82 186 201 1.0000)
+		)
+		(uuid "f8d44c02-80f7-4cc6-9075-a8b508a43fc0")
+		(property "Sheetname" "Displays"
+			(at 55.88 58.9784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Displays.kicad_sch"
+			(at 55.88 83.1346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V_VIK" input
+			(at 55.88 68.58 180)
+			(uuid "f51dec46-b2fd-4304-9250-49d3b0cea4fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_VIK-R" input
+			(at 86.36 68.58 0)
+			(uuid "87cc724e-f3bd-41be-a0fb-24dbb2f76a51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CS" input
+			(at 55.88 76.2 180)
+			(uuid "3cd5879e-61df-4a8a-849d-7449ee8aea2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CS-R" input
+			(at 86.36 76.2 0)
+			(uuid "b77ca7ba-3b7a-4a72-b9dc-c0c243385a94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO1" input
+			(at 55.88 71.12 180)
+			(uuid "f9f135a8-ca71-47a4-b34f-a6351460155d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO1-R" input
+			(at 86.36 71.12 0)
+			(uuid "cbd9c615-dd51-4a8f-844f-05d0c154a3bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO2" input
+			(at 55.88 73.66 180)
+			(uuid "46615866-018f-455b-9abc-38aa695a9509")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO2-R" input
+			(at 86.36 73.66 0)
+			(uuid "9499ff79-3b7f-4d79-b26a-a2ff2bac6a6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_3V3" input
+			(at 55.88 81.28 180)
+			(uuid "0d7b8c44-762a-4ddd-b0c7-9d0ab998d0f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_3V3-R" input
+			(at 86.36 81.28 0)
+			(uuid "587c83c1-9073-41de-a1f7-f98f80332f27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_OUT" input
+			(at 55.88 66.04 180)
+			(uuid "d3d02e73-d1e0-4aa6-b0e4-055bebbc7310")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_OUT-R" input
+			(at 86.36 66.04 0)
+			(uuid "ddee078f-1329-4e72-865e-00ef47e455b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MISO" input
+			(at 55.88 78.74 180)
+			(uuid "cb5e8332-e00e-48f4-8e4a-73cc4fdfd2cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO-R" input
+			(at 86.36 78.74 0)
+			(uuid "3d1d675b-9bad-4bd7-b732-65f1ddbddbc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOSI{slash}SCL" input
+			(at 55.88 63.5 180)
+			(uuid "9e13b100-531b-4ca7-8cc7-32f58631c497")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI{slash}SCL-R" input
+			(at 86.36 63.5 0)
+			(uuid "5608c581-6ab1-4b67-ada3-6b57596c8e77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCLK{slash}SDA" input
+			(at 55.88 60.96 180)
+			(uuid "2ddb831c-b6d8-4705-b194-696582ef0381")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCLK{slash}SDA-R" input
+			(at 86.36 60.96 0)
+			(uuid "76ef2a74-529b-47bd-ad5a-ec98b752c923")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Luxino"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945"
+					(page "3")
 				)
 			)
 		)

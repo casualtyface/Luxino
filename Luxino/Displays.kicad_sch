@@ -2199,6 +2199,12 @@
 					(unit 1)
 				)
 			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
+					(reference "R6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2298,6 +2304,12 @@
 					(unit 1)
 				)
 			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
+					(reference "VIK_K3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2365,6 +2377,12 @@
 					(unit 1)
 				)
 			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
+					(reference "R7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2426,6 +2444,12 @@
 		(instances
 			(project "Keyboard_AbsolClaw"
 				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/9e798b67-1f4c-46ed-ace9-524f233b8bb5"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -2496,6 +2520,12 @@
 					(unit 1)
 				)
 			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2557,6 +2587,12 @@
 		(instances
 			(project "Keyboard_AbsolClaw"
 				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/9e798b67-1f4c-46ed-ace9-524f233b8bb5"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "#PWR040")
 					(unit 1)
 				)
@@ -2625,6 +2661,12 @@
 		(instances
 			(project "Keyboard_AbsolClaw"
 				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/9e798b67-1f4c-46ed-ace9-524f233b8bb5"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "R8")
 					(unit 1)
 				)
@@ -2728,6 +2770,12 @@
 					(unit 1)
 				)
 			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
+					(reference "VIK_K1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2795,6 +2843,12 @@
 					(unit 1)
 				)
 			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
+					(reference "R5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2857,6 +2911,12 @@
 		(instances
 			(project "Keyboard_AbsolClaw"
 				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/9e798b67-1f4c-46ed-ace9-524f233b8bb5"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+			(project "Keyboard_AbsolClaw"
+				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "#PWR034")
 					(unit 1)
 				)
