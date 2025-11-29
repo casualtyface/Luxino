@@ -1,0 +1,120 @@
+28965116948471
+fingerpunch
+Jumper_THT_4_P2.00mm
+Through hole straight socket strip, 1x03, 2.00mm pitch, single row (from Kicad 4.0.7), script generated
+Through hole socket strip THT 1x03 2.00mm single row
+0
+4
+4
+fingerpunch
+Jumper_THT_5_P2.00mm
+Through hole straight socket strip, 1x03, 2.00mm pitch, single row (from Kicad 4.0.7), script generated
+Through hole socket strip THT 1x03 2.00mm single row
+0
+5
+5
+fingerpunch
+PinSocket_1x12_P2.54mm_Vertical_6x6_SplitSilk
+Through hole straight socket strip, 1x12, 2.54mm pitch, single row (from Kicad 4.0.7), script generated
+Through hole socket strip THT 1x12 2.54mm single row
+0
+12
+12
+fingerpunch
+PinSocket_1x12_P2.54mm_Vertical_FullSilk
+Through hole straight socket strip, 1x12, 2.54mm pitch, single row (from Kicad 4.0.7), script generated
+Through hole socket strip THT 1x12 2.54mm single row
+0
+12
+12
+fingerpunch
+PinSocket_1x12_P2.54mm_Vertical_IndividualSilk
+Through hole straight socket strip, 1x12, 2.54mm pitch, single row (from Kicad 4.0.7), script generated
+Through hole socket strip THT 1x12 2.54mm single row
+0
+12
+12
+fingerpunch
+PinSocket_1x12_P2.54mm_Vertical_NoSilk
+Through hole straight socket strip, 1x12, 2.54mm pitch, single row (from Kicad 4.0.7), script generated
+Through hole socket strip THT 1x12 2.54mm single row
+0
+12
+12
+fingerpunch
+Pin_D1.0mm_L10.0mm_NoRef
+solder Pin_ diameter 1.0mm, hole diameter 1.0mm (press fit), length 10.0mm
+solder Pin_ press fit
+0
+1
+1
+fingerpunch
+SolderJumper-4_P1.3mm_Bridged12_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+4
+4
+fingerpunch
+SolderJumper-4_P1.3mm_Bridged123_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+4
+4
+fingerpunch
+SolderJumper-4_P1.3mm_Bridged1234_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+4
+4
+fingerpunch
+SolderJumper-4_P1.3mm_Open_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+4
+4
+fingerpunch
+SolderJumper-5_P1.3mm_Bridged12_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+5
+5
+fingerpunch
+SolderJumper-5_P1.3mm_Bridged123_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+5
+5
+fingerpunch
+SolderJumper-5_P1.3mm_Bridged1234_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+5
+5
+fingerpunch
+SolderJumper-5_P1.3mm_Bridged12345_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+5
+5
+fingerpunch
+SolderJumper-5_P1.3mm_Open_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+5
+5
+fingerpunch
+SolderJumper-13_P1.3mm_Open_RoundedPad
+SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open
+solder jumper open
+0
+20
+13
