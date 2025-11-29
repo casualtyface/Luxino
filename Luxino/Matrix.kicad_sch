@@ -1196,6 +1196,16 @@
 		)
 		(uuid "40052804-928e-4531-9e6b-d5b3452d13bd")
 	)
+	(text "For key footprints i use Keyswitch Kicad Library plugin"
+		(exclude_from_sim no)
+		(at 170.688 109.728 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+		)
+		(uuid "83dacf7d-ebc1-4fad-ab58-6e98f7cab585")
+	)
 	(text "Root Connections"
 		(exclude_from_sim no)
 		(at 224.79 116.586 0)
