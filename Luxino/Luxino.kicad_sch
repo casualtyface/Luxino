@@ -1496,9 +1496,9 @@
 		)
 		(uuid "10a8beb1-4cf3-44fc-a2b7-2e256976ce50")
 	)
-	(text "RJ9 Conection"
+	(text "RJ11 Conection"
 		(exclude_from_sim no)
-		(at 76.454 81.026 0)
+		(at 76.962 81.026 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1526,9 +1526,9 @@
 		)
 		(uuid "d1aa4897-e0ff-4261-879c-6e54ccd75194")
 	)
-	(text "RJ9 Conection"
+	(text "RJ11 Conection"
 		(exclude_from_sim no)
-		(at 196.088 83.312 0)
+		(at 196.596 83.312 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1613,16 +1613,6 @@
 			(type default)
 		)
 		(uuid "2b011d50-db0e-47aa-9f10-3faa83e1499c")
-	)
-	(polyline
-		(pts
-			(xy 68.58 134.62) (xy 68.58 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2dc9d0de-d288-4369-ba57-c7fa904e4416")
 	)
 	(wire
 		(pts
@@ -1923,16 +1913,6 @@
 			(type default)
 		)
 		(uuid "b6a72e38-347d-4805-86b8-e72d87f23516")
-	)
-	(polyline
-		(pts
-			(xy 236.22 134.62) (xy 236.22 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c137d702-ce6a-4f00-a599-dd1fd668e105")
 	)
 	(wire
 		(pts
@@ -3124,7 +3104,7 @@
 			)
 			(justify right)
 		)
-		(uuid "81f7f84a-2b83-4d05-acc8-9c85d58b5f97")
+		(uuid "81f7f84a-2b83-4d05-acc8-9c85d58b5f98")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 126.6153 120.65 0)
 			(effects
@@ -3146,7 +3126,7 @@
 			)
 			(justify left)
 		)
-		(uuid "81f7f84a-2b83-4d05-acc8-9c85d58b5f97")
+		(uuid "81f7f84a-2b83-4d05-acc8-9c85d58b5f99")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 180.8457 118.11 0)
 			(effects
@@ -3168,7 +3148,7 @@
 			)
 			(justify left)
 		)
-		(uuid "81f7f84a-2b83-4d05-acc8-9c85d58b5f97")
+		(uuid "81f7f84a-2b83-4d05-acc8-9c85d58b5f9a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 181.0271 120.65 0)
 			(effects
