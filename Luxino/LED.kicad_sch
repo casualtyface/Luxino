@@ -846,6 +846,92 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 12.446 162.56)
+		(end 45.72 180.34)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 119256fb-82fb-4755-a663-0bd2f48eff5d)
+	)
+	(rectangle
+		(start 50.8 63.5)
+		(end 302.26 157.48)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid b3a44ac4-8279-4945-a65a-58466a1cc26c)
+	)
+	(rectangle
+		(start 50.8 162.56)
+		(end 337.82 228.6)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid f45e3174-80db-4a6b-8f2d-f4e07f4389e7)
+	)
+	(text "Root Connections"
+		(exclude_from_sim no)
+		(at 36.322 164.592 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "30a4a462-fbae-49a0-8258-aa1b8d37a67e")
+	)
+	(text "Capacitor leyout cpyed from Honeydew Keyboard.\nI don't know if it usefule but added it for good measures."
+		(exclude_from_sim no)
+		(at 90.424 165.1 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+		)
+		(uuid "5209ed6f-c2f7-4963-af97-4af735b450f3")
+	)
+	(text "LEDs footprints and symbols copyd from Prime52 Keyboard"
+		(exclude_from_sim no)
+		(at 85.09 156.464 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+		)
+		(uuid "8c8cc6a8-cd9d-49b3-9905-3e20c125cf8f")
+	)
+	(text "Capacitors Par Key"
+		(exclude_from_sim no)
+		(at 62.738 164.846 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "923c6210-f0d9-4df5-8cf8-49e60236ac6a")
+	)
+	(text "LED Par Key"
+		(exclude_from_sim no)
+		(at 58.42 155.194 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e8742a6a-60bb-465d-ab1b-43d8e9bb1f7c")
+	)
 	(junction
 		(at 158.75 137.16)
 		(diameter 0)
@@ -853,7 +939,13 @@
 		(uuid "03abfe69-ea02-46aa-8540-5ce283270fd4")
 	)
 	(junction
-		(at 50.8 196.85)
+		(at 265.43 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "043ee85a-8c51-4d6b-bd02-0858c391a012")
+	)
+	(junction
+		(at 78.74 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0466bd78-c30d-4166-9f32-47feea1d03e4")
@@ -865,13 +957,13 @@
 		(uuid "08076e1b-8c4a-409d-9b43-04fd741d6ad5")
 	)
 	(junction
-		(at 71.12 156.21)
+		(at 99.06 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08bfd885-0a57-4a78-8892-046de6a84802")
 	)
 	(junction
-		(at 243.84 196.85)
+		(at 271.78 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09de952c-cdb9-45b9-99bf-2285fc21eb35")
@@ -889,19 +981,19 @@
 		(uuid "0bf619ca-be92-4b04-99a4-a7e5314b2bbd")
 	)
 	(junction
-		(at 81.28 196.85)
+		(at 109.22 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d05d30b-d709-43d3-9526-4edecf5b7e3b")
 	)
 	(junction
-		(at 50.8 186.69)
+		(at 78.74 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d095669-f19b-4093-8b8e-d1d2c174e5b3")
 	)
 	(junction
-		(at 140.97 74.93)
+		(at 143.51 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0df3e166-7b20-40fb-96db-0eeaf726c5f9")
@@ -913,13 +1005,13 @@
 		(uuid "10bf0288-0b20-439a-b406-6db920839c38")
 	)
 	(junction
-		(at 91.44 186.69)
+		(at 119.38 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "11364e8f-1476-4358-b5af-88334da54d15")
 	)
 	(junction
-		(at 201.93 95.25)
+		(at 204.47 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "11e4d405-f6f7-450a-b5f0-784f65d2557f")
@@ -929,12 +1021,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "143e9529-38f9-40f5-9cf2-e7d8f9a45731")
-	)
-	(junction
-		(at 262.89 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1566aae4-92d2-453c-99d9-72731567e6f1")
 	)
 	(junction
 		(at 173.99 152.4)
@@ -949,7 +1035,13 @@
 		(uuid "1624655e-d6d4-4f78-806d-36a9a858263e")
 	)
 	(junction
-		(at 111.76 156.21)
+		(at 280.67 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "176d7799-d7ab-4867-884b-8ca733ad9931")
+	)
+	(junction
+		(at 139.7 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "18184f61-ea82-4d53-8363-1ba68eef3b96")
@@ -961,16 +1053,10 @@
 		(uuid "18c19e38-ea6d-4635-993f-5ec010b95c21")
 	)
 	(junction
-		(at 71.12 196.85)
+		(at 99.06 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "19490f07-ab4b-43b1-ad01-c037e69b2cb0")
-	)
-	(junction
-		(at 265.43 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a11ca32-a84c-4971-b37c-48e1d8afe736")
 	)
 	(junction
 		(at 250.19 132.08)
@@ -979,37 +1065,31 @@
 		(uuid "227b7063-1e34-4c8a-86da-bd2e7e82e750")
 	)
 	(junction
-		(at 223.52 166.37)
+		(at 251.46 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24103ac8-5e05-4383-a893-d7db3e2dc709")
 	)
 	(junction
-		(at 275.59 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "26edddb8-7243-45af-9461-f35349619565")
-	)
-	(junction
-		(at 284.48 166.37)
+		(at 312.42 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "289aedfe-444f-489b-9b72-8154bd9617da")
 	)
 	(junction
-		(at 101.6 196.85)
+		(at 129.54 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29de5b9a-02a2-4464-a444-8aba543e7cd0")
 	)
 	(junction
-		(at 186.69 110.49)
+		(at 189.23 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a1c44e4-9ea1-4721-b922-2267822d26ed")
 	)
 	(junction
-		(at 152.4 196.85)
+		(at 180.34 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2b090f47-b6c5-441b-baea-c410ad1419ec")
@@ -1021,43 +1101,37 @@
 		(uuid "2b25595f-e30e-4208-9fd5-980de86e70cc")
 	)
 	(junction
-		(at 262.89 95.25)
+		(at 280.67 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2d30f25f-df20-48b3-b152-ddf3bb8186b3")
+		(uuid "2b2b1ed7-1e92-4a5b-8d61-6982ac68adb5")
 	)
 	(junction
-		(at 254 186.69)
+		(at 281.94 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d806b8e-d549-42b7-aa01-29a9b3a27e7a")
 	)
 	(junction
-		(at 233.68 186.69)
+		(at 261.62 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e9bbac5-ea0f-47c8-bcad-e7c8bdd00a10")
 	)
 	(junction
-		(at 265.43 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3032447c-c3e5-4868-9ca1-fb2511eb474f")
-	)
-	(junction
-		(at 152.4 166.37)
+		(at 180.34 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "305089d2-35f6-45b4-81bb-2513778f89de")
 	)
 	(junction
-		(at 81.28 186.69)
+		(at 109.22 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "327647e1-91f1-4e58-88f3-d9e74d088c88")
 	)
 	(junction
-		(at 125.73 95.25)
+		(at 128.27 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3510eec7-7d76-4ec2-bbaa-d380081da992")
@@ -1069,31 +1143,31 @@
 		(uuid "35c9d6f5-0abb-4910-948d-86c3cbe90862")
 	)
 	(junction
-		(at 121.92 166.37)
+		(at 149.86 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "367ad581-89e6-46b8-9b34-85158f7adfda")
 	)
 	(junction
-		(at 264.16 196.85)
+		(at 292.1 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "37bdda6e-c83f-4c11-bbcd-1cc3d5583c86")
 	)
 	(junction
-		(at 247.65 95.25)
+		(at 250.19 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38160de2-b58c-4853-9876-d2f9eeed942e")
 	)
 	(junction
-		(at 80.01 74.93)
+		(at 82.55 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "39649cab-dbee-4ab0-a7a6-6ac6a20e409d")
 	)
 	(junction
-		(at 201.93 110.49)
+		(at 204.47 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "397dba68-fb38-42ec-ac6a-54fdf4b3caa2")
@@ -1105,19 +1179,19 @@
 		(uuid "3a234ef6-835b-42e7-bf0e-74944c005d2f")
 	)
 	(junction
-		(at 247.65 110.49)
+		(at 250.19 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3afee5e7-3206-458c-b6e5-c4729a5f7bea")
 	)
 	(junction
-		(at 121.92 186.69)
+		(at 149.86 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3c3b4125-3f98-4c40-ab59-d94d6fff46da")
 	)
 	(junction
-		(at 203.2 166.37)
+		(at 231.14 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3f8dc80d-0d27-4e6e-998f-f43b7bee505b")
@@ -1129,43 +1203,49 @@
 		(uuid "43c4ee1e-30c5-40a5-8789-c5870bc06b79")
 	)
 	(junction
-		(at 243.84 156.21)
+		(at 271.78 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "445f8b1c-b3b9-4504-9bda-f83acd2baf97")
 	)
 	(junction
-		(at 254 166.37)
+		(at 281.94 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "447c6ae4-8eee-4cb8-8915-cb61f795b6f6")
 	)
 	(junction
-		(at 247.65 90.17)
+		(at 250.19 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4674c93e-8675-45ce-95ef-0339366cb4c8")
 	)
 	(junction
-		(at 50.8 166.37)
+		(at 280.67 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "46a43874-a13b-411f-a762-1ef5a14a7d45")
+	)
+	(junction
+		(at 78.74 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "46fe81e8-371d-428f-8692-d50bb7535d8e")
 	)
 	(junction
-		(at 171.45 90.17)
+		(at 173.99 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "48a06991-c052-4618-8f8e-da1a3e2e8968")
 	)
 	(junction
-		(at 254 196.85)
+		(at 281.94 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a307131-7452-47cd-bc2f-34001a6efd5a")
 	)
 	(junction
-		(at 40.64 166.37)
+		(at 68.58 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4afa8d1c-14b0-4b08-a863-fb53e056d9fa")
@@ -1177,31 +1257,31 @@
 		(uuid "4c5f9f94-253c-4360-980f-29be2aed1cf9")
 	)
 	(junction
-		(at 193.04 196.85)
+		(at 220.98 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c6d5d17-c29f-4e21-8dea-890e0409516a")
 	)
 	(junction
-		(at 193.04 156.21)
+		(at 220.98 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c94ffe5-700b-44e2-9dae-fde08069915a")
 	)
 	(junction
-		(at 294.64 156.21)
+		(at 322.58 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "509c6984-9149-48c6-b449-1dc6686d069a")
 	)
 	(junction
-		(at 111.76 196.85)
+		(at 139.7 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53d8664f-74ba-4946-9564-959a396f666a")
 	)
 	(junction
-		(at 171.45 110.49)
+		(at 173.99 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "543c766b-5d27-4954-85cd-18b1488f7292")
@@ -1219,25 +1299,25 @@
 		(uuid "549f1cfe-d76c-4f13-909d-00af56179f5b")
 	)
 	(junction
-		(at 91.44 166.37)
+		(at 119.38 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "55827714-67e6-401f-b549-d84218cac46e")
 	)
 	(junction
-		(at 110.49 95.25)
+		(at 113.03 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "565b5f7d-8793-4b57-b5dc-2d23f2fb600e")
 	)
 	(junction
-		(at 125.73 110.49)
+		(at 128.27 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "583ed274-900c-4ab2-9f38-8507e9a11079")
 	)
 	(junction
-		(at 294.64 186.69)
+		(at 322.58 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "58db80ad-a285-4429-9a67-6d18ae03d04f")
@@ -1249,7 +1329,7 @@
 		(uuid "58e3807c-3124-4bc4-aa64-26086a5c9c15")
 	)
 	(junction
-		(at 95.25 74.93)
+		(at 97.79 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5aa283de-42d6-444a-b198-d9a12ff4b26c")
@@ -1261,10 +1341,16 @@
 		(uuid "5d69066c-5f6f-4613-b418-9dc0923fdaf4")
 	)
 	(junction
-		(at 186.69 95.25)
+		(at 189.23 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5f706d82-6dfe-458b-9631-251ddbaf0ea6")
+	)
+	(junction
+		(at 265.43 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f7db590-45b4-4a68-8dae-9145bc34d3bc")
 	)
 	(junction
 		(at 173.99 132.08)
@@ -1273,19 +1359,19 @@
 		(uuid "617422b5-8d7c-4b4c-aec7-23b2c61f2408")
 	)
 	(junction
-		(at 213.36 186.69)
+		(at 241.3 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "61897c5f-4f10-4a66-ac18-6760723f6c0b")
 	)
 	(junction
-		(at 60.96 196.85)
+		(at 88.9 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62fdc77d-7e4f-4649-8cdf-f52e1021e338")
 	)
 	(junction
-		(at 284.48 196.85)
+		(at 312.42 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6418c65c-3a93-4d7e-8718-3dafcb19b966")
@@ -1297,28 +1383,34 @@
 		(uuid "6433a8d2-6b97-4ed4-8f08-1b51a83c080c")
 	)
 	(junction
-		(at 203.2 186.69)
+		(at 231.14 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65646843-e40d-454e-bd76-dead8431dd08")
 	)
 	(junction
-		(at 156.21 95.25)
+		(at 158.75 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65762fe0-648a-4765-be61-be85375032ac")
 	)
 	(junction
-		(at 111.76 186.69)
+		(at 139.7 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "67a3713b-8cc9-49e0-be30-929d78bb4b46")
 	)
 	(junction
-		(at 232.41 95.25)
+		(at 234.95 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6879414a-ac8d-4358-8488-8b6654156d45")
+	)
+	(junction
+		(at 280.67 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ad76b76-68e6-4f37-bc0d-696578d72704")
 	)
 	(junction
 		(at 158.75 132.08)
@@ -1333,13 +1425,19 @@
 		(uuid "6ebebd5d-a474-4e1d-b376-17c716140b84")
 	)
 	(junction
+		(at 265.43 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f9ae370-d3d1-4d1d-a447-828703d7f126")
+	)
+	(junction
 		(at 189.23 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70b864e1-ae8e-4c0e-b198-2296ad69bc3a")
 	)
 	(junction
-		(at 132.08 156.21)
+		(at 160.02 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71626376-010c-4a4e-8651-ab32dca95eb9")
@@ -1351,7 +1449,7 @@
 		(uuid "721e2051-cde1-41f0-9afa-a46ddb07b3c6")
 	)
 	(junction
-		(at 182.88 186.69)
+		(at 210.82 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7247c996-c14c-4aa5-9bb3-f1d7e75fc96b")
@@ -1369,52 +1467,52 @@
 		(uuid "72affbe6-7071-4970-a754-e145b807e28f")
 	)
 	(junction
-		(at 140.97 95.25)
+		(at 143.51 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "772b72ab-d936-4c46-b7dd-c0d8ae4405f4")
 	)
 	(junction
-		(at 60.96 156.21)
+		(at 88.9 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b13918b-b37c-4c50-aca0-a6d8a0b9216b")
 	)
 	(junction
-		(at 125.73 74.93)
+		(at 128.27 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b4e4e36-522e-4a37-ab37-221fa6df2280")
 	)
 	(junction
-		(at 156.21 74.93)
+		(at 158.75 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7bcf1af8-dcbd-4c5b-8059-afdfaab43d48")
 	)
 	(junction
-		(at 40.64 156.21)
+		(at 68.58 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c0c07c1-2546-4890-baf6-590ed305226b")
 	)
 	(junction
-		(at 142.24 156.21)
+		(at 170.18 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7d6f0527-02cc-4e33-86db-62166ab3a583")
 	)
 	(junction
-		(at 193.04 166.37)
+		(at 220.98 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f294f42-f9ad-4070-9082-d3f97586ed05")
 	)
 	(junction
-		(at 262.89 74.93)
+		(at 265.43 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8067b1e2-e017-4191-946c-bf345201434e")
+		(uuid "804df120-4a9f-4c32-bc7e-78091573c73f")
 	)
 	(junction
 		(at 97.79 152.4)
@@ -1423,67 +1521,67 @@
 		(uuid "8103c4e1-61ca-4ec4-97ab-b6928e4e925f")
 	)
 	(junction
-		(at 110.49 110.49)
+		(at 113.03 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82ca5f59-6eb3-4d6b-8e02-e04d17973576")
 	)
 	(junction
-		(at 125.73 90.17)
+		(at 128.27 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8360efa8-adc1-4279-bffd-701ad08c303a")
 	)
 	(junction
-		(at 203.2 196.85)
+		(at 231.14 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "84279913-aa25-4159-adfa-68714acf4a3c")
 	)
 	(junction
-		(at 186.69 74.93)
+		(at 189.23 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "852e2e90-c0d3-4b0f-97d5-da5456c6c634")
 	)
 	(junction
-		(at 182.88 196.85)
+		(at 210.82 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85479ca7-ee45-4156-a623-e5f4f9686774")
 	)
 	(junction
-		(at 182.88 156.21)
+		(at 210.82 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "86c32fe3-eea9-4c10-83d5-a763028c32ed")
 	)
 	(junction
-		(at 101.6 166.37)
+		(at 129.54 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "875d38b5-8267-487b-af48-9081b5160b88")
 	)
 	(junction
-		(at 232.41 90.17)
+		(at 234.95 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8801e8fc-3d10-48bd-9cc4-a43039c94fa5")
 	)
 	(junction
-		(at 223.52 186.69)
+		(at 251.46 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88799601-5b61-4033-8392-26f7c2b66656")
 	)
 	(junction
-		(at 140.97 110.49)
+		(at 143.51 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a25b5c8-15fe-4b78-a355-eb88baa1cffb")
 	)
 	(junction
-		(at 142.24 166.37)
+		(at 170.18 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b58131b-8d92-4721-9f60-04408e7ad564")
@@ -1495,31 +1593,37 @@
 		(uuid "8cdeb653-7947-4512-84d0-f8a57f5934f2")
 	)
 	(junction
-		(at 243.84 186.69)
+		(at 271.78 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d062ccf-5cf4-44f3-8a8c-c4a989ee9d3d")
 	)
 	(junction
-		(at 60.96 186.69)
+		(at 88.9 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d5e69f7-1e4e-48aa-b680-3e78d7eb4a24")
 	)
 	(junction
-		(at 80.01 90.17)
+		(at 82.55 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e0db6a0-5504-46f8-b7d9-33e360202a2b")
 	)
 	(junction
-		(at 233.68 156.21)
+		(at 261.62 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8eb2091b-2ab2-4353-ae3c-77922caffa84")
 	)
 	(junction
-		(at 186.69 90.17)
+		(at 265.43 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ffb9cae-f124-4159-bd6b-4254fe348c27")
+	)
+	(junction
+		(at 189.23 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "905fc920-af00-4120-8cfb-a4e624b05513")
@@ -1531,19 +1635,19 @@
 		(uuid "90dfcb30-9600-4fd7-a3a0-68cffce9f43a")
 	)
 	(junction
-		(at 232.41 110.49)
+		(at 234.95 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9112a5b4-4a95-43f5-8b87-dbec52d4fc75")
 	)
 	(junction
-		(at 274.32 196.85)
+		(at 302.26 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "911f449d-d876-4f70-96ef-04fd1377fdaa")
 	)
 	(junction
-		(at 217.17 110.49)
+		(at 219.71 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "926380f9-f315-4d9e-af38-9601bf4ab182")
@@ -1561,13 +1665,13 @@
 		(uuid "944caab3-7273-4906-85cc-ed580dc598ae")
 	)
 	(junction
-		(at 111.76 166.37)
+		(at 139.7 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9453ada7-b8ea-454b-b9c0-0cea5bf8f653")
 	)
 	(junction
-		(at 121.92 156.21)
+		(at 149.86 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "950d458b-887f-474b-abf9-28674f17078b")
@@ -1579,43 +1683,49 @@
 		(uuid "951ba974-7140-450f-aa51-3f15e77ee464")
 	)
 	(junction
-		(at 217.17 74.93)
+		(at 219.71 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9979fe9a-6c50-4968-89ef-7b10000f620e")
 	)
 	(junction
-		(at 110.49 90.17)
+		(at 113.03 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ba69573-406e-4d5a-9484-89ad0b24d6b4")
 	)
 	(junction
-		(at 274.32 186.69)
+		(at 302.26 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9c6baa82-d810-4e7f-a741-124044b6f327")
 	)
 	(junction
-		(at 156.21 90.17)
+		(at 158.75 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9c82fc95-c317-44c6-97ee-1bd12e207241")
 	)
 	(junction
-		(at 233.68 166.37)
+		(at 265.43 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d140f9f-f884-492c-bb4d-897e842dae59")
+	)
+	(junction
+		(at 261.62 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e2748be-36f0-4c58-b12b-ede8b3b4c1da")
 	)
 	(junction
-		(at 171.45 74.93)
+		(at 173.99 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9f5dd31a-5f6a-4dd5-8bd7-a933402838ac")
 	)
 	(junction
-		(at 294.64 196.85)
+		(at 322.58 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a080b444-dd59-4e23-badb-e6ed194ba28f")
@@ -1627,49 +1737,43 @@
 		(uuid "a0df09c7-15cb-4c57-aac5-0211478561d4")
 	)
 	(junction
-		(at 162.56 186.69)
+		(at 190.5 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a1c4d584-100d-4381-8079-0c02dbabf7b3")
 	)
 	(junction
-		(at 171.45 95.25)
+		(at 173.99 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2839d39-c838-4fd6-be52-3c78002ff5c9")
 	)
 	(junction
-		(at 284.48 186.69)
+		(at 312.42 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a505db0a-66b4-4a40-9552-e8af43a78845")
 	)
 	(junction
-		(at 156.21 110.49)
+		(at 158.75 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a56f6d0b-06ef-4f74-84be-c7eac285cf33")
 	)
 	(junction
-		(at 276.225 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a59f924c-7886-45ff-b6cb-1a9ae4183e7a")
-	)
-	(junction
-		(at 213.36 156.21)
+		(at 241.3 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6b39a2c-642d-4ca6-aa2e-772def61e5c5")
 	)
 	(junction
-		(at 182.88 166.37)
+		(at 210.82 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a781149b-cdd2-44d4-a7d5-5fe25ea0f58d")
 	)
 	(junction
-		(at 294.64 166.37)
+		(at 322.58 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9b7de00-a09d-451e-834c-4fd8cb67f86f")
@@ -1681,25 +1785,31 @@
 		(uuid "a9e08c18-b57c-4f1a-a02b-ea5406691e50")
 	)
 	(junction
-		(at 71.12 186.69)
+		(at 99.06 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa942994-6929-40fd-a6d7-f1cf20335dc1")
 	)
 	(junction
-		(at 201.93 74.93)
+		(at 204.47 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac345e5d-1610-48ab-b1ff-97bbcd298ee8")
 	)
 	(junction
-		(at 95.25 110.49)
+		(at 265.43 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae8f6303-945e-4444-bdf3-726ac5d6ff45")
+	)
+	(junction
+		(at 97.79 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae9e2386-05db-4e00-bc78-978e39158f7a")
 	)
 	(junction
-		(at 60.96 166.37)
+		(at 88.9 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "afe89945-b317-4564-af19-77078b5f44c8")
@@ -1711,7 +1821,7 @@
 		(uuid "b01bb47d-42aa-4a22-87a7-d30d7b763919")
 	)
 	(junction
-		(at 162.56 196.85)
+		(at 190.5 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b15c893f-64d3-4b97-a3ce-b40e3d7e8b24")
@@ -1723,7 +1833,7 @@
 		(uuid "b19ffe75-1845-45e2-ada3-9f277f03cdc3")
 	)
 	(junction
-		(at 213.36 196.85)
+		(at 241.3 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b26276db-a9ea-4e84-8114-14a1987606bb")
@@ -1735,88 +1845,64 @@
 		(uuid "b3737692-a103-441c-b175-ba0fbf27c20b")
 	)
 	(junction
-		(at 262.89 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3b84f18-4e8b-47ae-91bd-2102b78315e9")
-	)
-	(junction
-		(at 193.04 186.69)
+		(at 220.98 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b67b1eb5-ecb3-41ee-9e2c-8c7e1d9c3e81")
 	)
 	(junction
-		(at 162.56 156.21)
+		(at 190.5 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b8102f33-84ce-4c2e-962a-e07a23110164")
 	)
 	(junction
-		(at 217.17 90.17)
+		(at 219.71 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b8944fe2-69d2-4bd8-8595-eba3493d152c")
 	)
 	(junction
-		(at 265.43 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ba396a5a-609e-4660-983c-d397fee96217")
-	)
-	(junction
-		(at 132.08 196.85)
+		(at 160.02 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bac10b91-27fe-4a9e-92e7-77ca83bea80b")
 	)
 	(junction
-		(at 172.72 186.69)
+		(at 200.66 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc44b62a-f938-46be-b435-58aed748f9c5")
 	)
 	(junction
-		(at 101.6 186.69)
+		(at 129.54 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd636cba-3748-4b03-8014-76c4e38b5e65")
 	)
 	(junction
-		(at 142.24 186.69)
+		(at 170.18 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be612520-769d-4ad0-a76d-67f978f3490a")
 	)
 	(junction
-		(at 223.52 156.21)
+		(at 251.46 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c20e107b-fcfe-4ee1-b0af-7c5898eb2086")
 	)
 	(junction
-		(at 172.72 156.21)
+		(at 200.66 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c3b61507-9227-49b5-b8f8-e3e02a0b4cd0")
 	)
 	(junction
-		(at 273.05 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c4ec5485-1996-4060-bc66-ee61ea963a8a")
-	)
-	(junction
-		(at 172.72 196.85)
+		(at 200.66 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6279e06-5f28-4933-8722-86e470a65c55")
-	)
-	(junction
-		(at 278.765 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c85d19e4-8ba0-4fce-a6d1-005a4de74bbc")
 	)
 	(junction
 		(at 234.95 116.84)
@@ -1825,19 +1911,19 @@
 		(uuid "c9bdc8d4-3c1d-41aa-b770-62e5cd20577b")
 	)
 	(junction
-		(at 223.52 196.85)
+		(at 251.46 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cab34be9-2ee9-4e54-a0c4-f7ef98391078")
 	)
 	(junction
-		(at 243.84 166.37)
+		(at 271.78 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cabaf130-cef0-45a8-8733-f05697246b2c")
 	)
 	(junction
-		(at 81.28 166.37)
+		(at 109.22 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd742353-f57c-4170-be47-aca92b2149df")
@@ -1849,88 +1935,88 @@
 		(uuid "ce8f08ce-c82f-495a-8080-8c6102679cec")
 	)
 	(junction
-		(at 264.16 186.69)
+		(at 292.1 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cfbd2893-4e0d-4eb5-bbbf-713e169b3293")
 	)
 	(junction
-		(at 254 156.21)
+		(at 281.94 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0c9c0af-5601-4278-8423-e6760bbc27a5")
 	)
 	(junction
-		(at 217.17 95.25)
+		(at 219.71 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0fe29ca-5090-49c1-98dd-dc39cfead528")
 	)
 	(junction
-		(at 152.4 186.69)
+		(at 180.34 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d113dc19-4d86-4c71-9950-5a1074f0418d")
 	)
 	(junction
-		(at 265.43 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d2f7960f-04ea-4c71-a254-ffd493f86c9d")
-	)
-	(junction
-		(at 91.44 196.85)
+		(at 119.38 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3755c39-e3df-4ab1-9322-4741611fa3ec")
 	)
 	(junction
-		(at 110.49 74.93)
+		(at 113.03 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3b09e0d-5f22-4669-a298-2b2a133d1e85")
 	)
 	(junction
-		(at 162.56 166.37)
+		(at 190.5 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3fa7c65-7999-4c2d-8b5e-27a53bb75911")
 	)
 	(junction
-		(at 203.2 156.21)
+		(at 231.14 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3fb2044-4daf-4e6b-b169-0084d23ee16b")
 	)
 	(junction
-		(at 132.08 166.37)
+		(at 160.02 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7c9a901-87f7-47f2-9703-2f3eaacca0dd")
 	)
 	(junction
-		(at 132.08 186.69)
+		(at 160.02 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d989b2b6-8ff5-4507-9ea5-0824f4773c8d")
 	)
 	(junction
-		(at 40.64 196.85)
+		(at 68.58 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d98ff050-f767-403b-823e-ee065ae4cac5")
 	)
 	(junction
-		(at 140.97 90.17)
+		(at 143.51 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da0ad440-da2b-4e18-8891-65c5d855630d")
 	)
 	(junction
-		(at 121.92 196.85)
+		(at 149.86 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db6c6fd5-94f9-4078-86ca-264f0e77d6b1")
+	)
+	(junction
+		(at 265.43 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0bfd583-42e9-4c99-b2f0-10718b53c73a")
 	)
 	(junction
 		(at 189.23 132.08)
@@ -1945,43 +2031,43 @@
 		(uuid "e131ea00-595d-4cdc-91bb-2dc833821da4")
 	)
 	(junction
-		(at 247.65 74.93)
+		(at 250.19 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e3a17ce9-7197-431b-a383-c0edffb5079d")
 	)
 	(junction
-		(at 101.6 156.21)
+		(at 129.54 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e6be0dd2-be30-4c04-a817-9153e0b94cfc")
 	)
 	(junction
-		(at 152.4 156.21)
+		(at 180.34 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e76a2185-483d-459a-9853-810ac667d92e")
 	)
 	(junction
-		(at 95.25 90.17)
+		(at 97.79 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7ebce2f-ddc7-4e66-aef0-621153bf6250")
 	)
 	(junction
-		(at 142.24 196.85)
+		(at 170.18 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e818616e-ede5-4699-ba64-feedab5ad0a8")
 	)
 	(junction
-		(at 50.8 156.21)
+		(at 78.74 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e8ada552-a92e-4d45-aba3-c5f5e9e90113")
 	)
 	(junction
-		(at 264.16 156.21)
+		(at 292.1 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e9f1f3b3-bd6b-41d1-8b95-e92664db1c14")
@@ -1993,13 +2079,13 @@
 		(uuid "ec8a73e0-2a9d-48c8-909a-60974e6356c6")
 	)
 	(junction
-		(at 264.16 166.37)
+		(at 292.1 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee7b5a74-f3d0-42d7-88f6-5972bbfc6c62")
 	)
 	(junction
-		(at 172.72 166.37)
+		(at 200.66 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef0c66d7-4a65-4ddf-90e0-bb7bda5797e0")
@@ -2017,49 +2103,49 @@
 		(uuid "f10bd66a-3064-40b3-9023-3b44ebed4937")
 	)
 	(junction
-		(at 232.41 74.93)
+		(at 234.95 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f1a8e2f6-9c9e-42fa-b049-6acd60d5ab6e")
 	)
 	(junction
-		(at 213.36 166.37)
+		(at 241.3 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f20df39b-0c0a-47f4-8383-e853f7004b94")
 	)
 	(junction
-		(at 91.44 156.21)
+		(at 119.38 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5e772a8-f506-47ae-aae3-5e47297ed3ab")
 	)
 	(junction
-		(at 95.25 95.25)
+		(at 97.79 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8a364b8-4627-40bf-b625-640cb6b25532")
 	)
 	(junction
-		(at 71.12 166.37)
+		(at 99.06 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9c813ab-5ac3-4511-a4da-323f6b5b541d")
 	)
 	(junction
-		(at 201.93 90.17)
+		(at 204.47 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa81f15d-779e-4df3-a55a-35d583496575")
 	)
 	(junction
-		(at 274.32 156.21)
+		(at 302.26 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc9099fe-a17a-4ffd-bb57-ec3f0a660529")
 	)
 	(junction
-		(at 274.32 166.37)
+		(at 302.26 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd305c18-b3a9-4a0c-a68f-b5883c7cf6b5")
@@ -2071,32 +2157,32 @@
 		(uuid "fd9722d9-fe34-481d-88f5-0759e46465b3")
 	)
 	(junction
-		(at 233.68 196.85)
+		(at 261.62 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fda751da-3c75-44c6-bb53-29a86aab6ba0")
 	)
 	(junction
-		(at 284.48 156.21)
+		(at 312.42 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe0e6337-e67e-4fdd-b719-4d9f071e4498")
 	)
 	(junction
-		(at 81.28 156.21)
+		(at 109.22 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff68a486-a460-4066-823a-24537ec526e8")
 	)
 	(junction
-		(at 40.64 186.69)
+		(at 68.58 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff96d5d0-d51a-4e11-ae1f-63bdfffcc187")
 	)
 	(wire
 		(pts
-			(xy 294.64 156.21) (xy 304.8 156.21)
+			(xy 322.58 175.26) (xy 332.74 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2106,7 +2192,17 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 196.85) (xy 142.24 196.85)
+			(xy 55.88 175.26) (xy 55.88 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00692261-e394-43bc-8575-6376020cf752")
+	)
+	(wire
+		(pts
+			(xy 180.34 215.9) (xy 170.18 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2116,13 +2212,13 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 100.33) (xy 273.05 95.25)
+			(xy 292.1 144.78) (xy 273.05 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "02ed651e-3f34-44e4-8c01-b0fb5db4c5a9")
+		(uuid "05091a80-7597-4b31-a722-781ff6713e6b")
 	)
 	(wire
 		(pts
@@ -2136,7 +2232,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 156.21) (xy 304.8 158.75)
+			(xy 332.74 175.26) (xy 332.74 177.8)
 		)
 		(stroke
 			(width 0)
@@ -2146,7 +2242,17 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 156.21) (xy 243.84 156.21)
+			(xy 280.67 116.84) (xy 297.18 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05d458a3-c7d3-49cb-96d6-d54167e1a740")
+	)
+	(wire
+		(pts
+			(xy 261.62 175.26) (xy 271.78 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2156,17 +2262,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.225 85.09) (xy 288.29 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08db70b1-0322-46e8-8ca5-5a60e7e4c03b")
-	)
-	(wire
-		(pts
-			(xy 294.64 186.69) (xy 294.64 189.23)
+			(xy 322.58 205.74) (xy 322.58 208.28)
 		)
 		(stroke
 			(width 0)
@@ -2186,7 +2282,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 186.69) (xy 91.44 186.69)
+			(xy 109.22 205.74) (xy 119.38 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2196,7 +2292,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 194.31) (xy 71.12 196.85)
+			(xy 99.06 213.36) (xy 99.06 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2206,7 +2302,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 74.93) (xy 247.65 74.93)
+			(xy 234.95 73.66) (xy 250.19 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2216,7 +2312,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 163.83) (xy 243.84 166.37)
+			(xy 271.78 182.88) (xy 271.78 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2226,7 +2322,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 74.93) (xy 171.45 74.93)
+			(xy 158.75 73.66) (xy 173.99 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2236,7 +2332,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 166.37) (xy 182.88 166.37)
+			(xy 220.98 185.42) (xy 210.82 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2246,7 +2342,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 189.23) (xy 172.72 186.69)
+			(xy 200.66 208.28) (xy 200.66 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2256,7 +2352,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 189.23) (xy 91.44 186.69)
+			(xy 119.38 208.28) (xy 119.38 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2266,7 +2362,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 158.75) (xy 243.84 156.21)
+			(xy 271.78 177.8) (xy 271.78 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2286,7 +2382,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 137.16) (xy 35.56 137.16)
+			(xy 30.48 176.53) (xy 27.94 176.53)
 		)
 		(stroke
 			(width 0)
@@ -2296,7 +2392,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 166.37) (xy 40.64 166.37)
+			(xy 55.88 185.42) (xy 68.58 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2306,7 +2402,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 158.75) (xy 182.88 156.21)
+			(xy 210.82 177.8) (xy 210.82 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2316,7 +2412,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 166.37) (xy 50.8 166.37)
+			(xy 88.9 185.42) (xy 78.74 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2326,7 +2422,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 163.83) (xy 142.24 166.37)
+			(xy 170.18 182.88) (xy 170.18 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2336,7 +2432,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 194.31) (xy 203.2 196.85)
+			(xy 231.14 213.36) (xy 231.14 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2346,7 +2442,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 194.31) (xy 304.8 196.85)
+			(xy 332.74 213.36) (xy 332.74 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2356,17 +2452,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 142.24) (xy 275.59 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1258c583-c663-4f04-89f4-0bb4e3fa7ced")
-	)
-	(wire
-		(pts
-			(xy 35.56 132.08) (xy 38.1 132.08)
+			(xy 27.94 171.45) (xy 30.48 171.45)
 		)
 		(stroke
 			(width 0)
@@ -2376,7 +2462,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 156.21) (xy 172.72 156.21)
+			(xy 190.5 175.26) (xy 200.66 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2396,7 +2482,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 196.85) (xy 243.84 196.85)
+			(xy 281.94 215.9) (xy 271.78 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2406,7 +2492,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 158.75) (xy 172.72 156.21)
+			(xy 200.66 177.8) (xy 200.66 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2416,7 +2502,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 110.49) (xy 201.93 110.49)
+			(xy 219.71 109.22) (xy 204.47 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2426,7 +2512,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 196.85) (xy 284.48 196.85)
+			(xy 322.58 215.9) (xy 312.42 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2436,7 +2522,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 166.37) (xy 284.48 166.37)
+			(xy 322.58 185.42) (xy 312.42 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2446,17 +2532,7 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 82.55) (xy 280.67 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19e30ac0-eef5-4d14-b4d7-ab9f5fa169b4")
-	)
-	(wire
-		(pts
-			(xy 71.12 163.83) (xy 71.12 166.37)
+			(xy 99.06 182.88) (xy 99.06 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2466,7 +2542,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 166.37) (xy 71.12 166.37)
+			(xy 109.22 185.42) (xy 99.06 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2476,7 +2552,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 189.23) (xy 81.28 186.69)
+			(xy 109.22 208.28) (xy 109.22 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2486,7 +2562,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 194.31) (xy 60.96 196.85)
+			(xy 88.9 213.36) (xy 88.9 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2496,7 +2572,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 74.93) (xy 110.49 74.93)
+			(xy 97.79 73.66) (xy 113.03 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2516,7 +2592,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 186.69) (xy 243.84 186.69)
+			(xy 261.62 205.74) (xy 271.78 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2526,7 +2602,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 163.83) (xy 294.64 166.37)
+			(xy 322.58 182.88) (xy 322.58 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2546,7 +2622,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 95.25) (xy 110.49 95.25)
+			(xy 97.79 93.98) (xy 113.03 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2556,7 +2632,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 186.69) (xy 294.64 186.69)
+			(xy 312.42 205.74) (xy 322.58 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2576,7 +2652,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 163.83) (xy 254 166.37)
+			(xy 281.94 182.88) (xy 281.94 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2586,7 +2662,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 90.17) (xy 156.21 90.17)
+			(xy 143.51 88.9) (xy 158.75 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2606,7 +2682,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 163.83) (xy 223.52 166.37)
+			(xy 251.46 182.88) (xy 251.46 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2616,7 +2692,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 90.17) (xy 201.93 90.17)
+			(xy 189.23 88.9) (xy 204.47 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2626,7 +2702,17 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 194.31) (xy 91.44 196.85)
+			(xy 292.1 101.6) (xy 273.05 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "237277cb-991b-4a9d-8dd1-747ade802096")
+	)
+	(wire
+		(pts
+			(xy 119.38 213.36) (xy 119.38 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2636,7 +2722,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 95.25) (xy 201.93 95.25)
+			(xy 219.71 93.98) (xy 204.47 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2646,7 +2732,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 95.25) (xy 125.73 95.25)
+			(xy 113.03 93.98) (xy 128.27 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2666,7 +2752,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 74.93) (xy 186.69 74.93)
+			(xy 173.99 73.66) (xy 189.23 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2676,7 +2762,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 186.69) (xy 71.12 186.69)
+			(xy 88.9 205.74) (xy 99.06 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2686,7 +2772,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 95.25) (xy 140.97 95.25)
+			(xy 158.75 93.98) (xy 143.51 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2696,7 +2782,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 158.75) (xy 101.6 156.21)
+			(xy 129.54 177.8) (xy 129.54 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2726,7 +2812,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 156.21) (xy 213.36 156.21)
+			(xy 231.14 175.26) (xy 241.3 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2736,17 +2822,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 116.84) (xy 278.765 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "298cf040-6aa8-4a42-9ac7-5ef350671050")
-	)
-	(wire
-		(pts
-			(xy 171.45 110.49) (xy 156.21 110.49)
+			(xy 173.99 109.22) (xy 158.75 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2756,7 +2832,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 156.21) (xy 274.32 156.21)
+			(xy 292.1 175.26) (xy 302.26 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2776,7 +2852,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 110.49) (xy 186.69 110.49)
+			(xy 204.47 109.22) (xy 189.23 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2786,17 +2862,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 134.62) (xy 298.45 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cbe538f-681b-4081-97e1-219289f43721")
-	)
-	(wire
-		(pts
-			(xy 182.88 196.85) (xy 172.72 196.85)
+			(xy 210.82 215.9) (xy 200.66 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2806,7 +2872,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 196.85) (xy 81.28 196.85)
+			(xy 119.38 215.9) (xy 109.22 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2816,17 +2882,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.765 116.84) (xy 278.765 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "305e70c2-d37b-4764-98f3-1099cb615b21")
-	)
-	(wire
-		(pts
-			(xy 162.56 194.31) (xy 162.56 196.85)
+			(xy 190.5 213.36) (xy 190.5 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2836,7 +2892,17 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 166.37) (xy 203.2 166.37)
+			(xy 297.18 73.66) (xy 297.18 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "326f9d84-c5ff-4046-9818-82de039c77ff")
+	)
+	(wire
+		(pts
+			(xy 241.3 185.42) (xy 231.14 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2846,7 +2912,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 158.75) (xy 162.56 156.21)
+			(xy 190.5 177.8) (xy 190.5 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2856,7 +2922,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 189.23) (xy 40.64 186.69)
+			(xy 68.58 208.28) (xy 68.58 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2876,7 +2942,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 163.83) (xy 172.72 166.37)
+			(xy 200.66 182.88) (xy 200.66 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2886,7 +2952,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 166.37) (xy 213.36 166.37)
+			(xy 251.46 185.42) (xy 241.3 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2896,7 +2962,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 163.83) (xy 203.2 166.37)
+			(xy 231.14 182.88) (xy 231.14 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2906,7 +2972,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 186.69) (xy 304.8 189.23)
+			(xy 332.74 205.74) (xy 332.74 208.28)
 		)
 		(stroke
 			(width 0)
@@ -2916,7 +2982,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 196.85) (xy 101.6 196.85)
+			(xy 139.7 215.9) (xy 129.54 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2926,7 +2992,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 189.23) (xy 121.92 186.69)
+			(xy 149.86 208.28) (xy 149.86 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2936,7 +3002,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 90.17) (xy 186.69 90.17)
+			(xy 173.99 88.9) (xy 189.23 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2946,7 +3012,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 166.37) (xy 111.76 166.37)
+			(xy 149.86 185.42) (xy 139.7 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2956,7 +3022,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 110.49) (xy 95.25 110.49)
+			(xy 82.55 109.22) (xy 97.79 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2966,7 +3032,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 194.31) (xy 50.8 196.85)
+			(xy 78.74 213.36) (xy 78.74 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2976,7 +3042,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 186.69) (xy 152.4 186.69)
+			(xy 170.18 205.74) (xy 180.34 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2986,7 +3052,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 196.85) (xy 40.64 196.85)
+			(xy 55.88 215.9) (xy 68.58 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3006,7 +3072,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 163.83) (xy 40.64 166.37)
+			(xy 68.58 182.88) (xy 68.58 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3016,7 +3082,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 74.93) (xy 262.89 74.93)
+			(xy 250.19 73.66) (xy 265.43 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3026,7 +3092,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 110.49) (xy 217.17 110.49)
+			(xy 234.95 109.22) (xy 219.71 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3036,7 +3102,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 196.85) (xy 121.92 196.85)
+			(xy 160.02 215.9) (xy 149.86 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3046,7 +3112,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 186.69) (xy 101.6 186.69)
+			(xy 119.38 205.74) (xy 129.54 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3056,17 +3122,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 137.16) (xy 265.43 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "415f26fc-509e-4fb3-a0ad-05cd0f463e1c")
-	)
-	(wire
-		(pts
-			(xy 172.72 186.69) (xy 182.88 186.69)
+			(xy 200.66 205.74) (xy 210.82 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3076,7 +3132,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 156.21) (xy 233.68 156.21)
+			(xy 251.46 175.26) (xy 261.62 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3096,7 +3152,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 156.21) (xy 193.04 156.21)
+			(xy 210.82 175.26) (xy 220.98 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3116,7 +3172,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 163.83) (xy 284.48 166.37)
+			(xy 312.42 182.88) (xy 312.42 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3126,7 +3182,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 166.37) (xy 233.68 166.37)
+			(xy 271.78 185.42) (xy 261.62 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3136,23 +3192,13 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 189.23) (xy 213.36 186.69)
+			(xy 241.3 208.28) (xy 241.3 205.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "461c9395-8fab-4670-bea7-3a00697aed99")
-	)
-	(wire
-		(pts
-			(xy 270.51 82.55) (xy 280.67 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4710aa0a-a723-4b4b-b72d-eea102b3efce")
 	)
 	(wire
 		(pts
@@ -3166,7 +3212,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 158.75) (xy 203.2 156.21)
+			(xy 231.14 177.8) (xy 231.14 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3176,7 +3222,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 90.17) (xy 110.49 90.17)
+			(xy 97.79 88.9) (xy 113.03 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3186,7 +3232,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 156.21) (xy 121.92 156.21)
+			(xy 139.7 175.26) (xy 149.86 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3196,7 +3242,17 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 186.69) (xy 111.76 186.69)
+			(xy 288.29 81.28) (xy 292.1 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49a84b22-b67e-4641-b4a7-a3b511eafa6b")
+	)
+	(wire
+		(pts
+			(xy 129.54 205.74) (xy 139.7 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3216,17 +3272,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 90.17) (xy 273.05 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4dfed7de-ee5b-4628-9f08-ca9783d464f9")
-	)
-	(wire
-		(pts
-			(xy 71.12 166.37) (xy 60.96 166.37)
+			(xy 99.06 185.42) (xy 88.9 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3236,17 +3282,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 92.71) (xy 295.91 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fa66305-ca8e-4667-ade4-c3256b3cf116")
-	)
-	(wire
-		(pts
-			(xy 193.04 158.75) (xy 193.04 156.21)
+			(xy 220.98 177.8) (xy 220.98 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3256,7 +3292,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 166.37) (xy 274.32 166.37)
+			(xy 312.42 185.42) (xy 302.26 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3266,7 +3302,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 186.69) (xy 223.52 186.69)
+			(xy 241.3 205.74) (xy 251.46 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3276,7 +3312,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 90.17) (xy 232.41 90.17)
+			(xy 219.71 88.9) (xy 234.95 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3296,7 +3332,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 194.31) (xy 40.64 196.85)
+			(xy 68.58 213.36) (xy 68.58 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3306,7 +3342,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 90.17) (xy 262.89 90.17)
+			(xy 250.19 88.9) (xy 265.43 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3316,7 +3352,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 194.31) (xy 294.64 196.85)
+			(xy 322.58 213.36) (xy 322.58 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3336,7 +3372,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 186.69) (xy 233.68 186.69)
+			(xy 251.46 205.74) (xy 261.62 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3356,7 +3392,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 194.31) (xy 172.72 196.85)
+			(xy 200.66 213.36) (xy 200.66 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3366,7 +3402,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 189.23) (xy 162.56 186.69)
+			(xy 190.5 208.28) (xy 190.5 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3376,7 +3412,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 74.93) (xy 140.97 74.93)
+			(xy 128.27 73.66) (xy 143.51 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3386,7 +3422,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 163.83) (xy 264.16 166.37)
+			(xy 292.1 182.88) (xy 292.1 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3406,7 +3442,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 156.21) (xy 142.24 156.21)
+			(xy 160.02 175.26) (xy 170.18 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3416,7 +3452,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 163.83) (xy 152.4 166.37)
+			(xy 180.34 182.88) (xy 180.34 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3426,7 +3462,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 196.85) (xy 162.56 196.85)
+			(xy 200.66 215.9) (xy 190.5 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3436,7 +3472,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 74.93) (xy 95.25 74.93)
+			(xy 82.55 73.66) (xy 97.79 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3446,7 +3482,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 194.31) (xy 101.6 196.85)
+			(xy 129.54 213.36) (xy 129.54 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3456,7 +3492,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 194.31) (xy 264.16 196.85)
+			(xy 292.1 213.36) (xy 292.1 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3486,7 +3522,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 156.21) (xy 284.48 156.21)
+			(xy 302.26 175.26) (xy 312.42 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3496,7 +3532,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 163.83) (xy 233.68 166.37)
+			(xy 261.62 182.88) (xy 261.62 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3506,7 +3542,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 196.85) (xy 40.64 196.85)
+			(xy 78.74 215.9) (xy 68.58 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3516,7 +3552,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 110.49) (xy 247.65 110.49)
+			(xy 265.43 109.22) (xy 250.19 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3526,7 +3562,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 186.69) (xy 203.2 186.69)
+			(xy 220.98 205.74) (xy 231.14 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3536,7 +3572,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 110.49) (xy 232.41 110.49)
+			(xy 250.19 109.22) (xy 234.95 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3556,7 +3592,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 196.85) (xy 264.16 196.85)
+			(xy 302.26 215.9) (xy 292.1 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3576,7 +3612,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 194.31) (xy 142.24 196.85)
+			(xy 170.18 213.36) (xy 170.18 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3586,7 +3622,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 186.69) (xy 274.32 186.69)
+			(xy 292.1 205.74) (xy 302.26 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3596,7 +3632,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 158.75) (xy 213.36 156.21)
+			(xy 241.3 177.8) (xy 241.3 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3606,7 +3642,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 95.25) (xy 171.45 95.25)
+			(xy 189.23 93.98) (xy 173.99 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3616,7 +3652,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 90.17) (xy 247.65 90.17)
+			(xy 234.95 88.9) (xy 250.19 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3626,7 +3662,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 156.21) (xy 294.64 158.75)
+			(xy 322.58 175.26) (xy 322.58 177.8)
 		)
 		(stroke
 			(width 0)
@@ -3636,17 +3672,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.225 110.49) (xy 262.89 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a683423-5f0c-4212-921a-5b42bc2fbf72")
-	)
-	(wire
-		(pts
-			(xy 121.92 196.85) (xy 111.76 196.85)
+			(xy 149.86 215.9) (xy 139.7 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3656,7 +3682,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 186.69) (xy 50.8 186.69)
+			(xy 68.58 205.74) (xy 78.74 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3676,7 +3702,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 184.15) (xy 27.94 186.69)
+			(xy 55.88 203.2) (xy 55.88 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3686,7 +3712,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 95.25) (xy 232.41 95.25)
+			(xy 250.19 93.98) (xy 234.95 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3696,7 +3722,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 196.85) (xy 274.32 196.85)
+			(xy 312.42 215.9) (xy 302.26 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3706,7 +3732,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 90.17) (xy 171.45 90.17)
+			(xy 158.75 88.9) (xy 173.99 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3716,17 +3742,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 102.87) (xy 270.51 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e355d0c-87e4-48c9-9b1e-0a122199d13a")
-	)
-	(wire
-		(pts
-			(xy 201.93 95.25) (xy 186.69 95.25)
+			(xy 204.47 93.98) (xy 189.23 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3736,7 +3752,17 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 194.31) (xy 121.92 196.85)
+			(xy 297.18 116.84) (xy 297.18 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f638a2b-8722-473d-b47f-a88ef4d9376b")
+	)
+	(wire
+		(pts
+			(xy 149.86 213.36) (xy 149.86 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3746,7 +3772,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 186.69) (xy 121.92 186.69)
+			(xy 139.7 205.74) (xy 149.86 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3756,7 +3782,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 158.75) (xy 254 156.21)
+			(xy 281.94 177.8) (xy 281.94 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3766,7 +3792,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 194.31) (xy 111.76 196.85)
+			(xy 139.7 213.36) (xy 139.7 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3786,7 +3812,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 166.37) (xy 101.6 166.37)
+			(xy 139.7 185.42) (xy 129.54 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3796,7 +3822,17 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 194.31) (xy 182.88 196.85)
+			(xy 285.75 132.08) (xy 285.75 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "726cc103-3d16-4bd7-9415-c5a654454051")
+	)
+	(wire
+		(pts
+			(xy 210.82 213.36) (xy 210.82 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3806,7 +3842,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 194.31) (xy 254 196.85)
+			(xy 281.94 213.36) (xy 281.94 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3816,13 +3852,33 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 158.75) (xy 50.8 156.21)
+			(xy 297.18 109.22) (xy 265.43 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "763bb69c-9c37-46f6-af4c-6ba31bbd7664")
+	)
+	(wire
+		(pts
+			(xy 78.74 177.8) (xy 78.74 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "77b5bb71-e946-4d00-b99f-0a702d3b6564")
+	)
+	(wire
+		(pts
+			(xy 292.1 81.28) (xy 292.1 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78652a1c-6b4c-46b0-803d-85572a95f04c")
 	)
 	(wire
 		(pts
@@ -3836,7 +3892,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 186.69) (xy 304.8 186.69)
+			(xy 322.58 205.74) (xy 332.74 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3846,7 +3902,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 156.21) (xy 60.96 156.21)
+			(xy 78.74 175.26) (xy 88.9 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3866,7 +3922,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 166.37) (xy 132.08 166.37)
+			(xy 170.18 185.42) (xy 160.02 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3876,27 +3932,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 124.46) (xy 283.21 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bdfaac6-b04c-4e80-9245-9013467fcedc")
-	)
-	(wire
-		(pts
-			(xy 278.765 127) (xy 290.83 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c18bbb8-8e2d-436c-901f-bf3d17378b7a")
-	)
-	(wire
-		(pts
-			(xy 68.58 90.17) (xy 80.01 90.17)
+			(xy 71.12 88.9) (xy 82.55 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3906,7 +3942,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 74.93) (xy 201.93 74.93)
+			(xy 189.23 73.66) (xy 204.47 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3916,7 +3952,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 163.83) (xy 60.96 166.37)
+			(xy 88.9 182.88) (xy 88.9 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3926,7 +3962,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 74.93) (xy 80.01 74.93)
+			(xy 71.12 73.66) (xy 82.55 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3936,7 +3972,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 189.23) (xy 111.76 186.69)
+			(xy 139.7 208.28) (xy 139.7 205.74)
 		)
 		(stroke
 			(width 0)
@@ -3946,7 +3982,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 95.25) (xy 156.21 95.25)
+			(xy 173.99 93.98) (xy 158.75 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3956,7 +3992,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 163.83) (xy 121.92 166.37)
+			(xy 149.86 182.88) (xy 149.86 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3966,7 +4002,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 156.21) (xy 284.48 158.75)
+			(xy 312.42 175.26) (xy 312.42 177.8)
 		)
 		(stroke
 			(width 0)
@@ -3986,7 +4022,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 74.93) (xy 217.17 74.93)
+			(xy 204.47 73.66) (xy 219.71 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3996,7 +4032,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 156.21) (xy 264.16 156.21)
+			(xy 281.94 175.26) (xy 292.1 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4006,7 +4042,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 189.23) (xy 223.52 186.69)
+			(xy 251.46 208.28) (xy 251.46 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4016,13 +4052,33 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 166.37) (xy 81.28 166.37)
+			(xy 119.38 185.42) (xy 109.22 185.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8509c99e-5aaf-4f8b-a3c8-b415461a85af")
+	)
+	(wire
+		(pts
+			(xy 265.43 73.66) (xy 280.67 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85654fd0-970f-4565-a07f-2a8b825950aa")
+	)
+	(wire
+		(pts
+			(xy 288.29 124.46) (xy 292.1 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f6f556-252f-4ffb-94de-b1c3f2d5c59b")
 	)
 	(wire
 		(pts
@@ -4036,7 +4092,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 166.37) (xy 40.64 166.37)
+			(xy 78.74 185.42) (xy 68.58 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4046,7 +4102,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 158.75) (xy 91.44 156.21)
+			(xy 119.38 177.8) (xy 119.38 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4056,7 +4112,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 156.21) (xy 101.6 156.21)
+			(xy 119.38 175.26) (xy 129.54 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4066,7 +4122,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 189.23) (xy 142.24 186.69)
+			(xy 170.18 208.28) (xy 170.18 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4076,7 +4132,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 196.85) (xy 223.52 196.85)
+			(xy 261.62 215.9) (xy 251.46 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4086,7 +4142,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 189.23) (xy 182.88 186.69)
+			(xy 210.82 208.28) (xy 210.82 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4096,7 +4152,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 158.75) (xy 132.08 156.21)
+			(xy 160.02 177.8) (xy 160.02 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4106,7 +4162,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 186.69) (xy 142.24 186.69)
+			(xy 160.02 205.74) (xy 170.18 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4116,7 +4172,17 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 156.21) (xy 91.44 156.21)
+			(xy 285.75 93.98) (xy 265.43 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89ebda97-c59c-434f-a9b4-6aa5fa62a6b3")
+	)
+	(wire
+		(pts
+			(xy 109.22 175.26) (xy 119.38 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4136,7 +4202,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 186.69) (xy 132.08 186.69)
+			(xy 149.86 205.74) (xy 160.02 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4146,7 +4212,17 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 156.21) (xy 132.08 156.21)
+			(xy 285.75 137.16) (xy 265.43 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c46b46d-9ecc-4211-9e5c-710cd84826ca")
+	)
+	(wire
+		(pts
+			(xy 149.86 175.26) (xy 160.02 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4156,7 +4232,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 158.75) (xy 81.28 156.21)
+			(xy 109.22 177.8) (xy 109.22 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4166,7 +4242,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 90.17) (xy 125.73 90.17)
+			(xy 113.03 88.9) (xy 128.27 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4176,7 +4252,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 186.69) (xy 81.28 186.69)
+			(xy 99.06 205.74) (xy 109.22 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4186,7 +4262,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 189.23) (xy 243.84 186.69)
+			(xy 271.78 208.28) (xy 271.78 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4196,7 +4272,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 156.21) (xy 50.8 156.21)
+			(xy 68.58 175.26) (xy 78.74 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4216,17 +4292,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 144.78) (xy 273.05 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90f245d1-4260-4f04-9592-e3bc086ec965")
-	)
-	(wire
-		(pts
-			(xy 254 189.23) (xy 254 186.69)
+			(xy 281.94 208.28) (xy 281.94 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4236,7 +4302,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 166.37) (xy 152.4 166.37)
+			(xy 190.5 185.42) (xy 180.34 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4246,7 +4312,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 189.23) (xy 203.2 186.69)
+			(xy 231.14 208.28) (xy 231.14 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4266,7 +4332,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 110.49) (xy 140.97 110.49)
+			(xy 128.27 109.22) (xy 143.51 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4276,7 +4342,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 166.37) (xy 172.72 166.37)
+			(xy 210.82 185.42) (xy 200.66 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4286,7 +4352,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 189.23) (xy 101.6 186.69)
+			(xy 129.54 208.28) (xy 129.54 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4296,7 +4362,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 158.75) (xy 111.76 156.21)
+			(xy 139.7 177.8) (xy 139.7 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4306,7 +4372,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 163.83) (xy 162.56 166.37)
+			(xy 190.5 182.88) (xy 190.5 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4316,7 +4382,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 196.85) (xy 213.36 196.85)
+			(xy 251.46 215.9) (xy 241.3 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4326,7 +4392,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 196.85) (xy 182.88 196.85)
+			(xy 220.98 215.9) (xy 210.82 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4336,7 +4402,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 156.21) (xy 294.64 156.21)
+			(xy 312.42 175.26) (xy 322.58 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4346,7 +4412,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 186.69) (xy 40.64 186.69)
+			(xy 55.88 205.74) (xy 68.58 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4356,7 +4422,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 194.31) (xy 243.84 196.85)
+			(xy 271.78 213.36) (xy 271.78 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4366,7 +4432,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 163.83) (xy 213.36 166.37)
+			(xy 241.3 182.88) (xy 241.3 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4376,7 +4442,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 163.83) (xy 111.76 166.37)
+			(xy 139.7 182.88) (xy 139.7 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4386,7 +4452,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 196.85) (xy 294.64 196.85)
+			(xy 332.74 215.9) (xy 322.58 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4396,7 +4462,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 186.69) (xy 172.72 186.69)
+			(xy 190.5 205.74) (xy 200.66 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4406,7 +4472,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 166.37) (xy 142.24 166.37)
+			(xy 180.34 185.42) (xy 170.18 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4416,7 +4482,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 158.75) (xy 60.96 156.21)
+			(xy 88.9 177.8) (xy 88.9 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4426,7 +4492,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 163.83) (xy 193.04 166.37)
+			(xy 220.98 182.88) (xy 220.98 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4436,7 +4502,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 194.31) (xy 233.68 196.85)
+			(xy 261.62 213.36) (xy 261.62 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4446,7 +4512,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 129.54) (xy 35.56 129.54)
+			(xy 30.48 168.91) (xy 27.94 168.91)
 		)
 		(stroke
 			(width 0)
@@ -4456,7 +4522,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 156.21) (xy 152.4 156.21)
+			(xy 170.18 175.26) (xy 180.34 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4466,7 +4532,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 194.31) (xy 223.52 196.85)
+			(xy 251.46 213.36) (xy 251.46 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4476,7 +4542,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 163.83) (xy 132.08 166.37)
+			(xy 160.02 182.88) (xy 160.02 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4486,7 +4552,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 196.85) (xy 254 196.85)
+			(xy 292.1 215.9) (xy 281.94 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4496,7 +4562,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 134.62) (xy 38.1 134.62)
+			(xy 27.94 173.99) (xy 30.48 173.99)
 		)
 		(stroke
 			(width 0)
@@ -4516,7 +4582,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 110.49) (xy 171.45 110.49)
+			(xy 189.23 109.22) (xy 173.99 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4526,7 +4592,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 186.69) (xy 60.96 186.69)
+			(xy 78.74 205.74) (xy 88.9 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4536,7 +4602,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 166.37) (xy 294.64 166.37)
+			(xy 332.74 185.42) (xy 322.58 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4556,7 +4622,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 194.31) (xy 284.48 196.85)
+			(xy 312.42 213.36) (xy 312.42 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4566,7 +4632,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 156.21) (xy 254 156.21)
+			(xy 271.78 175.26) (xy 281.94 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4576,7 +4642,17 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 156.21) (xy 223.52 156.21)
+			(xy 265.43 88.9) (xy 280.67 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a874395f-c69f-4084-80b9-fc8ec8c168a5")
+	)
+	(wire
+		(pts
+			(xy 241.3 175.26) (xy 251.46 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4586,7 +4662,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 196.85) (xy 71.12 196.85)
+			(xy 109.22 215.9) (xy 99.06 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4596,7 +4672,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 158.75) (xy 40.64 156.21)
+			(xy 68.58 177.8) (xy 68.58 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4606,7 +4682,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 158.75) (xy 223.52 156.21)
+			(xy 251.46 177.8) (xy 251.46 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4616,23 +4692,23 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 153.67) (xy 27.94 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac94725f-4a3c-493d-9f3d-0e690f580a60")
-	)
-	(wire
-		(pts
-			(xy 121.92 158.75) (xy 121.92 156.21)
+			(xy 149.86 177.8) (xy 149.86 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "adeb5f70-8f6f-4470-9d73-038403947d97")
+	)
+	(wire
+		(pts
+			(xy 297.18 152.4) (xy 265.43 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae3c025b-d575-4c94-ac47-ce6f159e9370")
 	)
 	(wire
 		(pts
@@ -4646,7 +4722,17 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 90.17) (xy 217.17 90.17)
+			(xy 265.43 132.08) (xy 280.67 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4312e0d-163e-4b7d-8bed-b690acb65977")
+	)
+	(wire
+		(pts
+			(xy 204.47 88.9) (xy 219.71 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4656,7 +4742,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 189.23) (xy 274.32 186.69)
+			(xy 302.26 208.28) (xy 302.26 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4666,7 +4752,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 90.17) (xy 95.25 90.17)
+			(xy 82.55 88.9) (xy 97.79 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4676,7 +4762,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 74.93) (xy 232.41 74.93)
+			(xy 219.71 73.66) (xy 234.95 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4686,7 +4772,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 156.21) (xy 162.56 156.21)
+			(xy 180.34 175.26) (xy 190.5 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4696,7 +4782,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 82.55) (xy 72.39 82.55)
+			(xy 71.12 81.28) (xy 74.93 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4706,7 +4792,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 189.23) (xy 233.68 186.69)
+			(xy 261.62 208.28) (xy 261.62 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4716,7 +4802,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 186.69) (xy 193.04 186.69)
+			(xy 210.82 205.74) (xy 220.98 205.74)
 		)
 		(stroke
 			(width 0)
@@ -4726,7 +4812,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 95.25) (xy 95.25 95.25)
+			(xy 82.55 93.98) (xy 97.79 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4736,23 +4822,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 196.85) (xy 60.96 196.85)
+			(xy 99.06 215.9) (xy 88.9 215.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c2d6bf27-1789-44d2-a5b5-c1ba5828ba8d")
-	)
-	(wire
-		(pts
-			(xy 275.59 132.08) (xy 275.59 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3404d89-162f-41b7-8a1c-ecc5326588bc")
 	)
 	(wire
 		(pts
@@ -4766,7 +4842,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 194.31) (xy 213.36 196.85)
+			(xy 241.3 213.36) (xy 241.3 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4776,7 +4852,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 158.75) (xy 71.12 156.21)
+			(xy 99.06 177.8) (xy 99.06 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4786,7 +4862,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 110.49) (xy 110.49 110.49)
+			(xy 97.79 109.22) (xy 113.03 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4796,7 +4872,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 166.37) (xy 162.56 166.37)
+			(xy 200.66 185.42) (xy 190.5 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4816,7 +4892,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 196.85) (xy 50.8 196.85)
+			(xy 88.9 215.9) (xy 78.74 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4826,7 +4902,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 196.85) (xy 132.08 196.85)
+			(xy 170.18 215.9) (xy 160.02 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4836,7 +4912,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 194.31) (xy 132.08 196.85)
+			(xy 160.02 213.36) (xy 160.02 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4846,7 +4922,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 95.25) (xy 217.17 95.25)
+			(xy 234.95 93.98) (xy 219.71 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4856,7 +4932,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 196.85) (xy 91.44 196.85)
+			(xy 129.54 215.9) (xy 119.38 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4866,7 +4942,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 110.49) (xy 140.97 110.49)
+			(xy 158.75 109.22) (xy 143.51 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4876,7 +4952,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 166.37) (xy 243.84 166.37)
+			(xy 281.94 185.42) (xy 271.78 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4886,7 +4962,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 163.83) (xy 91.44 166.37)
+			(xy 119.38 182.88) (xy 119.38 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4896,7 +4972,17 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 194.31) (xy 193.04 196.85)
+			(xy 280.67 88.9) (xy 285.75 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb9aa9c6-4479-4b7c-bed6-97dad3ddbc6e")
+	)
+	(wire
+		(pts
+			(xy 220.98 213.36) (xy 220.98 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4906,17 +4992,7 @@
 	)
 	(wire
 		(pts
-			(xy 288.29 100.33) (xy 273.05 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc3ed003-4a54-4954-b363-e6c811b4609e")
-	)
-	(wire
-		(pts
-			(xy 233.68 158.75) (xy 233.68 156.21)
+			(xy 261.62 177.8) (xy 261.62 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4926,7 +5002,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 95.25) (xy 247.65 95.25)
+			(xy 265.43 93.98) (xy 250.19 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4936,7 +5012,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 156.21) (xy 71.12 156.21)
+			(xy 88.9 175.26) (xy 99.06 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4946,7 +5022,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 158.75) (xy 152.4 156.21)
+			(xy 180.34 177.8) (xy 180.34 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4956,27 +5032,27 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 95.25) (xy 262.89 95.25)
+			(xy 280.67 132.08) (xy 285.75 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ce8b1182-e165-4f68-920d-efcbdc1dc688")
+		(uuid "cde00420-827a-4941-9050-7d631644cff7")
 	)
 	(wire
 		(pts
-			(xy 278.765 152.4) (xy 265.43 152.4)
+			(xy 285.75 88.9) (xy 285.75 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ceff3053-d957-469b-aa0c-e17dd38c5c2f")
+		(uuid "cdeda6c7-6791-4e7b-9119-db7b33e739c8")
 	)
 	(wire
 		(pts
-			(xy 203.2 166.37) (xy 193.04 166.37)
+			(xy 231.14 185.42) (xy 220.98 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4996,7 +5072,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 196.85) (xy 152.4 196.85)
+			(xy 190.5 215.9) (xy 180.34 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5006,7 +5082,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 156.21) (xy 182.88 156.21)
+			(xy 200.66 175.26) (xy 210.82 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5016,7 +5092,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 163.83) (xy 81.28 166.37)
+			(xy 109.22 182.88) (xy 109.22 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5026,7 +5102,17 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 196.85) (xy 233.68 196.85)
+			(xy 292.1 124.46) (xy 292.1 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d19bb510-fdb8-478f-93a7-54e49cbe5af4")
+	)
+	(wire
+		(pts
+			(xy 271.78 215.9) (xy 261.62 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5036,7 +5122,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 196.85) (xy 193.04 196.85)
+			(xy 231.14 215.9) (xy 220.98 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5046,7 +5132,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 163.83) (xy 101.6 166.37)
+			(xy 129.54 182.88) (xy 129.54 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5066,7 +5152,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 189.23) (xy 152.4 186.69)
+			(xy 180.34 208.28) (xy 180.34 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5076,7 +5162,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 74.93) (xy 156.21 74.93)
+			(xy 143.51 73.66) (xy 158.75 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5086,7 +5172,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 163.83) (xy 50.8 166.37)
+			(xy 78.74 182.88) (xy 78.74 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5096,7 +5182,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 156.21) (xy 81.28 156.21)
+			(xy 99.06 175.26) (xy 109.22 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5106,7 +5192,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 186.69) (xy 284.48 189.23)
+			(xy 312.42 205.74) (xy 312.42 208.28)
 		)
 		(stroke
 			(width 0)
@@ -5116,7 +5202,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 186.69) (xy 264.16 186.69)
+			(xy 281.94 205.74) (xy 292.1 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5126,7 +5212,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 110.49) (xy 125.73 110.49)
+			(xy 113.03 109.22) (xy 128.27 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5136,7 +5222,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 166.37) (xy 91.44 166.37)
+			(xy 129.54 185.42) (xy 119.38 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5146,7 +5232,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 186.69) (xy 254 186.69)
+			(xy 271.78 205.74) (xy 281.94 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5156,7 +5242,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 194.31) (xy 274.32 196.85)
+			(xy 302.26 213.36) (xy 302.26 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5166,23 +5252,13 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 90.17) (xy 140.97 90.17)
+			(xy 128.27 88.9) (xy 143.51 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "db9e54d8-a2d3-4a4e-a954-4700a6aa7819")
-	)
-	(wire
-		(pts
-			(xy 262.89 74.93) (xy 276.225 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbb99e6e-12b7-4e75-9d38-9083fe241984")
 	)
 	(wire
 		(pts
@@ -5196,27 +5272,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.225 85.09) (xy 276.225 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dce1ce4f-3e29-43a5-bbd0-549ee95d1ee3")
-	)
-	(wire
-		(pts
-			(xy 276.225 74.93) (xy 276.225 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd4ef205-9779-4bd2-ae66-63ab45b575f9")
-	)
-	(wire
-		(pts
-			(xy 182.88 163.83) (xy 182.88 166.37)
+			(xy 210.82 182.88) (xy 210.82 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5236,7 +5292,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 189.23) (xy 132.08 186.69)
+			(xy 160.02 208.28) (xy 160.02 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5266,7 +5322,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 163.83) (xy 274.32 166.37)
+			(xy 302.26 182.88) (xy 302.26 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5276,7 +5332,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 189.23) (xy 60.96 186.69)
+			(xy 88.9 208.28) (xy 88.9 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5286,7 +5342,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 156.21) (xy 111.76 156.21)
+			(xy 129.54 175.26) (xy 139.7 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5306,7 +5362,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 196.85) (xy 203.2 196.85)
+			(xy 241.3 215.9) (xy 231.14 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5326,7 +5382,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 194.31) (xy 152.4 196.85)
+			(xy 180.34 213.36) (xy 180.34 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5336,7 +5392,17 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 166.37) (xy 223.52 166.37)
+			(xy 280.67 116.84) (xy 265.43 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5c85f05-5e88-40d8-8de4-72ca2e7f2267")
+	)
+	(wire
+		(pts
+			(xy 261.62 185.42) (xy 251.46 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5346,7 +5412,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 158.75) (xy 142.24 156.21)
+			(xy 170.18 177.8) (xy 170.18 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5356,7 +5422,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 156.21) (xy 40.64 156.21)
+			(xy 55.88 175.26) (xy 68.58 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5366,7 +5432,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 189.23) (xy 264.16 186.69)
+			(xy 292.1 208.28) (xy 292.1 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5376,7 +5442,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 186.69) (xy 284.48 186.69)
+			(xy 302.26 205.74) (xy 312.42 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5386,7 +5452,17 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 194.31) (xy 81.28 196.85)
+			(xy 280.67 73.66) (xy 297.18 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e878e5de-a042-4ff4-9827-fb93fa5886b4")
+	)
+	(wire
+		(pts
+			(xy 109.22 213.36) (xy 109.22 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5396,7 +5472,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 156.21) (xy 203.2 156.21)
+			(xy 220.98 175.26) (xy 231.14 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5406,23 +5482,13 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 163.83) (xy 304.8 166.37)
+			(xy 332.74 182.88) (xy 332.74 185.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ebe841d4-ded6-4230-b361-5d5bc2993afd")
-	)
-	(wire
-		(pts
-			(xy 283.21 124.46) (xy 283.21 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecd049eb-1a1c-4f98-a0be-2ea4386292bd")
 	)
 	(wire
 		(pts
@@ -5436,7 +5502,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 74.93) (xy 125.73 74.93)
+			(xy 113.03 73.66) (xy 128.27 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5446,7 +5512,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 189.23) (xy 71.12 186.69)
+			(xy 99.06 208.28) (xy 99.06 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5456,27 +5522,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.765 127) (xy 278.765 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f063a230-595c-4240-88a6-09512ae48137")
-	)
-	(wire
-		(pts
-			(xy 262.89 90.17) (xy 273.05 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1965c9e-8146-4796-96e8-99420a2a5a0a")
-	)
-	(wire
-		(pts
-			(xy 203.2 186.69) (xy 213.36 186.69)
+			(xy 231.14 205.74) (xy 241.3 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5486,7 +5532,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 189.23) (xy 193.04 186.69)
+			(xy 220.98 208.28) (xy 220.98 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5496,7 +5542,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 166.37) (xy 264.16 166.37)
+			(xy 302.26 185.42) (xy 292.1 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5506,7 +5552,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 158.75) (xy 264.16 156.21)
+			(xy 292.1 177.8) (xy 292.1 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5516,17 +5562,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 142.24) (xy 275.59 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4bc9ebe-f9a9-452a-b09b-a5b064f1aded")
-	)
-	(wire
-		(pts
-			(xy 274.32 158.75) (xy 274.32 156.21)
+			(xy 302.26 177.8) (xy 302.26 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5556,17 +5592,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 132.08) (xy 275.59 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8a8d7ea-efe2-4557-ad87-b52e906fda06")
-	)
-	(wire
-		(pts
-			(xy 132.08 166.37) (xy 121.92 166.37)
+			(xy 160.02 185.42) (xy 149.86 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5576,7 +5602,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 166.37) (xy 254 166.37)
+			(xy 292.1 185.42) (xy 281.94 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5586,7 +5612,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 186.69) (xy 162.56 186.69)
+			(xy 180.34 205.74) (xy 190.5 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5596,7 +5622,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 95.25) (xy 140.97 95.25)
+			(xy 128.27 93.98) (xy 143.51 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5606,7 +5632,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 189.23) (xy 50.8 186.69)
+			(xy 78.74 208.28) (xy 78.74 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5638,7 +5664,7 @@
 	)
 	(global_label "LED_OUT"
 		(shape input)
-		(at 38.1 132.08 0)
+		(at 30.48 171.45 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5648,7 +5674,7 @@
 		)
 		(uuid "2a954b18-7f6e-4638-8465-5221db9d8050")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.0491 132.08 0)
+			(at 41.4291 171.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5660,7 +5686,7 @@
 	)
 	(global_label "LED_OUT-R"
 		(shape input)
-		(at 38.1 137.16 0)
+		(at 30.48 176.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5670,7 +5696,7 @@
 		)
 		(uuid "3c9594c0-5369-4be7-99cf-08b79e0cdc8a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.0491 137.16 0)
+			(at 41.4291 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5682,7 +5708,7 @@
 	)
 	(global_label "LED_OUT"
 		(shape input)
-		(at 72.39 102.87 180)
+		(at 74.93 101.6 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5692,7 +5718,7 @@
 		)
 		(uuid "3e358207-3a2e-4ff2-90fb-e3d7449e6cf3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.3615 102.87 0)
+			(at 63.9015 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5704,7 +5730,7 @@
 	)
 	(global_label "LED"
 		(shape input)
-		(at 38.1 129.54 0)
+		(at 30.48 168.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5714,7 +5740,7 @@
 		)
 		(uuid "5ad030ac-738f-478c-ba48-fa189ba7fd41")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.8952 129.54 0)
+			(at 37.2752 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5726,7 +5752,7 @@
 	)
 	(global_label "LED-R"
 		(shape input)
-		(at 38.1 134.62 0)
+		(at 30.48 173.99 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5736,7 +5762,7 @@
 		)
 		(uuid "5ad030ac-738f-478c-ba48-fa189ba7fd42")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 47.7376 134.62 0)
+			(at 40.1176 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5770,7 +5796,7 @@
 	)
 	(global_label "LED"
 		(shape input)
-		(at 60.96 82.55 180)
+		(at 63.5 81.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5780,7 +5806,7 @@
 		)
 		(uuid "f88259d4-804b-45ea-b2f5-5c8c2277b9ae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 51.6437 82.55 0)
+			(at 54.1837 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5792,7 +5818,7 @@
 	)
 	(hierarchical_label "LED_OUT-R"
 		(shape input)
-		(at 35.56 137.16 180)
+		(at 27.94 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5803,7 +5829,7 @@
 	)
 	(hierarchical_label "LED-R"
 		(shape input)
-		(at 35.56 134.62 180)
+		(at 27.94 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5814,7 +5840,7 @@
 	)
 	(hierarchical_label "LED"
 		(shape input)
-		(at 35.56 129.54 180)
+		(at 27.94 168.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5825,7 +5851,7 @@
 	)
 	(hierarchical_label "LED_OUT"
 		(shape input)
-		(at 35.56 132.08 180)
+		(at 27.94 171.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5836,7 +5862,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 254 191.77 0)
+		(at 281.94 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5845,7 +5871,7 @@
 		(dnp no)
 		(uuid "004821ca-62d5-4c9b-ae61-e05504568185")
 		(property "Reference" "C57"
-			(at 251.46 190.5 0)
+			(at 279.4 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5854,7 +5880,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 251.46 193.04 0)
+			(at 279.4 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5863,7 +5889,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 254 191.77 0)
+			(at 281.94 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5872,7 +5898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 191.77 0)
+			(at 281.94 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5881,7 +5907,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 254 191.77 0)
+			(at 281.94 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5890,7 +5916,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 254 191.77 0)
+			(at 281.94 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5899,7 +5925,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 251.46 194.31 0)
+			(at 279.4 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5931,7 +5957,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 172.72 161.29 0)
+		(at 200.66 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5940,7 +5966,7 @@
 		(dnp no)
 		(uuid "00d24c0a-e316-4e69-b78c-087d955f9bf7")
 		(property "Reference" "C61"
-			(at 170.18 160.02 0)
+			(at 198.12 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5949,7 +5975,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 170.18 162.56 0)
+			(at 198.12 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5958,7 +5984,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 172.72 161.29 0)
+			(at 200.66 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5967,7 +5993,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 161.29 0)
+			(at 200.66 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5976,7 +6002,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 172.72 161.29 0)
+			(at 200.66 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5985,7 +6011,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 172.72 161.29 0)
+			(at 200.66 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5994,7 +6020,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 170.18 163.83 0)
+			(at 198.12 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6115,7 +6141,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 89.535 151.13 90)
+			(at 89.662 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6179,7 +6205,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 223.52 161.29 0)
+		(at 251.46 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6188,7 +6214,7 @@
 		(dnp no)
 		(uuid "056f3fa2-709e-4a36-931b-d834849a4124")
 		(property "Reference" "C71"
-			(at 220.98 160.02 0)
+			(at 248.92 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6197,7 +6223,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 220.98 162.56 0)
+			(at 248.92 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6206,7 +6232,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 223.52 161.29 0)
+			(at 251.46 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6215,7 +6241,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 161.29 0)
+			(at 251.46 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6224,7 +6250,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 223.52 161.29 0)
+			(at 251.46 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6233,7 +6259,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 223.52 161.29 0)
+			(at 251.46 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6242,7 +6268,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 220.98 163.83 0)
+			(at 248.92 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6274,7 +6300,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 233.68 161.29 0)
+		(at 261.62 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6283,7 +6309,7 @@
 		(dnp no)
 		(uuid "0b4a0c38-367d-4d0a-ba14-4004aca80010")
 		(property "Reference" "C73"
-			(at 231.14 160.02 0)
+			(at 259.08 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6292,7 +6318,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 231.14 162.56 0)
+			(at 259.08 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6301,7 +6327,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 233.68 161.29 0)
+			(at 261.62 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6310,7 +6336,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 161.29 0)
+			(at 261.62 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6319,7 +6345,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 233.68 161.29 0)
+			(at 261.62 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6328,7 +6354,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 233.68 161.29 0)
+			(at 261.62 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6337,7 +6363,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 231.14 163.83 0)
+			(at 259.08 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6369,7 +6395,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 80.01 82.55 0)
+		(at 82.55 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6377,7 +6403,7 @@
 		(dnp no)
 		(uuid "0bf2be1e-9c77-49e4-bcce-554b82a5ce9d")
 		(property "Reference" "L1"
-			(at 73.025 78.74 0)
+			(at 75.565 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6385,7 +6411,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 73.025 88.9 90)
+			(at 75.565 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6393,7 +6419,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 81.28 90.17 0)
+			(at 83.82 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6403,7 +6429,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 82.55 92.075 0)
+			(at 85.09 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6413,7 +6439,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 80.01 82.55 0)
+			(at 82.55 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6450,7 +6476,7 @@
 	(symbol
 		(lib_name "+5V_1")
 		(lib_id "power:+5V")
-		(at 68.58 74.93 0)
+		(at 71.12 73.66 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6459,7 +6485,7 @@
 		(fields_autoplaced yes)
 		(uuid "0f80f2a5-d0f5-4c39-aa86-5b7b288d9695")
 		(property "Reference" "#PWR036"
-			(at 68.58 78.74 0)
+			(at 71.12 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6468,7 +6494,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 68.58 69.85 0)
+			(at 71.12 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6476,7 +6502,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 74.93 0)
+			(at 71.12 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6485,7 +6511,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 74.93 0)
+			(at 71.12 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6494,7 +6520,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 68.58 74.93 0)
+			(at 71.12 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6619,7 +6645,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 120.015 151.13 90)
+			(at 120.142 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6683,7 +6709,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 288.29 92.71 0)
+		(at 280.67 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6691,7 +6717,7 @@
 		(dnp no)
 		(uuid "14f6c229-9a51-47a4-81a3-5928864b4297")
 		(property "Reference" "L27"
-			(at 281.305 88.9 0)
+			(at 273.685 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6699,7 +6725,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 281.305 99.06 90)
+			(at 273.685 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6707,7 +6733,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 289.56 100.33 0)
+			(at 281.94 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6717,7 +6743,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 290.83 102.235 0)
+			(at 283.21 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6727,7 +6753,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 288.29 92.71 0)
+			(at 280.67 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6843,7 +6869,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 232.41 102.87 180)
+		(at 234.95 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6851,7 +6877,7 @@
 		(dnp no)
 		(uuid "1869dad7-5a1f-4356-8626-07373d1fe7c8")
 		(property "Reference" "L22"
-			(at 239.395 106.68 0)
+			(at 241.935 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6859,7 +6885,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 239.395 96.52 90)
+			(at 241.935 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6867,7 +6893,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 231.14 95.25 0)
+			(at 233.68 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6877,7 +6903,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 229.87 93.345 0)
+			(at 232.41 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6887,7 +6913,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 102.87 0)
+			(at 234.95 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6923,7 +6949,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 203.2 191.77 0)
+		(at 231.14 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6932,7 +6958,7 @@
 		(dnp no)
 		(uuid "19a98b39-af25-4371-ad0c-f6a1ede7e058")
 		(property "Reference" "C49"
-			(at 200.66 190.5 0)
+			(at 228.6 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6941,7 +6967,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 200.66 193.04 0)
+			(at 228.6 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6950,7 +6976,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 203.2 191.77 0)
+			(at 231.14 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6959,7 +6985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 191.77 0)
+			(at 231.14 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6968,7 +6994,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 203.2 191.77 0)
+			(at 231.14 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6977,7 +7003,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 203.2 191.77 0)
+			(at 231.14 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6986,7 +7012,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 200.66 194.31 0)
+			(at 228.6 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7018,7 +7044,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 264.16 161.29 0)
+		(at 292.1 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7027,7 +7053,7 @@
 		(dnp no)
 		(uuid "1c209325-3a30-4567-8549-e8c4ac04cda5")
 		(property "Reference" "C79"
-			(at 261.62 160.02 0)
+			(at 289.56 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7036,7 +7062,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 261.62 162.56 0)
+			(at 289.56 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7045,7 +7071,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 264.16 161.29 0)
+			(at 292.1 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7054,7 +7080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 161.29 0)
+			(at 292.1 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7063,7 +7089,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 264.16 161.29 0)
+			(at 292.1 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7072,7 +7098,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 264.16 161.29 0)
+			(at 292.1 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7081,7 +7107,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 261.62 163.83 0)
+			(at 289.56 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7130,7 +7156,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 104.775 151.13 90)
+			(at 104.902 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7194,7 +7220,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 91.44 161.29 0)
+		(at 119.38 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7203,7 +7229,7 @@
 		(dnp no)
 		(uuid "20ca69af-7329-4c9e-bca3-6882393a2866")
 		(property "Reference" "C38"
-			(at 88.9 160.02 0)
+			(at 116.84 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7212,7 +7238,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 88.9 162.56 0)
+			(at 116.84 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7221,7 +7247,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 91.44 161.29 0)
+			(at 119.38 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7230,7 +7256,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 161.29 0)
+			(at 119.38 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7239,7 +7265,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 91.44 161.29 0)
+			(at 119.38 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7248,7 +7274,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 91.44 161.29 0)
+			(at 119.38 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7257,7 +7283,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 88.9 163.83 0)
+			(at 116.84 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7289,7 +7315,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 101.6 161.29 0)
+		(at 129.54 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7298,7 +7324,7 @@
 		(dnp no)
 		(uuid "20cca508-5735-4360-9216-ae593d81a129")
 		(property "Reference" "C41"
-			(at 99.06 160.02 0)
+			(at 127 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7307,7 +7333,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 99.06 162.56 0)
+			(at 127 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7316,7 +7342,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 101.6 161.29 0)
+			(at 129.54 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7325,7 +7351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 161.29 0)
+			(at 129.54 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7334,7 +7360,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 101.6 161.29 0)
+			(at 129.54 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7343,7 +7369,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 101.6 161.29 0)
+			(at 129.54 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7352,7 +7378,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 99.06 163.83 0)
+			(at 127 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7384,7 +7410,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 186.69 82.55 0)
+		(at 189.23 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7392,7 +7418,7 @@
 		(dnp no)
 		(uuid "20d470d5-53b0-4dbd-834e-7c09d95ddb01")
 		(property "Reference" "L15"
-			(at 179.705 78.74 0)
+			(at 182.245 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7400,7 +7426,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 179.705 88.9 90)
+			(at 182.245 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7408,7 +7434,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 187.96 90.17 0)
+			(at 190.5 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7418,7 +7444,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 189.23 92.075 0)
+			(at 191.77 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7428,7 +7454,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 186.69 82.55 0)
+			(at 189.23 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7544,7 +7570,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 233.68 191.77 0)
+		(at 261.62 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7553,7 +7579,7 @@
 		(dnp no)
 		(uuid "232a05b1-afd6-471b-b2b3-354907ee9c6c")
 		(property "Reference" "C54"
-			(at 231.14 190.5 0)
+			(at 259.08 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7562,7 +7588,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 231.14 193.04 0)
+			(at 259.08 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7571,7 +7597,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 233.68 191.77 0)
+			(at 261.62 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7580,7 +7606,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 191.77 0)
+			(at 261.62 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7589,7 +7615,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 233.68 191.77 0)
+			(at 261.62 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7598,7 +7624,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 233.68 191.77 0)
+			(at 261.62 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7607,7 +7633,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 231.14 194.31 0)
+			(at 259.08 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7639,7 +7665,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 50.8 161.29 0)
+		(at 78.74 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7648,7 +7674,7 @@
 		(dnp no)
 		(uuid "2360a570-2dae-4b07-af32-ba0c7a5071a0")
 		(property "Reference" "C26"
-			(at 48.26 160.02 0)
+			(at 76.2 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7657,7 +7683,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 48.26 162.56 0)
+			(at 76.2 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7666,7 +7692,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 50.8 161.29 0)
+			(at 78.74 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7675,7 +7701,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 161.29 0)
+			(at 78.74 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7684,7 +7710,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 50.8 161.29 0)
+			(at 78.74 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7693,7 +7719,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 50.8 161.29 0)
+			(at 78.74 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7702,7 +7728,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 48.26 163.83 0)
+			(at 76.2 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7734,7 +7760,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 132.08 191.77 0)
+		(at 160.02 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7743,7 +7769,7 @@
 		(dnp no)
 		(uuid "2603ae43-0d0e-4b1f-9c6f-735fb0238b97")
 		(property "Reference" "C39"
-			(at 129.54 190.5 0)
+			(at 157.48 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7752,7 +7778,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 129.54 193.04 0)
+			(at 157.48 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7761,7 +7787,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 132.08 191.77 0)
+			(at 160.02 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7770,7 +7796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 191.77 0)
+			(at 160.02 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7779,7 +7805,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 132.08 191.77 0)
+			(at 160.02 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7788,7 +7814,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 132.08 191.77 0)
+			(at 160.02 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7797,7 +7823,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 129.54 194.31 0)
+			(at 157.48 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7829,7 +7855,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 152.4 191.77 0)
+		(at 180.34 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7838,7 +7864,7 @@
 		(dnp no)
 		(uuid "277438ae-f025-413b-97c5-068fee8b6489")
 		(property "Reference" "C42"
-			(at 149.86 190.5 0)
+			(at 177.8 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7847,7 +7873,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 149.86 193.04 0)
+			(at 177.8 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7856,7 +7882,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 152.4 191.77 0)
+			(at 180.34 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7865,7 +7891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 191.77 0)
+			(at 180.34 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7874,7 +7900,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 152.4 191.77 0)
+			(at 180.34 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7883,7 +7909,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 152.4 191.77 0)
+			(at 180.34 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7892,7 +7918,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 149.86 194.31 0)
+			(at 177.8 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7924,7 +7950,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 68.58 90.17 270)
+		(at 71.12 88.9 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7932,7 +7958,7 @@
 		(dnp no)
 		(uuid "297bc204-263e-4611-9d74-1b0e300334d4")
 		(property "Reference" "#PWR013"
-			(at 62.23 90.17 0)
+			(at 64.77 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7941,7 +7967,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 90.17 90)
+			(at 66.04 88.9 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7949,7 +7975,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 90.17 0)
+			(at 71.12 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7958,7 +7984,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 90.17 0)
+			(at 71.12 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7967,7 +7993,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68.58 90.17 0)
+			(at 71.12 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7994,7 +8020,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 64.77 82.55 90)
+		(at 67.31 81.28 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8002,7 +8028,7 @@
 		(dnp no)
 		(uuid "2e310036-f98a-403d-bec5-79a9af655cc4")
 		(property "Reference" "R1"
-			(at 64.77 80.01 90)
+			(at 67.31 78.74 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8010,7 +8036,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 64.77 82.55 90)
+			(at 67.31 81.28 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8018,7 +8044,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 64.77 84.328 90)
+			(at 67.31 83.058 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8027,7 +8053,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 64.77 82.55 0)
+			(at 67.31 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8036,7 +8062,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 64.77 82.55 0)
+			(at 67.31 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8067,7 +8093,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 101.6 191.77 0)
+		(at 129.54 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8076,7 +8102,7 @@
 		(dnp no)
 		(uuid "352057fa-b149-4619-bddc-e35d2b4403f3")
 		(property "Reference" "C34"
-			(at 99.06 190.5 0)
+			(at 127 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8085,7 +8111,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 99.06 193.04 0)
+			(at 127 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8094,7 +8120,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 101.6 191.77 0)
+			(at 129.54 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8103,7 +8129,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 191.77 0)
+			(at 129.54 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8112,7 +8138,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 101.6 191.77 0)
+			(at 129.54 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8121,7 +8147,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 101.6 191.77 0)
+			(at 129.54 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8130,7 +8156,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 99.06 194.31 0)
+			(at 127 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8162,7 +8188,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 304.8 191.77 0)
+		(at 332.74 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8171,7 +8197,7 @@
 		(dnp no)
 		(uuid "36f36ee6-321b-4134-a332-c5e6431e997d")
 		(property "Reference" "C66"
-			(at 302.26 190.5 0)
+			(at 330.2 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8180,7 +8206,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 302.26 193.04 0)
+			(at 330.2 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8189,7 +8215,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 304.8 191.77 0)
+			(at 332.74 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8198,7 +8224,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 191.77 0)
+			(at 332.74 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8207,7 +8233,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 304.8 191.77 0)
+			(at 332.74 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8216,7 +8242,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 304.8 191.77 0)
+			(at 332.74 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8225,7 +8251,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 302.26 194.31 0)
+			(at 330.2 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8257,7 +8283,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 201.93 82.55 0)
+		(at 204.47 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8265,7 +8291,7 @@
 		(dnp no)
 		(uuid "39611627-c274-4f6d-aea0-2a10fd3e290f")
 		(property "Reference" "L17"
-			(at 194.945 78.74 0)
+			(at 197.485 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8273,7 +8299,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 194.945 88.9 90)
+			(at 197.485 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8281,7 +8307,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 203.2 90.17 0)
+			(at 205.74 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8291,7 +8317,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 204.47 92.075 0)
+			(at 207.01 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8301,7 +8327,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 82.55 0)
+			(at 204.47 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8337,7 +8363,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 71.12 191.77 0)
+		(at 99.06 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8346,7 +8372,7 @@
 		(dnp no)
 		(uuid "3aea2c8e-61ad-4d83-ab37-34fb4d845db1")
 		(property "Reference" "C30"
-			(at 68.58 190.5 0)
+			(at 96.52 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8355,7 +8381,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 68.58 193.04 0)
+			(at 96.52 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8364,7 +8390,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 71.12 191.77 0)
+			(at 99.06 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8373,7 +8399,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 191.77 0)
+			(at 99.06 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8382,7 +8408,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 71.12 191.77 0)
+			(at 99.06 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8391,7 +8417,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 71.12 191.77 0)
+			(at 99.06 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8400,7 +8426,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 68.58 194.31 0)
+			(at 96.52 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8432,7 +8458,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 284.48 191.77 0)
+		(at 312.42 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8441,7 +8467,7 @@
 		(dnp no)
 		(uuid "3d97442f-3463-4149-8c82-81ac567d0b2a")
 		(property "Reference" "C62"
-			(at 281.94 190.5 0)
+			(at 309.88 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8450,7 +8476,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 281.94 193.04 0)
+			(at 309.88 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8459,7 +8485,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 284.48 191.77 0)
+			(at 312.42 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8468,7 +8494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 191.77 0)
+			(at 312.42 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8477,7 +8503,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 284.48 191.77 0)
+			(at 312.42 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8486,7 +8512,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 284.48 191.77 0)
+			(at 312.42 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8495,7 +8521,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 281.94 194.31 0)
+			(at 309.88 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8607,7 +8633,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 156.21 102.87 180)
+		(at 158.75 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8615,7 +8641,7 @@
 		(dnp no)
 		(uuid "41e1c84a-5b68-4f84-b118-4436eee8d8ee")
 		(property "Reference" "L12"
-			(at 163.195 106.68 0)
+			(at 165.735 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8623,7 +8649,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 163.195 96.52 90)
+			(at 165.735 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8631,7 +8657,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 154.94 95.25 0)
+			(at 157.48 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8641,7 +8667,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 153.67 93.345 0)
+			(at 156.21 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8651,7 +8677,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 156.21 102.87 0)
+			(at 158.75 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8687,7 +8713,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 223.52 191.77 0)
+		(at 251.46 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8696,7 +8722,7 @@
 		(dnp no)
 		(uuid "42ed4913-a43d-4ed9-a773-ccec43a46340")
 		(property "Reference" "C52"
-			(at 220.98 190.5 0)
+			(at 248.92 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8705,7 +8731,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 220.98 193.04 0)
+			(at 248.92 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8714,7 +8740,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 223.52 191.77 0)
+			(at 251.46 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8723,7 +8749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 191.77 0)
+			(at 251.46 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8732,7 +8758,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 223.52 191.77 0)
+			(at 251.46 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8741,7 +8767,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 223.52 191.77 0)
+			(at 251.46 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8750,7 +8776,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 220.98 194.31 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8782,7 +8808,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 140.97 102.87 180)
+		(at 143.51 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8790,7 +8816,7 @@
 		(dnp no)
 		(uuid "44e555b0-c97d-43e2-87d3-71ac55b74fc4")
 		(property "Reference" "L10"
-			(at 147.955 106.68 0)
+			(at 150.495 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8798,7 +8824,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 147.955 96.52 90)
+			(at 150.495 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8806,7 +8832,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 139.7 95.25 0)
+			(at 142.24 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8816,7 +8842,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 138.43 93.345 0)
+			(at 140.97 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8826,7 +8852,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 102.87 0)
+			(at 143.51 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9022,7 +9048,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 125.73 102.87 0)
+		(at 128.27 101.6 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9031,7 +9057,7 @@
 		(dnp no)
 		(uuid "4607da09-16ed-4f10-8644-ae2d424b76c0")
 		(property "Reference" "L8"
-			(at 132.715 99.06 0)
+			(at 135.255 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9039,7 +9065,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 132.715 109.22 90)
+			(at 135.382 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9047,7 +9073,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 124.46 110.49 0)
+			(at 127 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9057,7 +9083,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 123.19 112.395 0)
+			(at 125.73 111.125 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9067,7 +9093,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 125.73 102.87 0)
+			(at 128.27 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9103,7 +9129,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 60.96 191.77 0)
+		(at 88.9 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9112,7 +9138,7 @@
 		(dnp no)
 		(uuid "46684b0b-6f6a-46df-9c7f-89c24f7e90ee")
 		(property "Reference" "C28"
-			(at 58.42 190.5 0)
+			(at 86.36 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9121,7 +9147,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 58.42 193.04 0)
+			(at 86.36 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9130,7 +9156,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 60.96 191.77 0)
+			(at 88.9 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9139,7 +9165,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 191.77 0)
+			(at 88.9 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9148,7 +9174,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 60.96 191.77 0)
+			(at 88.9 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9157,7 +9183,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 60.96 191.77 0)
+			(at 88.9 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9166,7 +9192,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 58.42 194.31 0)
+			(at 86.36 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9278,7 +9304,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 186.69 102.87 180)
+		(at 189.23 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9286,7 +9312,7 @@
 		(dnp no)
 		(uuid "47015e63-496a-459b-bdcd-5dc6c39b9d58")
 		(property "Reference" "L16"
-			(at 193.675 106.68 0)
+			(at 196.215 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9294,7 +9320,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 193.675 96.52 90)
+			(at 196.215 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9302,7 +9328,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 185.42 95.25 0)
+			(at 187.96 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9312,7 +9338,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 184.15 93.345 0)
+			(at 186.69 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9322,7 +9348,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 186.69 102.87 0)
+			(at 189.23 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9438,7 +9464,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 81.28 161.29 0)
+		(at 109.22 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9447,7 +9473,7 @@
 		(dnp no)
 		(uuid "4deddb21-4f82-45c4-bb75-005910c7cfb8")
 		(property "Reference" "C35"
-			(at 78.74 160.02 0)
+			(at 106.68 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9456,7 +9482,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 78.74 162.56 0)
+			(at 106.68 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9465,7 +9491,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 81.28 161.29 0)
+			(at 109.22 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9474,7 +9500,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 161.29 0)
+			(at 109.22 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9483,7 +9509,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 81.28 161.29 0)
+			(at 109.22 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9492,7 +9518,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 81.28 161.29 0)
+			(at 109.22 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9501,7 +9527,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 78.74 163.83 0)
+			(at 106.68 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9533,7 +9559,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 262.89 82.55 0)
+		(at 265.43 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9541,7 +9567,7 @@
 		(dnp no)
 		(uuid "4df13e34-2729-478e-a96b-442bb904334b")
 		(property "Reference" "L25"
-			(at 255.905 78.74 0)
+			(at 258.445 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9549,7 +9575,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 255.905 88.9 90)
+			(at 258.445 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9557,7 +9583,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 264.16 90.17 0)
+			(at 266.7 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9567,7 +9593,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 265.43 92.075 0)
+			(at 267.97 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9577,7 +9603,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 262.89 82.55 0)
+			(at 265.43 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9613,7 +9639,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 111.76 161.29 0)
+		(at 139.7 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9622,7 +9648,7 @@
 		(dnp no)
 		(uuid "4e445a26-51f6-4111-befc-7e6a3f1f1fd6")
 		(property "Reference" "C44"
-			(at 109.22 160.02 0)
+			(at 137.16 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9631,7 +9657,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 109.22 162.56 0)
+			(at 137.16 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9640,7 +9666,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 111.76 161.29 0)
+			(at 139.7 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9649,7 +9675,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 161.29 0)
+			(at 139.7 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9658,7 +9684,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 111.76 161.29 0)
+			(at 139.7 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9667,7 +9693,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 111.76 161.29 0)
+			(at 139.7 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9676,7 +9702,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 109.22 163.83 0)
+			(at 137.16 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9725,7 +9751,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 135.255 151.13 90)
+			(at 135.382 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9869,7 +9895,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 304.8 161.29 0)
+		(at 332.74 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9878,7 +9904,7 @@
 		(dnp no)
 		(uuid "6001f5a6-9d60-485c-875f-76106adb4dc2")
 		(property "Reference" "C24"
-			(at 302.26 160.02 0)
+			(at 330.2 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9887,7 +9913,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 302.26 162.56 0)
+			(at 330.2 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9896,7 +9922,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 304.8 161.29 0)
+			(at 332.74 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9905,7 +9931,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 161.29 0)
+			(at 332.74 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9914,7 +9940,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 304.8 161.29 0)
+			(at 332.74 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9923,7 +9949,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 304.8 161.29 0)
+			(at 332.74 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9932,7 +9958,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 302.26 163.83 0)
+			(at 330.2 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9964,7 +9990,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 232.41 82.55 0)
+		(at 234.95 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9972,7 +9998,7 @@
 		(dnp no)
 		(uuid "63597a61-685e-4c79-827a-5091b3c58cb5")
 		(property "Reference" "L21"
-			(at 225.425 78.74 0)
+			(at 227.965 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9980,7 +10006,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 225.425 88.9 90)
+			(at 227.965 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9988,7 +10014,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 233.68 90.17 0)
+			(at 236.22 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9998,7 +10024,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 234.95 92.075 0)
+			(at 237.49 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10008,7 +10034,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 82.55 0)
+			(at 234.95 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10204,7 +10230,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 50.8 191.77 0)
+		(at 78.74 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10213,7 +10239,7 @@
 		(dnp no)
 		(uuid "69531cd3-f5a1-4c22-8668-cb62abea9c01")
 		(property "Reference" "C27"
-			(at 48.26 190.5 0)
+			(at 76.2 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10222,7 +10248,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 48.26 193.04 0)
+			(at 76.2 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10231,7 +10257,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 50.8 191.77 0)
+			(at 78.74 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10240,7 +10266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 191.77 0)
+			(at 78.74 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10249,7 +10275,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 50.8 191.77 0)
+			(at 78.74 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10258,7 +10284,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 50.8 191.77 0)
+			(at 78.74 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10267,7 +10293,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 48.26 194.31 0)
+			(at 76.2 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10299,7 +10325,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 217.17 102.87 180)
+		(at 219.71 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10307,7 +10333,7 @@
 		(dnp no)
 		(uuid "6af155bb-9453-48f5-a503-86722fd8dc0b")
 		(property "Reference" "L20"
-			(at 224.155 106.68 0)
+			(at 226.695 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10315,7 +10341,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 224.155 96.52 90)
+			(at 226.695 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10323,7 +10349,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 215.9 95.25 0)
+			(at 218.44 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10333,7 +10359,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 214.63 93.345 0)
+			(at 217.17 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10343,7 +10369,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 217.17 102.87 0)
+			(at 219.71 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10379,7 +10405,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 142.24 161.29 0)
+		(at 170.18 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10388,7 +10414,7 @@
 		(dnp no)
 		(uuid "6d2a002f-fa49-43df-b4d5-c9e26b9e3bf5")
 		(property "Reference" "C53"
-			(at 139.7 160.02 0)
+			(at 167.64 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10397,7 +10423,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 139.7 162.56 0)
+			(at 167.64 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10406,7 +10432,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 142.24 161.29 0)
+			(at 170.18 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10415,7 +10441,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 161.29 0)
+			(at 170.18 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10424,7 +10450,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 142.24 161.29 0)
+			(at 170.18 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10433,7 +10459,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 142.24 161.29 0)
+			(at 170.18 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10442,7 +10468,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 139.7 163.83 0)
+			(at 167.64 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10474,7 +10500,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 247.65 82.55 0)
+		(at 250.19 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10482,7 +10508,7 @@
 		(dnp no)
 		(uuid "70869244-19ef-44b7-8b0a-dfa07cf17798")
 		(property "Reference" "L23"
-			(at 240.665 78.74 0)
+			(at 243.205 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10490,7 +10516,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 240.665 88.9 90)
+			(at 243.205 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10498,7 +10524,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 248.92 90.17 0)
+			(at 251.46 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10508,7 +10534,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 250.19 92.075 0)
+			(at 252.73 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10518,7 +10544,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 82.55 0)
+			(at 250.19 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10554,7 +10580,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 171.45 102.87 180)
+		(at 173.99 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10562,7 +10588,7 @@
 		(dnp no)
 		(uuid "73fd42c3-1efb-4b97-8052-d8e690ab1b02")
 		(property "Reference" "L14"
-			(at 178.435 106.68 0)
+			(at 180.975 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10570,7 +10596,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 178.435 96.52 90)
+			(at 180.975 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10578,7 +10604,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 170.18 95.25 0)
+			(at 172.72 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10588,7 +10614,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 168.91 93.345 0)
+			(at 171.45 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10598,7 +10624,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 171.45 102.87 0)
+			(at 173.99 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10634,7 +10660,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 80.01 102.87 0)
+		(at 82.55 101.6 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10643,7 +10669,7 @@
 		(dnp no)
 		(uuid "74a47be2-5ede-4795-9199-9400699b02ad")
 		(property "Reference" "L2"
-			(at 86.995 99.06 0)
+			(at 89.535 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10651,7 +10677,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 86.995 109.22 90)
+			(at 89.662 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10659,7 +10685,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 78.74 110.49 0)
+			(at 81.28 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10669,7 +10695,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 77.47 112.395 0)
+			(at 80.01 111.125 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10679,7 +10705,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 80.01 102.87 0)
+			(at 82.55 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10715,7 +10741,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 262.89 102.87 180)
+		(at 265.43 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10723,7 +10749,7 @@
 		(dnp no)
 		(uuid "7706fffa-92c8-4dfc-832d-48c8743fa637")
 		(property "Reference" "L26"
-			(at 269.875 106.68 0)
+			(at 272.415 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10731,7 +10757,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 269.875 96.52 90)
+			(at 272.415 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10739,7 +10765,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 261.62 95.25 0)
+			(at 264.16 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10749,7 +10775,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 260.35 93.345 0)
+			(at 262.89 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10759,7 +10785,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 262.89 102.87 0)
+			(at 265.43 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10795,7 +10821,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 121.92 161.29 0)
+		(at 149.86 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10804,7 +10830,7 @@
 		(dnp no)
 		(uuid "77c62c9f-7a97-4f59-a48d-ed21a063e2d0")
 		(property "Reference" "C47"
-			(at 119.38 160.02 0)
+			(at 147.32 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10813,7 +10839,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 119.38 162.56 0)
+			(at 147.32 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10822,7 +10848,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 121.92 161.29 0)
+			(at 149.86 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10831,7 +10857,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 161.29 0)
+			(at 149.86 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10840,7 +10866,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 121.92 161.29 0)
+			(at 149.86 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10849,7 +10875,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 121.92 161.29 0)
+			(at 149.86 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10858,7 +10884,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 119.38 163.83 0)
+			(at 147.32 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10890,7 +10916,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 95.25 82.55 0)
+		(at 97.79 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10898,7 +10924,7 @@
 		(dnp no)
 		(uuid "792bb870-7872-4653-b6f2-129982a7ae25")
 		(property "Reference" "L3"
-			(at 88.265 78.74 0)
+			(at 90.805 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10906,7 +10932,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 88.265 88.9 90)
+			(at 90.805 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10914,7 +10940,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 96.52 90.17 0)
+			(at 99.06 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10924,7 +10950,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 97.79 92.075 0)
+			(at 100.33 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10934,7 +10960,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 95.25 82.55 0)
+			(at 97.79 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10970,7 +10996,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 201.93 102.87 180)
+		(at 204.47 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10978,7 +11004,7 @@
 		(dnp no)
 		(uuid "7b7d9e73-da1a-47fe-855e-b7ce0d51cff9")
 		(property "Reference" "L18"
-			(at 208.915 106.68 0)
+			(at 211.455 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10986,7 +11012,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 208.915 96.52 90)
+			(at 211.455 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10994,7 +11020,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 200.66 95.25 0)
+			(at 203.2 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11004,7 +11030,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 199.39 93.345 0)
+			(at 201.93 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11014,7 +11040,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 102.87 0)
+			(at 204.47 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11050,7 +11076,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 193.04 191.77 0)
+		(at 220.98 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11059,7 +11085,7 @@
 		(dnp no)
 		(uuid "8036d589-7423-4266-a5ac-181cbf626f33")
 		(property "Reference" "C48"
-			(at 190.5 190.5 0)
+			(at 218.44 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11068,7 +11094,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 190.5 193.04 0)
+			(at 218.44 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11077,7 +11103,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 193.04 191.77 0)
+			(at 220.98 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11086,7 +11112,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 191.77 0)
+			(at 220.98 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11095,7 +11121,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 193.04 191.77 0)
+			(at 220.98 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11104,7 +11130,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 193.04 191.77 0)
+			(at 220.98 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11113,7 +11139,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 190.5 194.31 0)
+			(at 218.44 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11145,7 +11171,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 40.64 191.77 0)
+		(at 68.58 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11154,7 +11180,7 @@
 		(dnp no)
 		(uuid "8081104b-4d50-43f3-8a99-8ce9b9fcbbd0")
 		(property "Reference" "C25"
-			(at 38.1 190.5 0)
+			(at 66.04 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11163,7 +11189,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 38.1 193.04 0)
+			(at 66.04 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11172,7 +11198,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 40.64 191.77 0)
+			(at 68.58 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11181,7 +11207,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 191.77 0)
+			(at 68.58 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11190,7 +11216,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 40.64 191.77 0)
+			(at 68.58 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11199,7 +11225,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 40.64 191.77 0)
+			(at 68.58 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11208,7 +11234,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 38.1 194.31 0)
+			(at 66.04 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11240,7 +11266,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 91.44 191.77 0)
+		(at 119.38 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11249,7 +11275,7 @@
 		(dnp no)
 		(uuid "8147d882-9094-40e5-ba50-f4cc26af8d88")
 		(property "Reference" "C33"
-			(at 88.9 190.5 0)
+			(at 116.84 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11258,7 +11284,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 88.9 193.04 0)
+			(at 116.84 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11267,7 +11293,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 91.44 191.77 0)
+			(at 119.38 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11276,7 +11302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 191.77 0)
+			(at 119.38 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11285,7 +11311,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 91.44 191.77 0)
+			(at 119.38 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11294,7 +11320,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 91.44 191.77 0)
+			(at 119.38 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11303,7 +11329,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 88.9 194.31 0)
+			(at 116.84 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11335,7 +11361,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 274.32 161.29 0)
+		(at 302.26 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11344,7 +11370,7 @@
 		(dnp no)
 		(uuid "86932b76-0a46-464d-8e15-97afda399910")
 		(property "Reference" "C81"
-			(at 271.78 160.02 0)
+			(at 299.72 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11353,7 +11379,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 271.78 162.56 0)
+			(at 299.72 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11362,7 +11388,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 274.32 161.29 0)
+			(at 302.26 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11371,7 +11397,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 161.29 0)
+			(at 302.26 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11380,7 +11406,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 274.32 161.29 0)
+			(at 302.26 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11389,7 +11415,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 274.32 161.29 0)
+			(at 302.26 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11398,7 +11424,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 271.78 163.83 0)
+			(at 299.72 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11430,7 +11456,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 156.21 82.55 0)
+		(at 158.75 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11438,7 +11464,7 @@
 		(dnp no)
 		(uuid "8822d937-6488-4578-b8e8-9bf41043ab59")
 		(property "Reference" "L11"
-			(at 149.225 78.74 0)
+			(at 151.765 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11446,7 +11472,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 149.225 88.9 90)
+			(at 151.765 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11454,7 +11480,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 157.48 90.17 0)
+			(at 160.02 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11464,7 +11490,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 158.75 92.075 0)
+			(at 161.29 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11474,7 +11500,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 156.21 82.55 0)
+			(at 158.75 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11510,7 +11536,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 125.73 82.55 0)
+		(at 128.27 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11518,7 +11544,7 @@
 		(dnp no)
 		(uuid "899ce09f-4819-40da-bd0f-1bd9997243fd")
 		(property "Reference" "L7"
-			(at 118.745 78.74 0)
+			(at 121.285 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11526,7 +11552,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 118.745 88.9 90)
+			(at 121.285 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11534,7 +11560,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 127 90.17 0)
+			(at 129.54 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11544,7 +11570,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 128.27 92.075 0)
+			(at 130.81 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11554,7 +11580,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 125.73 82.55 0)
+			(at 128.27 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11670,7 +11696,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 140.97 82.55 0)
+		(at 143.51 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11678,7 +11704,7 @@
 		(dnp no)
 		(uuid "8ca3dd7a-ce35-4ea7-ac78-4e27cb395d1d")
 		(property "Reference" "L9"
-			(at 133.985 78.74 0)
+			(at 136.525 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11686,7 +11712,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 133.985 88.9 90)
+			(at 136.525 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11694,7 +11720,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 142.24 90.17 0)
+			(at 144.78 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11704,7 +11730,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 143.51 92.075 0)
+			(at 146.05 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11714,7 +11740,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 82.55 0)
+			(at 143.51 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11750,7 +11776,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 243.84 191.77 0)
+		(at 271.78 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11759,7 +11785,7 @@
 		(dnp no)
 		(uuid "8d4814ea-e1bf-46ce-b262-51a7ecd3b433")
 		(property "Reference" "C55"
-			(at 241.3 190.5 0)
+			(at 269.24 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11768,7 +11794,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 241.3 193.04 0)
+			(at 269.24 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11777,7 +11803,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 243.84 191.77 0)
+			(at 271.78 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11786,7 +11812,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 191.77 0)
+			(at 271.78 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11795,7 +11821,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 243.84 191.77 0)
+			(at 271.78 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11804,7 +11830,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 243.84 191.77 0)
+			(at 271.78 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11813,7 +11839,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 241.3 194.31 0)
+			(at 269.24 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11845,7 +11871,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 172.72 191.77 0)
+		(at 200.66 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11854,7 +11880,7 @@
 		(dnp no)
 		(uuid "8e9235b8-a52b-485c-a9bc-360c28a059ee")
 		(property "Reference" "C45"
-			(at 170.18 190.5 0)
+			(at 198.12 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11863,7 +11889,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 170.18 193.04 0)
+			(at 198.12 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11872,7 +11898,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 172.72 191.77 0)
+			(at 200.66 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11881,7 +11907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 191.77 0)
+			(at 200.66 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11890,7 +11916,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 172.72 191.77 0)
+			(at 200.66 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11899,7 +11925,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 172.72 191.77 0)
+			(at 200.66 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11908,7 +11934,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 170.18 194.31 0)
+			(at 198.12 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11940,7 +11966,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 213.36 161.29 0)
+		(at 241.3 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11949,7 +11975,7 @@
 		(dnp no)
 		(uuid "917d24a9-23c8-4eab-8a6d-5e467cd353b8")
 		(property "Reference" "C69"
-			(at 210.82 160.02 0)
+			(at 238.76 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11958,7 +11984,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 210.82 162.56 0)
+			(at 238.76 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11967,7 +11993,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 213.36 161.29 0)
+			(at 241.3 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11976,7 +12002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 161.29 0)
+			(at 241.3 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11985,7 +12011,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 213.36 161.29 0)
+			(at 241.3 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11994,7 +12020,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 213.36 161.29 0)
+			(at 241.3 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12003,7 +12029,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 210.82 163.83 0)
+			(at 238.76 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12035,7 +12061,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 203.2 161.29 0)
+		(at 231.14 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12044,7 +12070,7 @@
 		(dnp no)
 		(uuid "9eb521ff-2186-47e6-9877-09f32f77c4c5")
 		(property "Reference" "C67"
-			(at 200.66 160.02 0)
+			(at 228.6 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12053,7 +12079,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 200.66 162.56 0)
+			(at 228.6 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12062,7 +12088,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 203.2 161.29 0)
+			(at 231.14 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12071,7 +12097,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 161.29 0)
+			(at 231.14 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12080,7 +12106,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 203.2 161.29 0)
+			(at 231.14 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12089,7 +12115,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 203.2 161.29 0)
+			(at 231.14 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12098,7 +12124,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 200.66 163.83 0)
+			(at 228.6 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12130,7 +12156,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 294.64 161.29 0)
+		(at 322.58 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12139,7 +12165,7 @@
 		(dnp no)
 		(uuid "a325c2e6-5aff-4626-9af5-8d016c011c4f")
 		(property "Reference" "C85"
-			(at 292.1 160.02 0)
+			(at 320.04 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12148,7 +12174,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 292.1 162.56 0)
+			(at 320.04 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12157,7 +12183,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 294.64 161.29 0)
+			(at 322.58 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12166,7 +12192,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 294.64 161.29 0)
+			(at 322.58 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12175,7 +12201,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 294.64 161.29 0)
+			(at 322.58 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12184,7 +12210,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 294.64 161.29 0)
+			(at 322.58 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12193,7 +12219,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 292.1 163.83 0)
+			(at 320.04 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12225,7 +12251,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 60.96 161.29 0)
+		(at 88.9 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12234,7 +12260,7 @@
 		(dnp no)
 		(uuid "a55828ce-b8cb-4a7b-9aed-cdc799d5f782")
 		(property "Reference" "C29"
-			(at 58.42 160.02 0)
+			(at 86.36 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12243,7 +12269,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 58.42 162.56 0)
+			(at 86.36 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12252,7 +12278,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 60.96 161.29 0)
+			(at 88.9 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12261,7 +12287,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 161.29 0)
+			(at 88.9 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12270,7 +12296,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 60.96 161.29 0)
+			(at 88.9 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12279,7 +12305,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 60.96 161.29 0)
+			(at 88.9 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12288,7 +12314,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 58.42 163.83 0)
+			(at 86.36 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12320,7 +12346,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 121.92 191.77 0)
+		(at 149.86 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12329,7 +12355,7 @@
 		(dnp no)
 		(uuid "a814bb49-bf93-4e1e-b1a1-ccbdbf23ad13")
 		(property "Reference" "C37"
-			(at 119.38 190.5 0)
+			(at 147.32 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12338,7 +12364,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 119.38 193.04 0)
+			(at 147.32 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12347,7 +12373,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 121.92 191.77 0)
+			(at 149.86 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12356,7 +12382,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 191.77 0)
+			(at 149.86 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12365,7 +12391,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 121.92 191.77 0)
+			(at 149.86 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12374,7 +12400,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 121.92 191.77 0)
+			(at 149.86 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12383,7 +12409,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 119.38 194.31 0)
+			(at 147.32 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12415,7 +12441,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 171.45 82.55 0)
+		(at 173.99 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12423,7 +12449,7 @@
 		(dnp no)
 		(uuid "a8252577-d26e-4291-b189-f604848d0cb0")
 		(property "Reference" "L13"
-			(at 164.465 78.74 0)
+			(at 167.005 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12431,7 +12457,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 164.465 88.9 90)
+			(at 167.005 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12439,7 +12465,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 172.72 90.17 0)
+			(at 175.26 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12449,7 +12475,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 173.99 92.075 0)
+			(at 176.53 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12459,7 +12485,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 171.45 82.55 0)
+			(at 173.99 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12649,7 +12675,7 @@
 	(symbol
 		(lib_name "+5V_1")
 		(lib_id "power:+5V")
-		(at 27.94 184.15 0)
+		(at 55.88 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12658,7 +12684,7 @@
 		(fields_autoplaced yes)
 		(uuid "afcefde4-1434-49cf-bda0-a6f1757f5f4b")
 		(property "Reference" "#PWR018"
-			(at 27.94 187.96 0)
+			(at 55.88 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12667,7 +12693,7 @@
 			)
 		)
 		(property "Value" "+5VD"
-			(at 27.94 180.34 0)
+			(at 55.88 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12675,7 +12701,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 27.94 184.15 0)
+			(at 55.88 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12684,7 +12710,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 184.15 0)
+			(at 55.88 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12693,7 +12719,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 27.94 184.15 0)
+			(at 55.88 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12800,7 +12826,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 27.94 196.85 0)
+		(at 55.88 215.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12808,7 +12834,7 @@
 		(dnp no)
 		(uuid "b0483662-f2ef-4f3f-8558-03e14e85f3f9")
 		(property "Reference" "#PWR020"
-			(at 27.94 203.2 0)
+			(at 55.88 222.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12817,7 +12843,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 27.94 201.93 90)
+			(at 55.88 220.98 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12825,7 +12851,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 27.94 196.85 0)
+			(at 55.88 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12834,7 +12860,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 196.85 0)
+			(at 55.88 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12843,7 +12869,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 27.94 196.85 0)
+			(at 55.88 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12870,7 +12896,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 217.17 82.55 0)
+		(at 219.71 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12878,7 +12904,7 @@
 		(dnp no)
 		(uuid "b100f317-64ae-4284-91b9-e7ffa0ad3467")
 		(property "Reference" "L19"
-			(at 210.185 78.74 0)
+			(at 212.725 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12886,7 +12912,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 210.185 88.9 90)
+			(at 212.725 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12894,7 +12920,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 218.44 90.17 0)
+			(at 220.98 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12904,7 +12930,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 219.71 92.075 0)
+			(at 222.25 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12914,7 +12940,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 217.17 82.55 0)
+			(at 219.71 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12950,7 +12976,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 243.84 161.29 0)
+		(at 271.78 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12959,7 +12985,7 @@
 		(dnp no)
 		(uuid "b1553cf8-27ff-4127-b2ea-3ea90936d42d")
 		(property "Reference" "C75"
-			(at 241.3 160.02 0)
+			(at 269.24 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12968,7 +12994,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 241.3 162.56 0)
+			(at 269.24 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12977,7 +13003,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 243.84 161.29 0)
+			(at 271.78 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12986,7 +13012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 161.29 0)
+			(at 271.78 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12995,7 +13021,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 243.84 161.29 0)
+			(at 271.78 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13004,7 +13030,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 243.84 161.29 0)
+			(at 271.78 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13013,7 +13039,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 241.3 163.83 0)
+			(at 269.24 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13125,7 +13151,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 274.32 191.77 0)
+		(at 302.26 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13134,7 +13160,7 @@
 		(dnp no)
 		(uuid "b840bab8-85c2-43b2-a195-84a12a00b975")
 		(property "Reference" "C60"
-			(at 271.78 190.5 0)
+			(at 299.72 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13143,7 +13169,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 271.78 193.04 0)
+			(at 299.72 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13152,7 +13178,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 274.32 191.77 0)
+			(at 302.26 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13161,7 +13187,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 191.77 0)
+			(at 302.26 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13170,7 +13196,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 274.32 191.77 0)
+			(at 302.26 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13179,7 +13205,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 274.32 191.77 0)
+			(at 302.26 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13188,7 +13214,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 271.78 194.31 0)
+			(at 299.72 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13220,7 +13246,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 162.56 191.77 0)
+		(at 190.5 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13229,7 +13255,7 @@
 		(dnp no)
 		(uuid "b981257a-9ef8-47b9-95d1-6bc7030f6bf1")
 		(property "Reference" "C43"
-			(at 160.02 190.5 0)
+			(at 187.96 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13238,7 +13264,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 160.02 193.04 0)
+			(at 187.96 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13247,7 +13273,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 162.56 191.77 0)
+			(at 190.5 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13256,7 +13282,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 191.77 0)
+			(at 190.5 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13265,7 +13291,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 162.56 191.77 0)
+			(at 190.5 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13274,7 +13300,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 162.56 191.77 0)
+			(at 190.5 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13283,7 +13309,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 160.02 194.31 0)
+			(at 187.96 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13475,7 +13501,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 152.4 161.29 0)
+		(at 180.34 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13484,7 +13510,7 @@
 		(dnp no)
 		(uuid "be3eddb2-5d62-4431-844e-307bc5d40c18")
 		(property "Reference" "C56"
-			(at 149.86 160.02 0)
+			(at 177.8 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13493,7 +13519,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 149.86 162.56 0)
+			(at 177.8 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13502,7 +13528,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 152.4 161.29 0)
+			(at 180.34 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13511,7 +13537,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 161.29 0)
+			(at 180.34 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13520,7 +13546,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 152.4 161.29 0)
+			(at 180.34 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13529,7 +13555,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 152.4 161.29 0)
+			(at 180.34 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13538,7 +13564,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 149.86 163.83 0)
+			(at 177.8 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13570,7 +13596,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 213.36 191.77 0)
+		(at 241.3 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13579,7 +13605,7 @@
 		(dnp no)
 		(uuid "bebb0235-85a1-4400-862f-d8ed31956bdd")
 		(property "Reference" "C51"
-			(at 210.82 190.5 0)
+			(at 238.76 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13588,7 +13614,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 210.82 193.04 0)
+			(at 238.76 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13597,7 +13623,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 213.36 191.77 0)
+			(at 241.3 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13606,7 +13632,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 191.77 0)
+			(at 241.3 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13615,7 +13641,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 213.36 191.77 0)
+			(at 241.3 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13624,7 +13650,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 213.36 191.77 0)
+			(at 241.3 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13633,7 +13659,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 210.82 194.31 0)
+			(at 238.76 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13665,7 +13691,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 132.08 161.29 0)
+		(at 160.02 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13674,7 +13700,7 @@
 		(dnp no)
 		(uuid "bffd671e-38d5-43d2-b4d5-3b74d99d5cab")
 		(property "Reference" "C50"
-			(at 129.54 160.02 0)
+			(at 157.48 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13683,7 +13709,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 129.54 162.56 0)
+			(at 157.48 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13692,7 +13718,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 132.08 161.29 0)
+			(at 160.02 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13701,7 +13727,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 161.29 0)
+			(at 160.02 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13710,7 +13736,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 132.08 161.29 0)
+			(at 160.02 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13719,7 +13745,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 132.08 161.29 0)
+			(at 160.02 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13728,7 +13754,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 129.54 163.83 0)
+			(at 157.48 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13760,7 +13786,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 182.88 161.29 0)
+		(at 210.82 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13769,7 +13795,7 @@
 		(dnp no)
 		(uuid "c01d7afb-7e82-4e39-878f-4b13fc10684d")
 		(property "Reference" "C63"
-			(at 180.34 160.02 0)
+			(at 208.28 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13778,7 +13804,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 180.34 162.56 0)
+			(at 208.28 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13787,7 +13813,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 182.88 161.29 0)
+			(at 210.82 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13796,7 +13822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 161.29 0)
+			(at 210.82 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13805,7 +13831,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 182.88 161.29 0)
+			(at 210.82 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13814,7 +13840,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 182.88 161.29 0)
+			(at 210.82 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13823,7 +13849,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 180.34 163.83 0)
+			(at 208.28 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13855,7 +13881,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 110.49 102.87 0)
+		(at 113.03 101.6 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13864,7 +13890,7 @@
 		(dnp no)
 		(uuid "c083fedb-ce4b-4d1c-83df-6fb3d374f00e")
 		(property "Reference" "L6"
-			(at 117.475 99.06 0)
+			(at 120.015 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13872,7 +13898,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 117.475 109.22 90)
+			(at 120.142 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13880,7 +13906,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 109.22 110.49 0)
+			(at 111.76 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13890,7 +13916,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 107.95 112.395 0)
+			(at 110.49 111.125 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13900,7 +13926,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 102.87 0)
+			(at 113.03 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14016,7 +14042,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 294.64 191.77 0)
+		(at 322.58 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14025,7 +14051,7 @@
 		(dnp no)
 		(uuid "c9d058cf-f902-4bd7-8a0b-1a85da223ea8")
 		(property "Reference" "C64"
-			(at 292.1 190.5 0)
+			(at 320.04 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14034,7 +14060,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 292.1 193.04 0)
+			(at 320.04 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14043,7 +14069,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 294.64 191.77 0)
+			(at 322.58 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14052,7 +14078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 294.64 191.77 0)
+			(at 322.58 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14061,7 +14087,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 294.64 191.77 0)
+			(at 322.58 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14070,7 +14096,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 294.64 191.77 0)
+			(at 322.58 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14079,7 +14105,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 292.1 194.31 0)
+			(at 320.04 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14111,7 +14137,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 290.83 134.62 0)
+		(at 280.67 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14119,7 +14145,7 @@
 		(dnp no)
 		(uuid "ca01e856-bc33-432c-8ec8-05e21bb3f5ce")
 		(property "Reference" "L64"
-			(at 283.845 130.81 0)
+			(at 273.685 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14127,7 +14153,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 283.845 140.97 90)
+			(at 273.685 130.81 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14135,7 +14161,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 292.1 142.24 0)
+			(at 281.94 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14145,7 +14171,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 293.37 144.145 0)
+			(at 283.21 133.985 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14155,7 +14181,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 290.83 134.62 0)
+			(at 280.67 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14191,7 +14217,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 162.56 161.29 0)
+		(at 190.5 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14200,7 +14226,7 @@
 		(dnp no)
 		(uuid "cce23a8f-1d4b-41ce-9ca9-7b28cd2d7f8b")
 		(property "Reference" "C59"
-			(at 160.02 160.02 0)
+			(at 187.96 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14209,7 +14235,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 160.02 162.56 0)
+			(at 187.96 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14218,7 +14244,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 162.56 161.29 0)
+			(at 190.5 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14227,7 +14253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 161.29 0)
+			(at 190.5 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14236,7 +14262,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 162.56 161.29 0)
+			(at 190.5 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14245,7 +14271,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 162.56 161.29 0)
+			(at 190.5 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14254,7 +14280,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 160.02 163.83 0)
+			(at 187.96 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14286,7 +14312,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 71.12 161.29 0)
+		(at 99.06 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14295,7 +14321,7 @@
 		(dnp no)
 		(uuid "cce7e370-aecc-4f93-b899-8e3f80e4f33e")
 		(property "Reference" "C32"
-			(at 68.58 160.02 0)
+			(at 96.52 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14304,7 +14330,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 68.58 162.56 0)
+			(at 96.52 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14313,7 +14339,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 71.12 161.29 0)
+			(at 99.06 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14322,7 +14348,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 161.29 0)
+			(at 99.06 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14331,7 +14357,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 71.12 161.29 0)
+			(at 99.06 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14340,7 +14366,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 71.12 161.29 0)
+			(at 99.06 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14349,7 +14375,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 68.58 163.83 0)
+			(at 96.52 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14541,7 +14567,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 193.04 161.29 0)
+		(at 220.98 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14550,7 +14576,7 @@
 		(dnp no)
 		(uuid "d000052c-aaf2-4b06-a92a-193102ac5a8d")
 		(property "Reference" "C65"
-			(at 190.5 160.02 0)
+			(at 218.44 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14559,7 +14585,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 190.5 162.56 0)
+			(at 218.44 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14568,7 +14594,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 193.04 161.29 0)
+			(at 220.98 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14577,7 +14603,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 161.29 0)
+			(at 220.98 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14586,7 +14612,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 193.04 161.29 0)
+			(at 220.98 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14595,7 +14621,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 193.04 161.29 0)
+			(at 220.98 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14604,7 +14630,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 190.5 163.83 0)
+			(at 218.44 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14636,7 +14662,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 264.16 191.77 0)
+		(at 292.1 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14645,7 +14671,7 @@
 		(dnp no)
 		(uuid "d1bfa50f-c0e6-4a42-963c-ee3db1a71064")
 		(property "Reference" "C58"
-			(at 261.62 190.5 0)
+			(at 289.56 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14654,7 +14680,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 261.62 193.04 0)
+			(at 289.56 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14663,7 +14689,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 264.16 191.77 0)
+			(at 292.1 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14672,7 +14698,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 191.77 0)
+			(at 292.1 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14681,7 +14707,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 264.16 191.77 0)
+			(at 292.1 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14690,7 +14716,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 264.16 191.77 0)
+			(at 292.1 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14699,7 +14725,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 261.62 194.31 0)
+			(at 289.56 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14891,7 +14917,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 247.65 102.87 180)
+		(at 250.19 101.6 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14899,7 +14925,7 @@
 		(dnp no)
 		(uuid "d73bf32c-44f8-4cd7-bd6d-d108d39f5c5c")
 		(property "Reference" "L24"
-			(at 254.635 106.68 0)
+			(at 257.175 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14907,7 +14933,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 254.635 96.52 90)
+			(at 257.175 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14915,7 +14941,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 246.38 95.25 0)
+			(at 248.92 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14925,7 +14951,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 245.11 93.345 0)
+			(at 247.65 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14935,7 +14961,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 102.87 0)
+			(at 250.19 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14971,7 +14997,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 110.49 82.55 0)
+		(at 113.03 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14979,7 +15005,7 @@
 		(dnp no)
 		(uuid "d76e98ed-c837-4f07-a9ea-fbef9bb0a117")
 		(property "Reference" "L5"
-			(at 103.505 78.74 0)
+			(at 106.045 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14987,7 +15013,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 103.505 88.9 90)
+			(at 106.045 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14995,7 +15021,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 111.76 90.17 0)
+			(at 114.3 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15005,7 +15031,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 113.03 92.075 0)
+			(at 115.57 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15015,7 +15041,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 82.55 0)
+			(at 113.03 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15051,7 +15077,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 40.64 161.29 0)
+		(at 68.58 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15060,7 +15086,7 @@
 		(dnp no)
 		(uuid "dab5ea06-36fa-40e5-ae5c-55f8a22615f5")
 		(property "Reference" "C23"
-			(at 38.1 160.02 0)
+			(at 66.04 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15069,7 +15095,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 38.1 162.56 0)
+			(at 66.04 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15078,7 +15104,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 40.64 161.29 0)
+			(at 68.58 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15087,7 +15113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 161.29 0)
+			(at 68.58 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15096,7 +15122,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 40.64 161.29 0)
+			(at 68.58 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15105,7 +15131,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 40.64 161.29 0)
+			(at 68.58 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15114,7 +15140,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 38.1 163.83 0)
+			(at 66.04 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15146,7 +15172,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 95.25 102.87 0)
+		(at 97.79 101.6 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15155,7 +15181,7 @@
 		(dnp no)
 		(uuid "dcdbbb43-fc7c-45e0-81b7-66a994a21ae7")
 		(property "Reference" "L4"
-			(at 102.235 99.06 0)
+			(at 104.775 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15163,7 +15189,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 102.235 109.22 90)
+			(at 104.902 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15171,7 +15197,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:LED_SK6812MINI-E"
-			(at 93.98 110.49 0)
+			(at 96.52 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15181,7 +15207,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 92.71 112.395 0)
+			(at 95.25 111.125 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15191,7 +15217,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 95.25 102.87 0)
+			(at 97.79 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15227,7 +15253,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 284.48 161.29 0)
+		(at 312.42 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15236,7 +15262,7 @@
 		(dnp no)
 		(uuid "e1371bc0-ba2b-4898-b806-c38c1d294998")
 		(property "Reference" "C83"
-			(at 281.94 160.02 0)
+			(at 309.88 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15245,7 +15271,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 281.94 162.56 0)
+			(at 309.88 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15254,7 +15280,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 284.48 161.29 0)
+			(at 312.42 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15263,7 +15289,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 161.29 0)
+			(at 312.42 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15272,7 +15298,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 284.48 161.29 0)
+			(at 312.42 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15281,7 +15307,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 284.48 161.29 0)
+			(at 312.42 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15290,7 +15316,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 281.94 163.83 0)
+			(at 309.88 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15329,7 +15355,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e85428b7-34b2-4a72-80f1-a863eb5785ba")
 		(property "Reference" "#PWR037"
 			(at 71.12 120.65 0)
@@ -15395,7 +15420,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 142.24 191.77 0)
+		(at 170.18 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15404,7 +15429,7 @@
 		(dnp no)
 		(uuid "ed809cb6-e658-4803-b333-297b4ba3002c")
 		(property "Reference" "C40"
-			(at 139.7 190.5 0)
+			(at 167.64 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15413,7 +15438,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 139.7 193.04 0)
+			(at 167.64 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15422,7 +15447,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 142.24 191.77 0)
+			(at 170.18 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15431,7 +15456,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 191.77 0)
+			(at 170.18 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15440,7 +15465,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 142.24 191.77 0)
+			(at 170.18 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15449,7 +15474,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 142.24 191.77 0)
+			(at 170.18 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15458,7 +15483,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 139.7 194.31 0)
+			(at 167.64 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15491,7 +15516,7 @@
 	(symbol
 		(lib_name "+5V_1")
 		(lib_id "power:+5V")
-		(at 27.94 153.67 0)
+		(at 55.88 172.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15500,7 +15525,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0bfb8fb-985d-4b61-9326-d46b80210fbe")
 		(property "Reference" "#PWR069"
-			(at 27.94 157.48 0)
+			(at 55.88 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15509,7 +15534,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 27.94 149.86 0)
+			(at 55.88 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15517,7 +15542,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 27.94 153.67 0)
+			(at 55.88 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15526,7 +15551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 153.67 0)
+			(at 55.88 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15535,7 +15560,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 27.94 153.67 0)
+			(at 55.88 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15562,7 +15587,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 254 161.29 0)
+		(at 281.94 180.34 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15571,7 +15596,7 @@
 		(dnp no)
 		(uuid "f2cdb9bb-8800-4bec-beaf-34c2025ce66a")
 		(property "Reference" "C77"
-			(at 251.46 160.02 0)
+			(at 279.4 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15580,7 +15605,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 251.46 162.56 0)
+			(at 279.4 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15589,7 +15614,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 254 161.29 0)
+			(at 281.94 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15598,7 +15623,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 161.29 0)
+			(at 281.94 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15607,7 +15632,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 254 161.29 0)
+			(at 281.94 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15616,7 +15641,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 254 161.29 0)
+			(at 281.94 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15625,7 +15650,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 251.46 163.83 0)
+			(at 279.4 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15657,7 +15682,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 81.28 191.77 0)
+		(at 109.22 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15666,7 +15691,7 @@
 		(dnp no)
 		(uuid "fb17572a-a175-49b3-843f-09fb7d5b530e")
 		(property "Reference" "C31"
-			(at 78.74 190.5 0)
+			(at 106.68 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15675,7 +15700,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 78.74 193.04 0)
+			(at 106.68 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15684,7 +15709,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 81.28 191.77 0)
+			(at 109.22 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15693,7 +15718,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 191.77 0)
+			(at 109.22 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15702,7 +15727,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 81.28 191.77 0)
+			(at 109.22 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15711,7 +15736,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 81.28 191.77 0)
+			(at 109.22 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15720,7 +15745,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 78.74 194.31 0)
+			(at 106.68 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15752,7 +15777,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 182.88 191.77 0)
+		(at 210.82 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15761,7 +15786,7 @@
 		(dnp no)
 		(uuid "fc127222-d898-4b6d-b8d0-2474b20ecb7e")
 		(property "Reference" "C46"
-			(at 180.34 190.5 0)
+			(at 208.28 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15770,7 +15795,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 180.34 193.04 0)
+			(at 208.28 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15779,7 +15804,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 182.88 191.77 0)
+			(at 210.82 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15788,7 +15813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 191.77 0)
+			(at 210.82 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15797,7 +15822,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 182.88 191.77 0)
+			(at 210.82 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15806,7 +15831,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 182.88 191.77 0)
+			(at 210.82 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15815,7 +15840,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 180.34 194.31 0)
+			(at 208.28 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15847,7 +15872,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 27.94 166.37 0)
+		(at 55.88 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15855,7 +15880,7 @@
 		(dnp no)
 		(uuid "fd569593-edeb-477c-a837-2bb0403159c0")
 		(property "Reference" "#PWR017"
-			(at 27.94 172.72 0)
+			(at 55.88 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15864,7 +15889,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 27.94 171.45 90)
+			(at 55.88 190.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15872,7 +15897,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 27.94 166.37 0)
+			(at 55.88 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15881,7 +15906,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 166.37 0)
+			(at 55.88 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15890,7 +15915,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 27.94 166.37 0)
+			(at 55.88 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15917,7 +15942,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 111.76 191.77 0)
+		(at 139.7 210.82 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15926,7 +15951,7 @@
 		(dnp no)
 		(uuid "fe46c915-df6c-4bb7-b7bf-807150e8e270")
 		(property "Reference" "C36"
-			(at 109.22 190.5 0)
+			(at 137.16 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15935,7 +15960,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 109.22 193.04 0)
+			(at 137.16 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15944,7 +15969,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 111.76 191.77 0)
+			(at 139.7 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15953,7 +15978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 191.77 0)
+			(at 139.7 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15962,7 +15987,7 @@
 			)
 		)
 		(property "Description" "0402 capacitor"
-			(at 111.76 191.77 0)
+			(at 139.7 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15971,7 +15996,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 111.76 191.77 0)
+			(at 139.7 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15980,7 +16005,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 109.22 194.31 0)
+			(at 137.16 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
