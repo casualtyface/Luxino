@@ -1131,8 +1131,8 @@
 		(uuid 0d854dc8-2792-416e-9426-492dcf5399bb)
 	)
 	(rectangle
-		(start 139.7 114.3)
-		(end 213.36 160.02)
+		(start 144.78 114.3)
+		(end 213.36 142.24)
 		(stroke
 			(width 0)
 			(type default)
@@ -1229,7 +1229,7 @@
 		(uuid "0676c7fc-4733-4a73-9ea6-c9d4dd8e4f3d")
 	)
 	(junction
-		(at 160.02 139.7)
+		(at 161.29 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "11a3a604-c9c1-4845-ac6d-5261142e1beb")
@@ -1275,12 +1275,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "241cc2eb-308a-4dac-80ca-c3d67ec343ac")
-	)
-	(junction
-		(at 162.56 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "27c2be9d-4148-4c3b-936a-3f3c7e6e73ce")
 	)
 	(junction
 		(at 121.92 78.74)
@@ -1403,12 +1397,6 @@
 		(uuid "4b61ac29-1e29-41a5-b2af-6d8193cca651")
 	)
 	(junction
-		(at 170.18 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4cd2512d-b9cd-405d-901b-1b633ed8eb85")
-	)
-	(junction
 		(at 161.29 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1427,7 +1415,7 @@
 		(uuid "513667df-f61b-4699-a23f-80c1678cf14d")
 	)
 	(junction
-		(at 200.66 121.92)
+		(at 201.93 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "514576ae-e439-49ee-b238-227dd959a368")
@@ -1449,18 +1437,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "529a5eae-861c-4442-b5e4-9c787dd73027")
-	)
-	(junction
-		(at 198.12 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5541e6b4-de64-41a2-9913-1cb545429143")
-	)
-	(junction
-		(at 175.26 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "55635d91-8899-4741-8523-662ee7b2e9b3")
 	)
 	(junction
 		(at 81.28 78.74)
@@ -1485,12 +1461,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b0667e7-3d30-45a8-b875-fc27dd375794")
-	)
-	(junction
-		(at 167.64 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c472ce2-16ac-47d2-9b78-47d2cdd723ff")
 	)
 	(junction
 		(at 111.76 74.93)
@@ -1553,7 +1523,7 @@
 		(uuid "7d464f4b-696f-4884-82f7-941cc61ac9f3")
 	)
 	(junction
-		(at 152.4 139.7)
+		(at 153.67 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f98ccf6-3029-494e-bcfc-eece811c6505")
@@ -1637,12 +1607,6 @@
 		(uuid "a299471b-0e5e-4773-b7fa-c4122734a3cb")
 	)
 	(junction
-		(at 177.8 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a4d31344-5cf3-4c1e-bdf7-3902f6e87af2")
-	)
-	(junction
 		(at 132.08 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1703,12 +1667,6 @@
 		(uuid "b7f44044-5130-4ab9-9bcc-e59cb365c7e2")
 	)
 	(junction
-		(at 154.94 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb38d69a-e335-4d5e-9241-fc0e34f3214d")
-	)
-	(junction
 		(at 248.92 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1745,22 +1703,10 @@
 		(uuid "c24f4d59-7ce7-4727-adc7-f92a1971b3c0")
 	)
 	(junction
-		(at 190.5 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc5c4b90-9c5b-47c7-a527-cf4638fc9f48")
-	)
-	(junction
 		(at 142.24 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cce7737f-2cd1-4657-8264-4143e4b27559")
-	)
-	(junction
-		(at 185.42 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cff1a24b-81c4-4e19-b10f-45d37d3d5260")
 	)
 	(junction
 		(at 270.51 49.53)
@@ -1799,7 +1745,7 @@
 		(uuid "dde51c03-e214-47a7-bb39-88e81d6e43a6")
 	)
 	(junction
-		(at 193.04 121.92)
+		(at 194.31 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de0df84e-b5db-4de1-ab06-161e9869cd6d")
@@ -1809,12 +1755,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1182b1c-6bb6-4daf-b713-304d14331db4")
-	)
-	(junction
-		(at 182.88 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e55aa13e-872d-41a4-9f62-1643db70320a")
 	)
 	(junction
 		(at 270.51 35.56)
@@ -1938,16 +1878,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 121.92) (xy 162.56 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ac66039-887d-4fc5-a344-ec3b2f2f0b90")
-	)
-	(wire
-		(pts
 			(xy 101.6 49.53) (xy 101.6 64.77)
 		)
 		(stroke
@@ -2028,16 +1958,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 121.92) (xy 170.18 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "198f9beb-f3e8-48dc-8d6a-f86ef399525f")
-	)
-	(wire
-		(pts
 			(xy 259.08 121.92) (xy 261.62 121.92)
 		)
 		(stroke
@@ -2045,16 +1965,6 @@
 			(type default)
 		)
 		(uuid "1cc146c2-e1e4-4bec-bcfd-a23fd8adaac8")
-	)
-	(wire
-		(pts
-			(xy 185.42 121.92) (xy 177.8 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cf408f7-490d-4232-ae6c-3eac44c4bb3a")
 	)
 	(wire
 		(pts
@@ -2088,7 +1998,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 139.7) (xy 152.4 139.7)
+			(xy 161.29 123.19) (xy 153.67 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2238,7 +2148,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 121.92) (xy 200.66 121.92)
+			(xy 207.01 123.19) (xy 201.93 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2278,7 +2188,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 139.7) (xy 160.02 139.7)
+			(xy 168.91 123.19) (xy 161.29 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2338,7 +2248,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 139.7) (xy 152.4 139.7)
+			(xy 148.59 123.19) (xy 153.67 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2355,26 +2265,6 @@
 			(type default)
 		)
 		(uuid "43c29d29-f489-4778-94b5-31c7ebb84fd3")
-	)
-	(wire
-		(pts
-			(xy 190.5 139.7) (xy 198.12 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4726a80f-9c20-43ee-a916-36417a56a10b")
-	)
-	(wire
-		(pts
-			(xy 167.64 139.7) (xy 175.26 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "481588e2-6983-4611-98b3-dda57e1ce3f5")
 	)
 	(wire
 		(pts
@@ -2458,26 +2348,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 139.7) (xy 205.74 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "524277c9-d2de-4148-8c0e-28387f80f8e1")
-	)
-	(wire
-		(pts
-			(xy 162.56 121.92) (xy 154.94 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53b781d7-6a5f-4138-8d40-866fcdfed8f3")
-	)
-	(wire
-		(pts
 			(xy 320.04 45.72) (xy 300.99 45.72)
 		)
 		(stroke
@@ -2558,7 +2428,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 121.92) (xy 200.66 121.92)
+			(xy 194.31 123.19) (xy 201.93 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2575,16 +2445,6 @@
 			(type default)
 		)
 		(uuid "640a3069-2977-4426-be4b-8bf1b8d07ea9")
-	)
-	(wire
-		(pts
-			(xy 175.26 139.7) (xy 182.88 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64a200a8-c0e4-48b0-b028-95f71efec3c1")
 	)
 	(wire
 		(pts
@@ -2688,7 +2548,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 121.92) (xy 193.04 121.92)
+			(xy 186.69 123.19) (xy 194.31 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3065,26 +2925,6 @@
 			(type default)
 		)
 		(uuid "a70f977d-48d3-4365-8463-3aefedf5a640")
-	)
-	(wire
-		(pts
-			(xy 182.88 139.7) (xy 190.5 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a918c73a-7873-41d9-88c9-747f6d3a1002")
-	)
-	(wire
-		(pts
-			(xy 154.94 121.92) (xy 147.32 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9834467-68d3-420c-bb75-e61f3000737f")
 	)
 	(wire
 		(pts
@@ -3496,28 +3336,8 @@
 		)
 		(uuid "fe5c2252-bd25-4a01-b6a4-54de424d1be6")
 	)
-	(label "ROW_4"
-		(at 147.32 129.54 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0012b562-bc2e-47a1-ae7f-7ef53a518f23")
-	)
-	(label "ROW_1"
-		(at 170.18 129.54 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1a073af6-02fa-4656-becf-61a1e3396659")
-	)
 	(label "COL_2"
-		(at 185.42 129.54 270)
+		(at 186.69 130.81 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3526,38 +3346,8 @@
 		)
 		(uuid "1a4cb931-896f-4606-ad38-707cd2ccdf79")
 	)
-	(label "ROW_3"
-		(at 154.94 129.54 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "246a7366-e0d5-4254-bc7d-7b17eaa9f863")
-	)
-	(label "ROW_0-R"
-		(at 175.26 147.32 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2713b12b-7829-47ec-a411-164284ba7b8b")
-	)
-	(label "ROW_3-R"
-		(at 198.12 147.32 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "392a6624-0b22-4449-8a08-4a27966e201d")
-	)
 	(label "COL_1-R"
-		(at 160.02 147.32 270)
+		(at 161.29 130.81 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3566,48 +3356,8 @@
 		)
 		(uuid "4d26fb5b-4999-4110-9fd9-e08589fdc6ca")
 	)
-	(label "ROW_1-R"
-		(at 182.88 147.32 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "60234c95-37f3-43a0-aeba-43fae7f95ce6")
-	)
-	(label "ROW_0"
-		(at 177.8 129.54 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "69f76be2-e3e6-477a-97ea-a2b92a8fd54a")
-	)
-	(label "ROW_4-R"
-		(at 205.74 147.32 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6f38387d-ba29-41c3-8cee-0d87854ce8f4")
-	)
-	(label "ROW_2-R"
-		(at 190.5 147.32 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7309afe9-7c2a-4e4e-b4c2-a4770e47a8b3")
-	)
 	(label "COL_2-R"
-		(at 167.64 147.32 270)
+		(at 168.91 130.81 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3617,7 +3367,7 @@
 		(uuid "894f8d2a-bf05-4939-83ad-489f6c855ee1")
 	)
 	(label "COL_0"
-		(at 200.66 129.54 270)
+		(at 201.93 130.81 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3627,7 +3377,7 @@
 		(uuid "a6839a93-dab1-4e3d-8c48-750b12d217b7")
 	)
 	(label "COL_1"
-		(at 193.04 129.54 270)
+		(at 194.31 130.81 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3637,7 +3387,7 @@
 		(uuid "cb7bf7d4-e0f6-4f2c-9173-e82c25b86c65")
 	)
 	(label "COL_0-R"
-		(at 152.4 147.32 270)
+		(at 153.67 130.81 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3645,16 +3395,6 @@
 			(justify right bottom)
 		)
 		(uuid "d137fd34-5fb3-4f23-bfad-3a55de7ff2dc")
-	)
-	(label "ROW_2"
-		(at 162.56 129.54 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "edabd6f4-ee5b-4499-9f36-a0db129088b4")
 	)
 	(global_label "ENCA"
 		(shape input)
@@ -4903,81 +4643,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 182.88 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0205a7df-4b97-4b3f-af7a-32b63a5c7736")
-		(property "Reference" "R11"
-			(at 180.848 144.78 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 182.88 145.288 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 181.102 143.51 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 182.88 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 182.88 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "54887c2e-b123-4ee4-bdf7-4784b325b741")
-		)
-		(pin "1"
-			(uuid "b89f41e3-e6ec-44bb-bd48-9509f801f85d")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 345.44 78.74 0)
 		(mirror y)
@@ -5053,7 +4718,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 200.66 125.73 0)
+		(at 201.93 127 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5062,7 +4727,7 @@
 		(dnp no)
 		(uuid "04c9c743-0de6-4759-8d35-e7f3fcffda1a")
 		(property "Reference" "R13"
-			(at 202.692 127.762 90)
+			(at 203.962 129.032 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5071,7 +4736,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 200.66 127.508 90)
+			(at 201.93 128.778 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5080,7 +4745,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 202.438 125.73 90)
+			(at 203.708 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5089,7 +4754,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 200.66 125.73 0)
+			(at 201.93 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5098,7 +4763,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 200.66 125.73 0)
+			(at 201.93 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5504,82 +5169,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 198.12 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0e2e8b87-50d2-423b-940c-6f41b45b0df6")
-		(property "Reference" "R16"
-			(at 196.088 144.78 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 198.12 145.288 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 196.342 143.51 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 198.12 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 198.12 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "b65366ec-6f3d-4fd7-b77c-c48f221aab39")
-		)
-		(pin "1"
-			(uuid "951f3586-f1e5-4491-8fcb-9160bce37963")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 160.02 143.51 0)
+		(at 161.29 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5587,7 +5177,7 @@
 		(dnp no)
 		(uuid "12c3dfbf-1ed5-4699-9572-4a6646e67392")
 		(property "Reference" "R4"
-			(at 157.988 144.78 90)
+			(at 159.258 128.27 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5596,7 +5186,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 160.02 145.288 90)
+			(at 161.29 128.778 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5605,7 +5195,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 158.242 143.51 90)
+			(at 159.512 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5614,7 +5204,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 160.02 143.51 0)
+			(at 161.29 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5623,7 +5213,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 143.51 0)
+			(at 161.29 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6327,7 +5917,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 185.42 125.73 0)
+		(at 186.69 127 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6336,7 +5926,7 @@
 		(dnp no)
 		(uuid "23cf336f-3fc0-41a1-8281-1c28e44c4438")
 		(property "Reference" "R15"
-			(at 187.452 127.508 90)
+			(at 188.722 128.778 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6345,7 +5935,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 185.42 127.508 90)
+			(at 186.69 128.778 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6354,7 +5944,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 187.198 125.73 90)
+			(at 188.468 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6363,7 +5953,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 185.42 125.73 0)
+			(at 186.69 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6372,7 +5962,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 185.42 125.73 0)
+			(at 186.69 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7441,82 +7031,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 170.18 125.73 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "41e12f4b-c104-47ac-93cf-5e58e68e26df")
-		(property "Reference" "R19"
-			(at 172.212 127 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 170.18 127.508 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 171.958 125.73 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 170.18 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 170.18 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "444f5c0b-bdc2-4857-baac-44c19787be1d")
-		)
-		(pin "1"
-			(uuid "3a611272-cc65-46f5-a5c2-06c68cbb80bd")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "pspice:DIODE")
 		(at 340.36 54.61 90)
 		(mirror x)
@@ -7593,7 +7107,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 193.04 125.73 0)
+		(at 194.31 127 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7602,7 +7116,7 @@
 		(dnp no)
 		(uuid "42b7b7f4-52d8-47d8-bb57-8cae1303832f")
 		(property "Reference" "R14"
-			(at 195.072 127.508 90)
+			(at 196.342 128.778 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7611,7 +7125,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 193.04 127.508 90)
+			(at 194.31 128.778 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7620,7 +7134,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 194.818 125.73 90)
+			(at 196.088 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7629,7 +7143,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 193.04 125.73 0)
+			(at 194.31 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7638,7 +7152,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 193.04 125.73 0)
+			(at 194.31 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8401,7 +7915,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 152.4 143.51 0)
+		(at 153.67 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8409,7 +7923,7 @@
 		(dnp no)
 		(uuid "5fb85fc3-f948-4287-8184-fd44406348eb")
 		(property "Reference" "R3"
-			(at 150.368 144.78 90)
+			(at 151.638 128.27 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8418,7 +7932,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 152.4 145.288 90)
+			(at 153.67 128.778 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8427,7 +7941,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 150.622 143.51 90)
+			(at 151.892 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8436,7 +7950,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 152.4 143.51 0)
+			(at 153.67 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8445,7 +7959,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 152.4 143.51 0)
+			(at 153.67 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8695,81 +8209,6 @@
 			(project "Keyboard_AbsolClaw"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
 					(reference "D103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 205.74 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "68402db0-e035-41b2-8054-b5c577f700cb")
-		(property "Reference" "R17"
-			(at 203.708 144.78 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 205.74 145.288 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 203.962 143.51 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 205.74 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 205.74 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "a31875ec-be06-4172-bb08-340feb099bc5")
-		)
-		(pin "1"
-			(uuid "e5672ae4-cb46-4d42-8e0f-427794d82040")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R17")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -9224,7 +8663,7 @@
 	(symbol
 		(lib_name "VCC_1")
 		(lib_id "power:VCC")
-		(at 147.32 139.7 90)
+		(at 148.59 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9232,7 +8671,7 @@
 		(dnp no)
 		(uuid "785b9069-7083-4eb4-96ec-a36859c7c3ea")
 		(property "Reference" "#PWR02"
-			(at 151.13 139.7 0)
+			(at 148.59 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9241,7 +8680,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 144.018 139.7 0)
+			(at 148.59 119.888 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9249,7 +8688,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 139.7 0)
+			(at 148.59 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9258,7 +8697,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 139.7 0)
+			(at 148.59 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9267,7 +8706,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 147.32 139.7 0)
+			(at 148.59 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9665,82 +9104,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 147.32 125.73 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "84f85237-3ccc-48f6-8d13-b7c26b7194bf")
-		(property "Reference" "R22"
-			(at 149.352 127 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 147.32 127.508 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 149.098 125.73 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 147.32 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 147.32 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4a4b1d2e-9a38-4a9a-8774-f30c0ad104c5")
-		)
-		(pin "1"
-			(uuid "13a59f61-89c0-492c-8273-d59dde5ef7b2")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "pspice:DIODE")
 		(at 340.36 69.85 90)
 		(mirror x)
@@ -9810,81 +9173,6 @@
 			(project "Keyboard_AbsolClaw"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
 					(reference "D17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 190.5 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "86517ba6-38bd-418a-b842-8eddbdf3f621")
-		(property "Reference" "R12"
-			(at 188.468 144.78 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 190.5 145.288 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 188.722 143.51 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 190.5 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 190.5 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "969adbf5-02b5-4d0f-8a86-50e0874196ac")
-		)
-		(pin "1"
-			(uuid "eeccfa69-0f56-4aff-a715-2a09473950d0")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -10491,82 +9779,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 177.8 125.73 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9e1073e8-91c3-432a-8a49-3dfc582ff2fe")
-		(property "Reference" "R18"
-			(at 179.832 127 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 177.8 127.508 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 179.578 125.73 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 177.8 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 177.8 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "84ac0078-ca85-4fef-a2a1-a823bd890775")
-		)
-		(pin "1"
-			(uuid "bffd8aba-85f4-46cb-952d-e4a674841e33")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
 		(at 114.3 99.06 0)
 		(mirror x)
@@ -10720,8 +9932,8 @@
 	(symbol
 		(lib_name "VCC_1")
 		(lib_id "power:VCC")
-		(at 205.74 121.92 270)
-		(mirror x)
+		(at 207.01 123.19 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10729,7 +9941,7 @@
 		(dnp no)
 		(uuid "a196d982-0a24-4999-b7fb-9d35af7ed481")
 		(property "Reference" "#PWR011"
-			(at 201.93 121.92 0)
+			(at 207.01 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10738,7 +9950,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 209.042 121.92 0)
+			(at 207.01 119.888 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10746,7 +9958,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 121.92 0)
+			(at 207.01 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10755,7 +9967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 121.92 0)
+			(at 207.01 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10764,7 +9976,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 205.74 121.92 0)
+			(at 207.01 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10861,157 +10073,6 @@
 			(project "Keyboard_AbsolClaw"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
 					(reference "D91")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 175.26 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a38e2905-3e18-4f47-a4bb-24ff21c6e0ca")
-		(property "Reference" "R10"
-			(at 173.228 144.78 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 175.26 145.288 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 173.482 143.51 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 175.26 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 175.26 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "f1434e51-5f6b-4d12-85e2-118f6696be56")
-		)
-		(pin "1"
-			(uuid "5f6c1b29-8b9c-4047-aba2-9dda240cb219")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 162.56 125.73 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a3d6ed53-034b-4dec-873c-4e4dd6024254")
-		(property "Reference" "R20"
-			(at 164.592 127 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 162.56 127.508 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 164.338 125.73 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 162.56 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 162.56 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "ea6d1954-2f1b-460b-ad0b-0cf2d75b4aec")
-		)
-		(pin "1"
-			(uuid "82658737-7e92-4f3f-a000-8d974142e034")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R20")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -12048,7 +11109,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 167.64 143.51 0)
+		(at 168.91 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12056,7 +11117,7 @@
 		(dnp no)
 		(uuid "b9d40fe0-d83c-4244-b619-2b0b889e919c")
 		(property "Reference" "R9"
-			(at 165.608 144.78 90)
+			(at 166.878 128.27 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12065,7 +11126,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 167.64 145.288 90)
+			(at 168.91 128.778 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12074,7 +11135,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 165.862 143.51 90)
+			(at 167.132 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12083,7 +11144,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 167.64 143.51 0)
+			(at 168.91 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12092,7 +11153,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 167.64 143.51 0)
+			(at 168.91 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12339,82 +11400,6 @@
 			(project "Keyboard_AbsolClaw"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
 					(reference "D95")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 154.94 125.73 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cc8e24b6-14e0-4f2e-b876-f815f2c3e98d")
-		(property "Reference" "R21"
-			(at 156.972 127 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 154.94 127.508 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 156.718 125.73 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 154.94 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 154.94 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "b2d8bfc3-b76a-4e56-8f89-3c985f42145b")
-		)
-		(pin "1"
-			(uuid "ef75d442-9374-4040-959c-5e11c4774d9a")
-		)
-		(instances
-			(project "Keyboard_AbsolClaw"
-				(path "/454e5c4a-5981-430a-a81f-299aaf517f3c/c1a50424-7ed1-487c-8bae-715e4fe9a9a3"
-					(reference "R21")
-					(unit 1)
-				)
-			)
-			(project "Keyboard_AbsolClaw"
-				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/4b6cfd3e-c2a8-4a8d-a514-2e33b0a8e3f2"
-					(reference "R21")
 					(unit 1)
 				)
 			)
