@@ -2454,7 +2454,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1ecaaeda-403f-4d4a-bd57-d1a09ac28cc4")
 		(property "Reference" "R6"
 			(at 46.99 57.658 90)
@@ -2464,7 +2463,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 46.99 59.69 90)
 			(effects
 				(font
@@ -2642,7 +2641,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 92.71 50.8 90)
 			(effects
 				(font
@@ -3051,18 +3050,17 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a25f4bda-4089-4e76-a655-12eba35e0676")
 		(property "Reference" "R8"
-			(at 92.71 57.658 90)
+			(at 92.964 57.658 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "R"
-			(at 92.71 59.69 90)
+		(property "Value" "10k"
+			(at 92.964 59.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3239,7 +3237,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 46.99 50.8 90)
 			(effects
 				(font
