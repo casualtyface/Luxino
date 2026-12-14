@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "2680de89-f35f-4cb1-87b3-8a50bc151280")
 	(paper "A4")
 	(lib_symbols
@@ -15,8 +15,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
 				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -25,6 +29,8 @@
 			)
 			(property "Value" "R"
 				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -33,47 +39,57 @@
 			)
 			(property "Footprint" ""
 				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Resistor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "R_0_1"
@@ -93,7 +109,7 @@
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -111,7 +127,7 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 1.27)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -137,8 +153,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "JP"
 				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -147,6 +167,8 @@
 			)
 			(property "Value" "SolderJumper_2_Open"
 				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -155,47 +177,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Solder Jumper, 2-pole, open"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "solder jumper SPST"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "SolderJumper*Open*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "SolderJumper_2_Open_0_1"
@@ -313,24 +345,30 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:GND"
-			(power)
+			(power global)
 			(pin_names
 				(offset 0)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "GND"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -339,38 +377,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "GND_0_1"
@@ -411,24 +457,30 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:VCC"
-			(power)
+			(power global)
 			(pin_names
 				(offset 0)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "VCC"
 				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -437,38 +489,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"VCC\""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "VCC_0_1"
@@ -536,8 +596,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at 0 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -546,6 +610,8 @@
 			)
 			(property "Value" ""
 				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -554,29 +620,35 @@
 			)
 			(property "Footprint" ""
 				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "vik-keyboard-connector_1_1"
@@ -810,7 +882,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 34fbc1ae-814b-4dcb-b872-cb97a45aa55c)
+		(uuid "34fbc1ae-814b-4dcb-b872-cb97a45aa55c")
 	)
 	(rectangle
 		(start 30.48 78.74)
@@ -822,7 +894,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 5d8f4667-0806-435d-81f9-8355468d1c24)
+		(uuid "5d8f4667-0806-435d-81f9-8355468d1c24")
 	)
 	(rectangle
 		(start 30.48 45.974)
@@ -834,7 +906,7 @@
 		(fill
 			(type none)
 		)
-		(uuid ad6f9bc0-3344-49a2-b328-d209360ed858)
+		(uuid "ad6f9bc0-3344-49a2-b328-d209360ed858")
 	)
 	(text "I2C Pull-ups"
 		(exclude_from_sim no)
@@ -1139,12 +1211,14 @@
 		(uuid "0377d134-5a4a-4fff-9227-be0f75a0cc8e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 87.9294 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1161,12 +1235,14 @@
 		(uuid "0af33c71-4c28-49cb-8e49-7099d60a9c7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 108.8601 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1183,12 +1259,14 @@
 		(uuid "0b1e5905-7305-404d-b86a-dce038cf571f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 42.2094 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1205,12 +1283,14 @@
 		(uuid "1347a4d2-95b7-4e51-a375-393aaaf8b4ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 87.9294 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1227,12 +1307,14 @@
 		(uuid "1ce45162-3688-4b67-b120-77b87459f80a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.9074 115.4906 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1249,12 +1331,14 @@
 		(uuid "29e6df21-5259-49ac-9cb7-f8568cd81413")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 89.018 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1271,12 +1355,14 @@
 		(uuid "3374e40b-013d-4f30-ad43-61a96550b11d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 84.6726 100.2506 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1293,12 +1379,14 @@
 		(uuid "3722f7fa-98d9-4417-b910-f2c1191e80de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 146.4347 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1315,12 +1403,14 @@
 		(uuid "3722f7fa-98d9-4417-b910-f2c1191e80df")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 155.5229 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1337,12 +1427,14 @@
 		(uuid "39d347b1-3ca7-452b-8903-6c16cfa0994e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 38.9526 100.2506 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1359,12 +1451,14 @@
 		(uuid "402d169d-7f9c-4e38-a0fb-f76d03f2cede")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 38.7107 97.7106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1381,12 +1475,14 @@
 		(uuid "496cec1a-9628-47cd-89d7-4cf1d6a4dbcf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 63.1401 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1403,12 +1499,14 @@
 		(uuid "50fe1bed-e451-48e1-adab-759888798b55")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 84.4307 97.7106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1425,12 +1523,14 @@
 		(uuid "5295449c-3280-4ebb-bc60-bfa1d0e674a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 38.7107 120.7294 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1447,12 +1547,14 @@
 		(uuid "614e1c05-561d-4e69-a5e3-70658c5fedda")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 42.2094 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1469,12 +1571,14 @@
 		(uuid "62fa9af9-09b7-4d0b-9e6c-fa8c8760604c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 32.7147 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1491,12 +1595,14 @@
 		(uuid "6ce6eb80-3adc-4223-b1c2-57e7f0b05b95")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 32.7147 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1513,12 +1619,14 @@
 		(uuid "71b56435-e2e5-4a9b-a6e8-e89ff2c9c687")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 109.102 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1535,12 +1643,14 @@
 		(uuid "7257cff0-93b2-4a55-a730-f1d67915a8b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 78.4347 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1557,12 +1667,14 @@
 		(uuid "786a7613-27df-4947-ae7c-824224c37d6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 38.9526 110.4106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1579,12 +1691,14 @@
 		(uuid "7d7f61aa-8788-4ba5-a065-b31181c9be29")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 43.298 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1601,12 +1715,14 @@
 		(uuid "82ee9865-9a87-4181-a8b0-d08d10a92722")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 41.6651 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1623,12 +1739,14 @@
 		(uuid "89eef3ef-4183-498c-b41a-2e874af3cc61")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 91.6274 115.4906 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1645,12 +1763,14 @@
 		(uuid "93498006-527d-4f79-9c64-a8254550cacd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 106.9853 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1667,12 +1787,14 @@
 		(uuid "9f1af165-b33d-438d-ae21-370b21b8b0a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 84.6726 110.4106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1689,12 +1811,14 @@
 		(uuid "a573afb5-715e-4c77-87fd-5c6dbbc22faf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 78.4347 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1711,12 +1835,14 @@
 		(uuid "a9adb76c-3f36-44ed-9cd7-fb3fafbcd656")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 63.382 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1733,12 +1859,14 @@
 		(uuid "b3e8c7e6-eea9-4bb8-a975-c3a2a2282e25")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 85.5709 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1755,12 +1883,14 @@
 		(uuid "b438f96f-bb23-4452-b128-96bfbb767ace")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 87.3851 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1777,12 +1907,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfe3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 148.3095 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1799,12 +1931,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfe4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 144.56 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1821,12 +1955,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfe5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 144.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1843,12 +1979,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfe6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 148.5514 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1865,12 +2003,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfe7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 146.9185 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1887,12 +2027,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfe8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 148.3095 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1909,12 +2051,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfe9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145.1043 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1931,12 +2075,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 141.3547 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1953,12 +2099,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfeb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 143.4714 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -1975,12 +2123,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 153.4062 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1997,12 +2147,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 155.0391 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2019,12 +2171,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 153.6481 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2041,12 +2195,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcfef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 156.8533 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2063,12 +2219,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcff0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 153.6481 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2085,12 +2243,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcff1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 157.3976 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2107,12 +2267,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcff2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 157.3976 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2129,12 +2291,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcff3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 160.6029 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2151,12 +2315,14 @@
 		(uuid "ca07df4b-d4d3-443b-ae6f-05dbccafcff4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 158.4862 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2173,12 +2339,14 @@
 		(uuid "ccc50628-36e6-4663-9a4b-4400a433111e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 39.8509 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2195,12 +2363,14 @@
 		(uuid "e13a5d15-4528-458e-990c-a71d405e8b59")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 84.4307 120.7294 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2217,12 +2387,14 @@
 		(uuid "ecb62598-b3c2-4bb0-bf2a-d61be5f50c82")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 32.7147 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -2450,13 +2622,17 @@
 		(lib_id "Device:R")
 		(at 46.99 59.69 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ecaaeda-403f-4d4a-bd57-d1a09ac28cc4")
 		(property "Reference" "R6"
 			(at 46.99 57.658 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2465,6 +2641,8 @@
 		)
 		(property "Value" "10k"
 			(at 46.99 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2473,29 +2651,35 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 46.99 61.468 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 46.99 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 46.99 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2511,7 +2695,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "R6")
 					(unit 1)
@@ -2523,13 +2707,17 @@
 		(lib_id "vik:vik-keyboard-connector")
 		(at 50.8 106.68 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "200ab2c6-9cec-44c3-97c2-40480832e086")
 		(property "Reference" "VIK_K3"
 			(at 46.99 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2539,6 +2727,8 @@
 		)
 		(property "Value" "Connector_VIK_Horizontal-keyboard"
 			(at 32.512 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2548,29 +2738,35 @@
 		)
 		(property "Footprint" "zzkeeb:Connector_FFC-12pin-0.5mm-horizontal"
 			(at 50.8 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 50.8 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 50.8 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2616,7 +2812,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "VIK_K3")
 					(unit 1)
@@ -2628,13 +2824,17 @@
 		(lib_id "Device:R")
 		(at 92.71 50.8 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "23d605d6-5a4d-4d9f-818f-8332ad4626bd")
 		(property "Reference" "R7"
 			(at 92.71 48.768 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2643,6 +2843,8 @@
 		)
 		(property "Value" "10k"
 			(at 92.71 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2651,29 +2853,35 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 92.71 52.578 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 92.71 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 92.71 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2689,7 +2897,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "R7")
 					(unit 1)
@@ -2702,22 +2910,28 @@
 		(at 88.9 66.04 90)
 		(mirror x)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "630b178e-5a58-4a29-ae11-65558ab5467b")
 		(property "Reference" "#PWR010"
 			(at 92.71 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "VDD"
 			(at 85.09 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2726,29 +2940,35 @@
 		)
 		(property "Footprint" ""
 			(at 88.9 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 88.9 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 88.9 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2767,22 +2987,28 @@
 		(lib_id "power:VCC")
 		(at 82.55 92.71 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b3af275-da90-45a8-b598-3d7ca7bdf381")
 		(property "Reference" "#PWR04"
 			(at 82.55 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "VDD"
 			(at 82.55 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2791,29 +3017,35 @@
 		)
 		(property "Footprint" ""
 			(at 82.55 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 82.55 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 82.55 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2826,7 +3058,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "#PWR04")
 					(unit 1)
@@ -2838,22 +3070,28 @@
 		(lib_id "power:VCC")
 		(at 50.8 66.04 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c614b4b-6ff3-4528-af5e-f5c960f222dd")
 		(property "Reference" "#PWR025"
 			(at 46.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "VCC"
 			(at 54.61 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2862,29 +3100,35 @@
 		)
 		(property "Footprint" ""
 			(at 50.8 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 50.8 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 50.8 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2904,22 +3148,28 @@
 		(at 36.83 95.25 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "86c1ce60-df82-49ed-9693-96581f582d01")
 		(property "Reference" "#PWR041"
 			(at 36.83 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 36.83 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2928,29 +3178,35 @@
 		)
 		(property "Footprint" ""
 			(at 36.83 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 36.83 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 36.83 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2963,7 +3219,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "#PWR041")
 					(unit 1)
@@ -2975,22 +3231,28 @@
 		(lib_id "power:VCC")
 		(at 36.83 92.71 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "95ead492-b93f-4daa-bf10-8dea4f5f6398")
 		(property "Reference" "#PWR040"
 			(at 36.83 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "VCC"
 			(at 36.83 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2999,29 +3261,35 @@
 		)
 		(property "Footprint" ""
 			(at 36.83 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 36.83 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 36.83 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3034,7 +3302,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "#PWR040")
 					(unit 1)
@@ -3046,13 +3314,17 @@
 		(lib_id "Device:R")
 		(at 92.71 59.69 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "a25f4bda-4089-4e76-a655-12eba35e0676")
 		(property "Reference" "R8"
 			(at 92.964 57.658 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3061,6 +3333,8 @@
 		)
 		(property "Value" "10k"
 			(at 92.964 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3069,29 +3343,35 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 92.71 61.468 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 92.71 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 92.71 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3107,7 +3387,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "R8")
 					(unit 1)
@@ -3119,13 +3399,17 @@
 		(lib_id "vik:vik-keyboard-connector")
 		(at 96.52 106.68 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0806b24-f703-4e99-9a70-51dfe9047c94")
 		(property "Reference" "VIK_K1"
 			(at 92.71 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3135,6 +3419,8 @@
 		)
 		(property "Value" "Connector_VIK_Horizontal-keyboard"
 			(at 78.232 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3144,29 +3430,35 @@
 		)
 		(property "Footprint" "zzkeeb:Connector_FFC-12pin-0.5mm-horizontal"
 			(at 96.52 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 96.52 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 96.52 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3212,7 +3504,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "VIK_K1")
 					(unit 1)
@@ -3224,13 +3516,17 @@
 		(lib_id "Device:R")
 		(at 46.99 50.8 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "bfefeec0-97b7-4ebb-8e38-a0786cff7502")
 		(property "Reference" "R5"
 			(at 46.99 48.768 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3239,6 +3535,8 @@
 		)
 		(property "Value" "10k"
 			(at 46.99 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3247,29 +3545,35 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 46.99 52.578 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 46.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 46.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3285,7 +3589,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "R5")
 					(unit 1)
@@ -3297,13 +3601,17 @@
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 46.99 66.04 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce6b0cc3-cc8d-4115-8989-1b4234337bde")
 		(property "Reference" "JP2"
 			(at 46.99 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3312,38 +3620,46 @@
 		)
 		(property "Value" "SolderJumper_2_Open"
 			(at 46.99 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 46.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 46.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 46.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3366,22 +3682,28 @@
 		(at 78.74 95.25 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e152c135-d679-4d51-8113-dac06626a295")
 		(property "Reference" "#PWR034"
 			(at 78.74 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GNDA"
 			(at 78.74 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3390,29 +3712,35 @@
 		)
 		(property "Footprint" ""
 			(at 78.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 78.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 78.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3425,7 +3753,7 @@
 					(unit 1)
 				)
 			)
-			(project "Keyboard_AbsolClaw"
+			(project "Luxino"
 				(path "/cfc4b9d8-f338-49a1-a05a-95859fde2945/f8d44c02-80f7-4cc6-9075-a8b508a43fc0"
 					(reference "#PWR034")
 					(unit 1)
@@ -3438,13 +3766,17 @@
 		(at 92.71 66.04 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e375ca07-10a5-4dcb-a53a-28c9ba81ba6d")
 		(property "Reference" "JP1"
 			(at 92.71 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3453,38 +3785,46 @@
 		)
 		(property "Value" "SolderJumper_2_Open"
 			(at 92.71 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 92.71 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 92.71 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 92.71 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
