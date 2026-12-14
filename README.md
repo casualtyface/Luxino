@@ -14,16 +14,16 @@ Luxino is a custom split mechanical keyboard I designed and began developing as 
 
 ## Screenshots
 Main tab:
-![Main](https://imgur.com/xh0asZv)
+![Main](https://i.imgur.com/xh0asZv.jpeg)
 
 Keyboard Matrix:
-![Matrix](https://imgur.com/Z051q51)
+![Matrix](https://i.imgur.com/Z051q51.jpeg)
 
 LED's:
-![LED's](https://imgur.com/PghnifW)
+![LED's](https://i.imgur.com/PghnifW.jpeg)
 
 Displays:
-![Displays](https://imgur.com/QOIzrtb)
+![Displays](https://i.imgur.com/QOIzrtb.jpeg)
 
 ## Related
 
