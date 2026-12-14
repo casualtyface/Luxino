@@ -1,6 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "DreaM117er-keebLibrary")(type "KiCad")(uri "${KIPRJMOD}/Luxino Footprints/DreaM117er-keebLibrary-main/DreaM117er-keebLibrary.pretty")(options "")(descr ""))
-  (lib (name "Luxino Footprints")(type "KiCad")(uri "${KIPRJMOD}/Luxino Footprints")(options "")(descr ""))
-  (lib (name "zzkeeb")(type "KiCad")(uri "${KIPRJMOD}/Luxino Footprints/zzkeeb/kicad/zzkeeb.pretty")(options "")(descr ""))
-)
